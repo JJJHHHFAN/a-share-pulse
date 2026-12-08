@@ -414,5 +414,18 @@
     "limit_down": 1,
     "net_inflow_top20": 38907361814.0,
     "sh_index": 0.4
+  },
+  {
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08 17:09:08",
+    "turnover": 1557740718027.5046,
+    "up": 4950.0,
+    "down": 312.0,
+    "flat": 36.0,
+    "up_ratio": 93.43,
+    "limit_up": 20,
+    "limit_down": 9,
+    "net_inflow_top20": 69697531424.0,
+    "sh_index": 1.08
   }
 ]
