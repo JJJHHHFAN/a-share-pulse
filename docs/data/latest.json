@@ -1,88 +1,76 @@
 {
-  "generated_at": "2026-12-16 16:08:23",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-21 15:31:59",
+  "date": "2026-12-21",
   "indexes": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3622.14,
-      "change_pct": -0.15,
-      "change": -5.42,
-      "turnover": 662028251959.6,
-      "up": 631.0,
-      "down": 1678.0,
-      "flat": 45.0
+      "price": 3624.26,
+      "change_pct": 0.12,
+      "change": 4.52,
+      "turnover": 616421182608.3,
+      "up": 1884.0,
+      "down": 423.0,
+      "flat": 46.0
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10806.19,
-      "change_pct": 0.32,
-      "change": 34.32,
-      "turnover": 739711415474.2643,
-      "up": 801.0,
-      "down": 2072.0,
-      "flat": 67.0
+      "price": 10833.03,
+      "change_pct": 1.03,
+      "change": 110.48,
+      "turnover": 743466137038.4701,
+      "up": 2547.0,
+      "down": 343.0,
+      "flat": 49.0
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2359.21,
-      "change_pct": 1.29,
-      "change": 30.05,
-      "turnover": 346420338869.18,
-      "up": 465.0,
-      "down": 913.0,
-      "flat": 33.0
+      "price": 2365.32,
+      "change_pct": 1.15,
+      "change": 26.93,
+      "turnover": 346559608643.79,
+      "up": 1295.0,
+      "down": 105.0,
+      "flat": 10.0
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1343.79,
-      "change_pct": 0.0,
-      "change": -0.01,
-      "turnover": 96957206128.3,
+      "price": 1329.98,
+      "change_pct": -1.04,
+      "change": -13.92,
+      "turnover": 79436318669.6,
       "up": 26.0,
       "down": 24.0,
       "flat": 0.0
     }
   ],
   "breadth": {
-    "up": 1432.0,
-    "down": 3750.0,
-    "flat": 112.0,
-    "turnover": 1401739667433.8643,
+    "up": 4431.0,
+    "down": 766.0,
+    "flat": 95.0,
+    "turnover": 1359887319646.77,
     "detail": [
       {
         "market": "上证指数",
-        "up": 631.0,
-        "down": 1678.0,
-        "flat": 45.0,
-        "turnover": 662028251959.6
+        "up": 1884.0,
+        "down": 423.0,
+        "flat": 46.0,
+        "turnover": 616421182608.3
       },
       {
         "market": "深证综指",
-        "up": 801.0,
-        "down": 2072.0,
-        "flat": 67.0,
-        "turnover": 739711415474.2643
+        "up": 2547.0,
+        "down": 343.0,
+        "flat": 49.0,
+        "turnover": 743466137038.4701
       }
     ]
   },
   "klines": {
     "上证指数": [
-      {
-        "date": "2026-11-05",
-        "close": 3689.91
-      },
-      {
-        "date": "2026-11-06",
-        "close": 3649.18
-      },
-      {
-        "date": "2026-11-09",
-        "close": 3660.79
-      },
       {
         "date": "2026-11-10",
         "close": 3663.72
@@ -190,21 +178,21 @@
       {
         "date": "2026-12-16",
         "close": 3622.14
+      },
+      {
+        "date": "2026-12-17",
+        "close": 3616.04
+      },
+      {
+        "date": "2026-12-18",
+        "close": 3619.74
+      },
+      {
+        "date": "2026-12-21",
+        "close": 3624.26
       }
     ],
     "深证成指": [
-      {
-        "date": "2026-11-05",
-        "close": 11471.09
-      },
-      {
-        "date": "2026-11-06",
-        "close": 11175.78
-      },
-      {
-        "date": "2026-11-09",
-        "close": 11145.49
-      },
       {
         "date": "2026-11-10",
         "close": 11241.54
@@ -312,21 +300,21 @@
       {
         "date": "2026-12-16",
         "close": 10806.19
+      },
+      {
+        "date": "2026-12-17",
+        "close": 10813.23
+      },
+      {
+        "date": "2026-12-18",
+        "close": 10722.55
+      },
+      {
+        "date": "2026-12-21",
+        "close": 10833.03
       }
     ],
     "创业板指": [
-      {
-        "date": "2026-11-05",
-        "close": 2566.8
-      },
-      {
-        "date": "2026-11-06",
-        "close": 2465.23
-      },
-      {
-        "date": "2026-11-09",
-        "close": 2458.56
-      },
       {
         "date": "2026-11-10",
         "close": 2494.4
@@ -434,21 +422,21 @@
       {
         "date": "2026-12-16",
         "close": 2359.21
+      },
+      {
+        "date": "2026-12-17",
+        "close": 2366.47
+      },
+      {
+        "date": "2026-12-18",
+        "close": 2338.39
+      },
+      {
+        "date": "2026-12-21",
+        "close": 2365.32
       }
     ],
     "科创50": [
-      {
-        "date": "2026-11-05",
-        "close": 1286.68
-      },
-      {
-        "date": "2026-11-06",
-        "close": 1253.2
-      },
-      {
-        "date": "2026-11-09",
-        "close": 1256.96
-      },
       {
         "date": "2026-11-10",
         "close": 1265.02
@@ -556,4081 +544,4093 @@
       {
         "date": "2026-12-16",
         "close": 1343.79
+      },
+      {
+        "date": "2026-12-17",
+        "close": 1340.12
+      },
+      {
+        "date": "2026-12-18",
+        "close": 1343.9
+      },
+      {
+        "date": "2026-12-21",
+        "close": 1329.98
       }
     ]
   },
   "sectors": {
     "by_change": [
       {
-        "code": "BK1556",
-        "name": "教育运营及其他",
-        "change_pct": 5.25,
-        "turnover": 209701287.0,
-        "main_net": 14750148.0,
-        "main_pct": 7.03,
-        "up": 1.0,
-        "down": 0.0
-      },
-      {
-        "code": "BK1503",
-        "name": "果蔬加工",
-        "change_pct": 3.65,
-        "turnover": 197781578.0,
-        "main_net": -1021583.0,
-        "main_pct": -0.52,
-        "up": 1.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1592",
-        "name": "通信线缆及配套",
-        "change_pct": 2.41,
-        "turnover": 13534234483.0,
-        "main_net": 755299440.0,
-        "main_pct": 5.58,
-        "up": 12.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1621",
-        "name": "锂",
-        "change_pct": 2.38,
-        "turnover": 6577472633.0,
-        "main_net": 618745856.0,
-        "main_pct": 9.41,
-        "up": 8.0,
-        "down": 1.0
-      },
-      {
-        "code": "BK1408",
-        "name": "机器人",
-        "change_pct": 2.01,
-        "turnover": 15488222575.0,
-        "main_net": 1079915632.0,
-        "main_pct": 6.97,
-        "up": 18.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1466",
-        "name": "管材",
-        "change_pct": 1.89,
-        "turnover": 409477722.0,
-        "main_net": 23864552.0,
-        "main_pct": 5.83,
-        "up": 3.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1015",
-        "name": "能源金属",
-        "change_pct": 1.88,
-        "turnover": 8527287889.0,
-        "main_net": 619452160.0,
-        "main_pct": 7.26,
-        "up": 12.0,
-        "down": 1.0
-      },
-      {
         "code": "BK1448",
         "name": "横向通用软件",
-        "change_pct": 1.63,
-        "turnover": 14897379782.0,
-        "main_net": 666599584.0,
-        "main_pct": 4.47,
-        "up": 32.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1318",
-        "name": "光伏主材",
-        "change_pct": 1.6,
-        "turnover": 1076245580.0,
-        "main_net": 196833442.0,
-        "main_pct": 18.29,
-        "up": 1.0,
-        "down": 0.0
-      },
-      {
-        "code": "BK1340",
-        "name": "印制电路板",
-        "change_pct": 1.56,
-        "turnover": 56590848525.0,
-        "main_net": 2269430528.0,
-        "main_pct": 4.01,
+        "change_pct": 10.06,
+        "turnover": 28142612240.0,
+        "main_net": 3318677984.0,
+        "main_pct": 11.79,
         "up": 41.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1407",
-        "name": "工控设备",
-        "change_pct": 1.55,
-        "turnover": 10873128468.0,
-        "main_net": 114726560.0,
-        "main_pct": 1.06,
-        "up": 21.0,
-        "down": 11.0
-      },
-      {
-        "code": "BK1493",
-        "name": "动力煤",
-        "change_pct": 1.5,
-        "turnover": 8666449811.0,
-        "main_net": 145448576.0,
-        "main_pct": 1.68,
-        "up": 11.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1521",
-        "name": "摩托车",
-        "change_pct": 1.43,
-        "turnover": 2455108752.0,
-        "main_net": 171285638.0,
-        "main_pct": 6.98,
-        "up": 5.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1250",
-        "name": "煤炭开采",
-        "change_pct": 1.37,
-        "turnover": 11793538048.0,
-        "main_net": 127855376.0,
-        "main_pct": 1.08,
-        "up": 20.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1237",
-        "name": "自动化设备",
-        "change_pct": 1.31,
-        "turnover": 40152576561.0,
-        "main_net": 1339445088.0,
-        "main_pct": 3.34,
-        "up": 63.0,
-        "down": 34.0
-      },
-      {
-        "code": "BK1591",
-        "name": "通信网络设备及器件",
-        "change_pct": 1.31,
-        "turnover": 76857613871.0,
-        "main_net": 4874834176.0,
-        "main_pct": 6.34,
-        "up": 29.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1518",
-        "name": "种子",
-        "change_pct": 1.3,
-        "turnover": 2161684478.0,
-        "main_net": 210283234.0,
-        "main_pct": 9.73,
-        "up": 9.0,
-        "down": 1.0
-      },
-      {
-        "code": "BK1319",
-        "name": "硅料硅片",
-        "change_pct": 1.28,
-        "turnover": 2862288611.0,
-        "main_net": 275401653.0,
-        "main_pct": 9.62,
-        "up": 4.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1625",
-        "name": "钨",
-        "change_pct": 1.26,
-        "turnover": 3179239820.0,
-        "main_net": 241025808.0,
-        "main_pct": 7.58,
-        "up": 4.0,
         "down": 0.0
       },
       {
-        "code": "BK1331",
-        "name": "数字芯片设计",
-        "change_pct": 1.26,
-        "turnover": 75240794022.0,
-        "main_net": -691961600.0,
-        "main_pct": -0.92,
-        "up": 42.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK0459",
-        "name": "元件",
-        "change_pct": 1.21,
-        "turnover": 63514083944.0,
-        "main_net": 2252511232.0,
-        "main_pct": 3.55,
-        "up": 53.0,
-        "down": 12.0
-      },
-      {
-        "code": "BK1409",
-        "name": "激光设备",
-        "change_pct": 1.17,
-        "turnover": 7217273242.0,
-        "main_net": 224729376.0,
-        "main_pct": 3.11,
-        "up": 8.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK0448",
-        "name": "通信设备",
-        "change_pct": 1.15,
-        "turnover": 106423879683.0,
-        "main_net": 6019744512.0,
-        "main_pct": 5.66,
-        "up": 64.0,
-        "down": 29.0
-      },
-      {
-        "code": "BK1494",
-        "name": "焦煤",
-        "change_pct": 1.14,
-        "turnover": 3127088237.0,
-        "main_net": -17593200.0,
-        "main_pct": -0.56,
-        "up": 9.0,
-        "down": 1.0
-      },
-      {
-        "code": "BK1338",
-        "name": "消费电子零部件及组装",
-        "change_pct": 1.01,
-        "turnover": 35883817481.0,
-        "main_net": 2240763200.0,
-        "main_pct": 6.24,
-        "up": 58.0,
-        "down": 26.0
-      },
-      {
-        "code": "BK1336",
-        "name": "其他电子Ⅲ",
-        "change_pct": 1.0,
-        "turnover": 9573532525.0,
-        "main_net": 26658160.0,
-        "main_pct": 0.28,
-        "up": 18.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1223",
-        "name": "其他电子Ⅱ",
-        "change_pct": 1.0,
-        "turnover": 9573532525.0,
-        "main_net": 26658160.0,
-        "main_pct": 0.28,
-        "up": 18.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1037",
-        "name": "消费电子",
-        "change_pct": 0.98,
-        "turnover": 39029676625.0,
-        "main_net": 2400361872.0,
-        "main_pct": 6.15,
-        "up": 64.0,
-        "down": 31.0
-      },
-      {
-        "code": "BK1307",
-        "name": "电机Ⅲ",
-        "change_pct": 0.85,
-        "turnover": 9362988076.0,
-        "main_net": 467622112.0,
-        "main_pct": 4.99,
-        "up": 13.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1030",
-        "name": "电机Ⅱ",
-        "change_pct": 0.85,
-        "turnover": 9362988076.0,
-        "main_net": 467622112.0,
-        "main_pct": 4.99,
-        "up": 13.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1622",
-        "name": "镍",
-        "change_pct": 0.85,
-        "turnover": 1624739532.0,
-        "main_net": 4771840.0,
-        "main_pct": 0.29,
-        "up": 2.0,
+        "code": "BK0737",
+        "name": "软件开发",
+        "change_pct": 6.87,
+        "turnover": 58474744363.0,
+        "main_net": 5159718144.0,
+        "main_pct": 8.82,
+        "up": 141.0,
         "down": 0.0
       },
       {
-        "code": "BK1302",
-        "name": "电池化学品",
-        "change_pct": 0.84,
-        "turnover": 12988204220.0,
-        "main_net": 228861360.0,
-        "main_pct": 1.76,
-        "up": 31.0,
-        "down": 15.0
-      },
-      {
-        "code": "BK0437",
-        "name": "煤炭",
-        "change_pct": 0.83,
-        "turnover": 12853038247.0,
-        "main_net": 112488640.0,
-        "main_pct": 0.88,
-        "up": 20.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1446",
-        "name": "其他计算机设备",
-        "change_pct": 0.81,
-        "turnover": 22762051748.0,
-        "main_net": -119433824.0,
-        "main_pct": -0.52,
-        "up": 29.0,
-        "down": 31.0
-      },
-      {
-        "code": "BK1593",
-        "name": "通信终端及配件",
-        "change_pct": 0.8,
-        "turnover": 14747736168.0,
-        "main_net": 368466944.0,
-        "main_pct": 2.5,
-        "up": 17.0,
-        "down": 11.0
-      },
-      {
-        "code": "BK1623",
-        "name": "钼",
-        "change_pct": 0.8,
-        "turnover": 882781280.0,
-        "main_net": 59223343.0,
-        "main_pct": 6.71,
+        "code": "BK1296",
+        "name": "视频媒体",
+        "change_pct": 6.68,
+        "turnover": 1931918129.0,
+        "main_net": 154936294.0,
+        "main_pct": 8.02,
         "up": 1.0,
-        "down": 2.0
+        "down": 0.0
       },
       {
-        "code": "BK1392",
-        "name": "工程机械器件",
-        "change_pct": 0.79,
-        "turnover": 2438682337.0,
-        "main_net": 207437767.0,
-        "main_pct": 8.51,
-        "up": 8.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1337",
-        "name": "品牌消费电子",
-        "change_pct": 0.75,
-        "turnover": 3145859143.0,
-        "main_net": 159598974.0,
-        "main_pct": 5.07,
-        "up": 6.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1303",
-        "name": "锂电池",
-        "change_pct": 0.74,
-        "turnover": 17428345760.0,
-        "main_net": 337112400.0,
-        "main_pct": 1.93,
-        "up": 19.0,
-        "down": 13.0
+        "code": "BK1299",
+        "name": "影视动漫制作",
+        "change_pct": 6.21,
+        "turnover": 5284456282.0,
+        "main_net": 390125584.0,
+        "main_pct": 7.38,
+        "up": 14.0,
+        "down": 0.0
       },
       {
         "code": "BK1600",
         "name": "医疗研发外包",
-        "change_pct": 0.73,
-        "turnover": 11153922775.0,
-        "main_net": 400222048.0,
-        "main_pct": 3.59,
-        "up": 16.0,
-        "down": 13.0
+        "change_pct": 6.11,
+        "turnover": 17401027860.0,
+        "main_net": 833917408.0,
+        "main_pct": 4.79,
+        "up": 30.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1602",
+        "name": "诊断服务",
+        "change_pct": 5.82,
+        "turnover": 2974632669.0,
+        "main_net": 91322629.0,
+        "main_pct": 3.07,
+        "up": 5.0,
+        "down": 0.0
       },
       {
         "code": "BK1297",
         "name": "图片媒体",
-        "change_pct": 0.7,
-        "turnover": 227740981.0,
-        "main_net": 14976137.0,
-        "main_pct": 6.58,
+        "change_pct": 5.81,
+        "turnover": 444501719.0,
+        "main_net": 23037993.0,
+        "main_pct": 5.18,
         "up": 1.0,
         "down": 0.0
       },
       {
-        "code": "BK1215",
-        "name": "通信",
-        "change_pct": 0.68,
-        "turnover": 118103059639.0,
-        "main_net": 5668144384.0,
-        "main_pct": 4.8,
-        "up": 79.0,
-        "down": 53.0
+        "code": "BK1294",
+        "name": "门户网站",
+        "change_pct": 5.8,
+        "turnover": 4809670716.0,
+        "main_net": 529306864.0,
+        "main_pct": 11.01,
+        "up": 9.0,
+        "down": 0.0
       },
       {
-        "code": "BK1620",
-        "name": "钴",
-        "change_pct": 0.62,
-        "turnover": 325075723.0,
-        "main_net": -4065534.0,
-        "main_pct": -1.25,
+        "code": "BK1447",
+        "name": "垂直应用软件",
+        "change_pct": 5.56,
+        "turnover": 30332132123.0,
+        "main_net": 1841039680.0,
+        "main_pct": 6.07,
+        "up": 100.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1222",
+        "name": "影视院线",
+        "change_pct": 5.43,
+        "turnover": 7057381953.0,
+        "main_net": 426888752.0,
+        "main_pct": 6.05,
+        "up": 19.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1298",
+        "name": "文字媒体",
+        "change_pct": 5.37,
+        "turnover": 2305140087.0,
+        "main_net": 205844069.0,
+        "main_pct": 8.93,
         "up": 2.0,
         "down": 0.0
       },
       {
-        "code": "BK1410",
-        "name": "其他自动化设备",
-        "change_pct": 0.6,
-        "turnover": 6573952275.0,
-        "main_net": -79926416.0,
-        "main_pct": -1.22,
-        "up": 16.0,
-        "down": 14.0
+        "code": "BK1207",
+        "name": "计算机",
+        "change_pct": 5.35,
+        "turnover": 148923028753.0,
+        "main_net": 10556336640.0,
+        "main_pct": 7.09,
+        "up": 350.0,
+        "down": 9.0
       },
       {
-        "code": "BK1033",
-        "name": "电池",
-        "change_pct": 0.59,
-        "turnover": 37647365001.0,
-        "main_net": 829856224.0,
+        "code": "BK1221",
+        "name": "数字媒体",
+        "change_pct": 5.31,
+        "turnover": 11767107829.0,
+        "main_net": 908131408.0,
+        "main_pct": 7.72,
+        "up": 16.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1293",
+        "name": "营销代理",
+        "change_pct": 5.26,
+        "turnover": 14666799894.0,
+        "main_net": 2481857408.0,
+        "main_pct": 16.92,
+        "up": 26.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1484",
+        "name": "公交",
+        "change_pct": 5.2,
+        "turnover": 1004824455.0,
+        "main_net": 200625578.0,
+        "main_pct": 19.97,
+        "up": 7.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1445",
+        "name": "安防设备",
+        "change_pct": 5.07,
+        "turnover": 3717721307.0,
+        "main_net": 247300416.0,
+        "main_pct": 6.65,
+        "up": 25.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1220",
+        "name": "广告营销",
+        "change_pct": 5.0,
+        "turnover": 15227406664.0,
+        "main_net": 2502854608.0,
+        "main_pct": 16.44,
+        "up": 28.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK0727",
+        "name": "医疗服务",
+        "change_pct": 4.83,
+        "turnover": 24613711325.0,
+        "main_net": 1035424736.0,
+        "main_pct": 4.21,
+        "up": 56.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1291",
+        "name": "电视广播Ⅲ",
+        "change_pct": 4.71,
+        "turnover": 2391601465.0,
+        "main_net": 68943477.0,
+        "main_pct": 2.88,
+        "up": 13.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1219",
+        "name": "电视广播Ⅱ",
+        "change_pct": 4.71,
+        "turnover": 2391601465.0,
+        "main_net": 68943477.0,
+        "main_pct": 2.88,
+        "up": 13.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1384",
+        "name": "航空装备Ⅲ",
+        "change_pct": 4.55,
+        "turnover": 15243586648.0,
+        "main_net": 749600240.0,
+        "main_pct": 4.92,
+        "up": 46.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1231",
+        "name": "航空装备Ⅱ",
+        "change_pct": 4.55,
+        "turnover": 15243586648.0,
+        "main_net": 749600240.0,
+        "main_pct": 4.92,
+        "up": 46.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1444",
+        "name": "IT服务Ⅲ",
+        "change_pct": 4.51,
+        "turnover": 57589556473.0,
+        "main_net": 2998413056.0,
+        "main_pct": 5.21,
+        "up": 125.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1238",
+        "name": "IT服务Ⅱ",
+        "change_pct": 4.51,
+        "turnover": 57589556473.0,
+        "main_net": 2998413056.0,
+        "main_pct": 5.21,
+        "up": 125.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1395",
+        "name": "机床工具",
+        "change_pct": 4.5,
+        "turnover": 5492528824.0,
+        "main_net": 121059552.0,
         "main_pct": 2.2,
-        "up": 63.0,
-        "down": 44.0
+        "up": 21.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1599",
+        "name": "其他医疗服务",
+        "change_pct": 4.49,
+        "turnover": 615512894.0,
+        "main_net": 27456336.0,
+        "main_pct": 4.46,
+        "up": 4.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1473",
+        "name": "园林工程",
+        "change_pct": 4.4,
+        "turnover": 966557015.0,
+        "main_net": 50540395.0,
+        "main_pct": 5.23,
+        "up": 9.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK0486",
+        "name": "传媒",
+        "change_pct": 4.26,
+        "turnover": 47619726711.0,
+        "main_net": 4342511040.0,
+        "main_pct": 9.12,
+        "up": 122.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1460",
+        "name": "照明设备Ⅲ",
+        "change_pct": 4.19,
+        "turnover": 2835888898.0,
+        "main_net": 214370400.0,
+        "main_pct": 7.56,
+        "up": 13.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1245",
+        "name": "照明设备Ⅱ",
+        "change_pct": 4.19,
+        "turnover": 2835888898.0,
+        "main_net": 214370400.0,
+        "main_pct": 7.56,
+        "up": 13.0,
+        "down": 0.0
       },
       {
         "code": "BK0735",
         "name": "计算机设备",
-        "change_pct": 0.58,
-        "turnover": 26362219480.0,
-        "main_net": -123930976.0,
-        "main_pct": -0.47,
-        "up": 39.0,
-        "down": 45.0
+        "change_pct": 4.17,
+        "turnover": 32858727916.0,
+        "main_net": 2398205664.0,
+        "main_pct": 7.3,
+        "up": 84.0,
+        "down": 2.0
       },
       {
-        "code": "BK1201",
-        "name": "电子",
-        "change_pct": 0.55,
-        "turnover": 351245740944.0,
-        "main_net": 3659876864.0,
-        "main_pct": 1.04,
-        "up": 305.0,
-        "down": 207.0
+        "code": "BK1401",
+        "name": "纺织服装设备",
+        "change_pct": 4.08,
+        "turnover": 1744888024.0,
+        "main_net": 292249932.0,
+        "main_pct": 16.75,
+        "up": 13.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1386",
+        "name": "军工电子Ⅲ",
+        "change_pct": 4.07,
+        "turnover": 14005917377.0,
+        "main_net": 295832832.0,
+        "main_pct": 2.11,
+        "up": 58.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1233",
+        "name": "军工电子Ⅱ",
+        "change_pct": 4.07,
+        "turnover": 14005917377.0,
+        "main_net": 295832832.0,
+        "main_pct": 2.11,
+        "up": 58.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1596",
+        "name": "其他生物制品",
+        "change_pct": 3.99,
+        "turnover": 7415634606.0,
+        "main_net": 444780736.0,
+        "main_pct": 6.0,
+        "up": 34.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1204",
+        "name": "国防军工",
+        "change_pct": 3.98,
+        "turnover": 38194704117.0,
+        "main_net": 1384289856.0,
+        "main_pct": 3.62,
+        "up": 134.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1425",
+        "name": "胶黏剂及胶带",
+        "change_pct": 3.91,
+        "turnover": 1168313475.0,
+        "main_net": 103101189.0,
+        "main_pct": 8.82,
+        "up": 6.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1354",
+        "name": "鞋帽及其他",
+        "change_pct": 3.86,
+        "turnover": 1872838785.0,
+        "main_net": 45921693.0,
+        "main_pct": 2.45,
+        "up": 12.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1446",
+        "name": "其他计算机设备",
+        "change_pct": 3.8,
+        "turnover": 29141006609.0,
+        "main_net": 2150905200.0,
+        "main_pct": 7.38,
+        "up": 59.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1416",
+        "name": "粘胶",
+        "change_pct": 3.74,
+        "turnover": 119079760.0,
+        "main_net": 2421722.0,
+        "main_pct": 2.03,
+        "up": 2.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1528",
+        "name": "其他汽车零部件",
+        "change_pct": 3.68,
+        "turnover": 7048890106.0,
+        "main_net": 398218032.0,
+        "main_pct": 5.65,
+        "up": 53.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1360",
+        "name": "金融信息服务",
+        "change_pct": 3.67,
+        "turnover": 995930067.0,
+        "main_net": -43242587.0,
+        "main_pct": -4.34,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1491",
+        "name": "端到端供应链服务",
+        "change_pct": 3.66,
+        "turnover": 1659817218.0,
+        "main_net": 20669286.0,
+        "main_pct": 1.25,
+        "up": 8.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1385",
+        "name": "航天装备Ⅲ",
+        "change_pct": 3.66,
+        "turnover": 3146606478.0,
+        "main_net": 223345707.0,
+        "main_pct": 7.1,
+        "up": 9.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1232",
+        "name": "航天装备Ⅱ",
+        "change_pct": 3.66,
+        "turnover": 3146606478.0,
+        "main_net": 223345707.0,
+        "main_pct": 7.1,
+        "up": 9.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1317",
+        "name": "光伏加工设备",
+        "change_pct": 3.58,
+        "turnover": 2500149466.0,
+        "main_net": 76718946.0,
+        "main_pct": 3.07,
+        "up": 11.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1622",
+        "name": "镍",
+        "change_pct": 3.56,
+        "turnover": 1272550684.0,
+        "main_net": 69532573.0,
+        "main_pct": 5.46,
+        "up": 2.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1589",
+        "name": "通信应用增值服务",
+        "change_pct": 3.51,
+        "turnover": 10584553531.0,
+        "main_net": 20956960.0,
+        "main_pct": 0.2,
+        "up": 19.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1362",
+        "name": "其他多元金融",
+        "change_pct": 3.51,
+        "turnover": 119925798.0,
+        "main_net": 2355684.0,
+        "main_pct": 1.96,
+        "up": 1.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1320",
+        "name": "逆变器",
+        "change_pct": 3.47,
+        "turnover": 4822768155.0,
+        "main_net": 317169104.0,
+        "main_pct": 6.58,
+        "up": 10.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1588",
+        "name": "通信工程及服务",
+        "change_pct": 3.41,
+        "turnover": 2985971758.0,
+        "main_net": 90965558.0,
+        "main_pct": 3.05,
+        "up": 17.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1289",
+        "name": "大众出版",
+        "change_pct": 3.38,
+        "turnover": 3153120723.0,
+        "main_net": 58990865.0,
+        "main_pct": 1.87,
+        "up": 18.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1564",
+        "name": "体育Ⅲ",
+        "change_pct": 3.35,
+        "turnover": 206134294.0,
+        "main_net": 6560475.0,
+        "main_pct": 3.18,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1273",
+        "name": "体育Ⅱ",
+        "change_pct": 3.35,
+        "turnover": 206134294.0,
+        "main_net": 6560475.0,
+        "main_pct": 3.18,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1547",
+        "name": "跨境电商",
+        "change_pct": 3.35,
+        "turnover": 2550282734.0,
+        "main_net": 161967133.0,
+        "main_pct": 6.35,
+        "up": 8.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1315",
+        "name": "光伏电池组件",
+        "change_pct": 3.32,
+        "turnover": 5420603137.0,
+        "main_net": 430014048.0,
+        "main_pct": 7.93,
+        "up": 21.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1430",
+        "name": "涂料油墨",
+        "change_pct": 3.3,
+        "turnover": 1491713780.0,
+        "main_net": 14080815.0,
+        "main_pct": 0.94,
+        "up": 18.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1593",
+        "name": "通信终端及配件",
+        "change_pct": 3.27,
+        "turnover": 15018359396.0,
+        "main_net": 170144240.0,
+        "main_pct": 1.13,
+        "up": 25.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1451",
+        "name": "厨房电器",
+        "change_pct": 3.26,
+        "turnover": 489852346.0,
+        "main_net": -345282.0,
+        "main_pct": -0.07,
+        "up": 5.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK0736",
+        "name": "通信服务",
+        "change_pct": 3.25,
+        "turnover": 15619690085.0,
+        "main_net": 127674864.0,
+        "main_pct": 0.82,
+        "up": 39.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1558",
+        "name": "学历教育",
+        "change_pct": 3.24,
+        "turnover": 205520452.0,
+        "main_net": 1918438.0,
+        "main_pct": 0.93,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1300",
+        "name": "院线",
+        "change_pct": 3.22,
+        "turnover": 1772925671.0,
+        "main_net": 36763164.0,
+        "main_pct": 2.07,
+        "up": 5.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1301",
+        "name": "游戏Ⅲ",
+        "change_pct": 3.22,
+        "turnover": 6593877866.0,
+        "main_net": 199465344.0,
+        "main_pct": 3.03,
+        "up": 22.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1046",
+        "name": "游戏Ⅱ",
+        "change_pct": 3.22,
+        "turnover": 6593877866.0,
+        "main_net": 199465344.0,
+        "main_pct": 3.03,
+        "up": 22.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1305",
+        "name": "燃料电池",
+        "change_pct": 3.22,
+        "turnover": 42550579.0,
+        "main_net": -2333112.0,
+        "main_pct": -5.48,
+        "up": 1.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1529",
+        "name": "汽车电子电气系统",
+        "change_pct": 3.21,
+        "turnover": 6649961951.0,
+        "main_net": 108353872.0,
+        "main_pct": 1.63,
+        "up": 39.0,
+        "down": 2.0
       },
       {
         "code": "BK1524",
         "name": "汽车综合服务",
-        "change_pct": 0.55,
-        "turnover": 997120953.0,
-        "main_net": 101153794.0,
-        "main_pct": 10.14,
+        "change_pct": 3.19,
+        "turnover": 1238472787.0,
+        "main_net": 61287882.0,
+        "main_pct": 4.95,
+        "up": 4.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1590",
+        "name": "其他通信设备",
+        "change_pct": 3.18,
+        "turnover": 1850199469.0,
+        "main_net": 61653666.0,
+        "main_pct": 3.33,
+        "up": 13.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1295",
+        "name": "其他数字媒体",
+        "change_pct": 3.18,
+        "turnover": 2275877177.0,
+        "main_net": -4993817.0,
+        "main_pct": -0.22,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1314",
+        "name": "风电整机",
+        "change_pct": 3.15,
+        "turnover": 1217770815.0,
+        "main_net": 44584115.0,
+        "main_pct": 3.66,
+        "up": 6.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1382",
+        "name": "地面兵装Ⅲ",
+        "change_pct": 3.15,
+        "turnover": 2979011171.0,
+        "main_net": 67828019.0,
+        "main_pct": 2.28,
+        "up": 12.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1229",
+        "name": "地面兵装Ⅱ",
+        "change_pct": 3.15,
+        "turnover": 2979011171.0,
+        "main_net": 67828019.0,
+        "main_pct": 2.28,
+        "up": 12.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1031",
+        "name": "光伏设备",
+        "change_pct": 3.14,
+        "turnover": 16246145308.0,
+        "main_net": 1029711136.0,
+        "main_pct": 6.34,
+        "up": 68.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1439",
+        "name": "膜材料",
+        "change_pct": 3.05,
+        "turnover": 5134062956.0,
+        "main_net": 421575648.0,
+        "main_pct": 8.21,
+        "up": 19.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1478",
+        "name": "装修装饰Ⅲ",
+        "change_pct": 2.98,
+        "turnover": 3636435166.0,
+        "main_net": 41795776.0,
+        "main_pct": 1.15,
+        "up": 18.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK0725",
+        "name": "装修装饰Ⅱ",
+        "change_pct": 2.98,
+        "turnover": 3636435166.0,
+        "main_net": 41795776.0,
+        "main_pct": 1.15,
+        "up": 18.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1441",
+        "name": "其他橡胶制品",
+        "change_pct": 2.98,
+        "turnover": 670023420.0,
+        "main_net": 21478593.0,
+        "main_pct": 3.21,
+        "up": 14.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1240",
+        "name": "厨卫电器",
+        "change_pct": 2.93,
+        "turnover": 959413293.0,
+        "main_net": 15931027.0,
+        "main_pct": 1.66,
+        "up": 8.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1361",
+        "name": "期货",
+        "change_pct": 2.91,
+        "turnover": 238979104.0,
+        "main_net": 3349226.0,
+        "main_pct": 1.4,
+        "up": 4.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1408",
+        "name": "机器人",
+        "change_pct": 2.89,
+        "turnover": 10971527765.0,
+        "main_net": 276061888.0,
+        "main_pct": 2.52,
+        "up": 22.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1316",
+        "name": "光伏辅材",
+        "change_pct": 2.88,
+        "turnover": 1732434099.0,
+        "main_net": 11937808.0,
+        "main_pct": 0.69,
+        "up": 21.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK0458",
+        "name": "仪器仪表",
+        "change_pct": 2.87,
+        "turnover": 11996141020.0,
+        "main_net": 378024640.0,
+        "main_pct": 3.15,
+        "up": 56.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1044",
+        "name": "生物制品",
+        "change_pct": 2.86,
+        "turnover": 9494973370.0,
+        "main_net": 447965504.0,
+        "main_pct": 4.72,
+        "up": 51.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1605",
+        "name": "医疗设备",
+        "change_pct": 2.84,
+        "turnover": 10797150126.0,
+        "main_net": 628504192.0,
+        "main_pct": 5.82,
+        "up": 38.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1567",
+        "name": "其他专业服务",
+        "change_pct": 2.83,
+        "turnover": 775630947.0,
+        "main_net": -649192.0,
+        "main_pct": -0.08,
+        "up": 5.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1603",
+        "name": "体外诊断",
+        "change_pct": 2.82,
+        "turnover": 2646821005.0,
+        "main_net": -29121534.0,
+        "main_pct": -1.1,
+        "up": 38.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK0481",
+        "name": "汽车零部件",
+        "change_pct": 2.82,
+        "turnover": 52749128608.0,
+        "main_net": 1615088384.0,
+        "main_pct": 3.06,
+        "up": 266.0,
+        "down": 13.0
+      },
+      {
+        "code": "BK1543",
+        "name": "娱乐用品",
+        "change_pct": 2.78,
+        "turnover": 1522732469.0,
+        "main_net": 48975636.0,
+        "main_pct": 3.22,
+        "up": 14.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1292",
+        "name": "广告媒体",
+        "change_pct": 2.77,
+        "turnover": 560606769.0,
+        "main_net": 20997213.0,
+        "main_pct": 3.75,
         "up": 2.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1625",
+        "name": "钨",
+        "change_pct": 2.77,
+        "turnover": 3414641701.0,
+        "main_net": 359028339.0,
+        "main_pct": 10.51,
+        "up": 4.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1334",
+        "name": "光学元件",
+        "change_pct": 2.77,
+        "turnover": 10988200660.0,
+        "main_net": 345268176.0,
+        "main_pct": 3.14,
+        "up": 23.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1539",
+        "name": "定制家居",
+        "change_pct": 2.77,
+        "turnover": 584976984.0,
+        "main_net": 2140409.0,
+        "main_pct": 0.37,
+        "up": 13.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1538",
+        "name": "瓷砖地板",
+        "change_pct": 2.75,
+        "turnover": 859550618.0,
+        "main_net": 19024265.0,
+        "main_pct": 2.21,
+        "up": 11.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1471",
+        "name": "工程咨询服务Ⅲ",
+        "change_pct": 2.75,
+        "turnover": 3438945256.0,
+        "main_net": 16364933.0,
+        "main_pct": 0.48,
+        "up": 42.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK0726",
+        "name": "工程咨询服务Ⅱ",
+        "change_pct": 2.75,
+        "turnover": 3438945256.0,
+        "main_net": 16364933.0,
+        "main_pct": 0.48,
+        "up": 42.0,
         "down": 2.0
       },
       {
         "code": "BK1618",
         "name": "磁性材料",
-        "change_pct": 0.54,
-        "turnover": 2817028677.0,
-        "main_net": 68303128.0,
-        "main_pct": 2.42,
-        "up": 9.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1425",
-        "name": "胶黏剂及胶带",
-        "change_pct": 0.53,
-        "turnover": 1447779980.0,
-        "main_net": 31988225.0,
-        "main_pct": 2.21,
-        "up": 3.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1611",
-        "name": "国有大型银行Ⅲ",
-        "change_pct": 0.51,
-        "turnover": 9181038727.0,
-        "main_net": 184114992.0,
-        "main_pct": 2.01,
-        "up": 5.0,
-        "down": 1.0
-      },
-      {
-        "code": "BK1036",
-        "name": "半导体",
-        "change_pct": 0.49,
-        "turnover": 202768679717.0,
-        "main_net": -559485696.0,
-        "main_pct": -0.28,
-        "up": 109.0,
-        "down": 79.0
-      },
-      {
-        "code": "BK1330",
-        "name": "模拟芯片设计",
-        "change_pct": 0.45,
-        "turnover": 15591335616.0,
-        "main_net": -275513312.0,
-        "main_pct": -1.77,
-        "up": 24.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1332",
-        "name": "电子化学品Ⅲ",
-        "change_pct": 0.39,
-        "turnover": 13780886081.0,
-        "main_net": 6307344.0,
-        "main_pct": 0.05,
-        "up": 20.0,
-        "down": 16.0
-      },
-      {
-        "code": "BK1039",
-        "name": "电子化学品Ⅱ",
-        "change_pct": 0.39,
-        "turnover": 13780886081.0,
-        "main_net": 6307344.0,
-        "main_pct": 0.05,
-        "up": 20.0,
-        "down": 16.0
-      },
-      {
-        "code": "BK1525",
-        "name": "车身附件及饰件",
-        "change_pct": 0.37,
-        "turnover": 8133596560.0,
-        "main_net": -14604032.0,
-        "main_pct": -0.18,
-        "up": 14.0,
-        "down": 29.0
-      },
-      {
-        "code": "BK1326",
-        "name": "半导体设备",
-        "change_pct": 0.36,
-        "turnover": 42779265478.0,
-        "main_net": 971741952.0,
-        "main_pct": 2.27,
-        "up": 13.0,
-        "down": 14.0
-      },
-      {
-        "code": "BK0737",
-        "name": "软件开发",
-        "change_pct": 0.35,
-        "turnover": 36269655338.0,
-        "main_net": 370511104.0,
-        "main_pct": 1.02,
-        "up": 64.0,
-        "down": 65.0
-      },
-      {
-        "code": "BK1304",
-        "name": "锂电专用设备",
-        "change_pct": 0.35,
-        "turnover": 5485028692.0,
-        "main_net": 244726480.0,
-        "main_pct": 4.46,
-        "up": 10.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1317",
-        "name": "光伏加工设备",
-        "change_pct": 0.35,
-        "turnover": 2217532161.0,
-        "main_net": -24531574.0,
-        "main_pct": -1.11,
-        "up": 7.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1339",
-        "name": "被动元件",
-        "change_pct": 0.34,
-        "turnover": 6923235418.0,
-        "main_net": -16919552.0,
-        "main_pct": -0.24,
-        "up": 12.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1356",
-        "name": "其他饰品",
-        "change_pct": 0.28,
-        "turnover": 28062866.0,
-        "main_net": 3375451.0,
-        "main_pct": 12.03,
-        "up": 1.0,
-        "down": 1.0
-      },
-      {
-        "code": "BK1334",
-        "name": "光学元件",
-        "change_pct": 0.25,
-        "turnover": 12209384894.0,
-        "main_net": -95318896.0,
-        "main_pct": -0.78,
-        "up": 17.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1375",
-        "name": "光伏发电",
-        "change_pct": 0.24,
-        "turnover": 2772394186.0,
-        "main_net": 138917070.0,
-        "main_pct": 5.01,
-        "up": 3.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1027",
-        "name": "小金属",
-        "change_pct": 0.24,
-        "turnover": 11472718455.0,
-        "main_net": 160405008.0,
-        "main_pct": 1.4,
-        "up": 14.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1462",
-        "name": "玻纤制造",
-        "change_pct": 0.23,
-        "turnover": 4789491400.0,
-        "main_net": -75185104.0,
-        "main_pct": -1.57,
-        "up": 4.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1548",
-        "name": "综合电商",
-        "change_pct": 0.22,
-        "turnover": 168072152.0,
-        "main_net": 749302.0,
-        "main_pct": 0.45,
-        "up": 1.0,
+        "change_pct": 2.75,
+        "turnover": 2957542562.0,
+        "main_net": 119649504.0,
+        "main_pct": 4.05,
+        "up": 15.0,
         "down": 0.0
       },
       {
-        "code": "BK1624",
-        "name": "其他小金属",
-        "change_pct": 0.18,
-        "turnover": 4823798232.0,
-        "main_net": 104041296.0,
-        "main_pct": 2.16,
-        "up": 9.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1418",
-        "name": "氯碱",
-        "change_pct": 0.15,
-        "turnover": 1607199372.0,
-        "main_net": 147235048.0,
-        "main_pct": 9.16,
-        "up": 2.0,
-        "down": 11.0
-      },
-      {
-        "code": "BK1327",
-        "name": "分立器件",
-        "change_pct": 0.14,
-        "turnover": 17604148015.0,
-        "main_net": 941883696.0,
-        "main_pct": 5.35,
-        "up": 9.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1207",
-        "name": "计算机",
-        "change_pct": 0.12,
-        "turnover": 117488783806.0,
-        "main_net": -2078910208.0,
-        "main_pct": -1.77,
-        "up": 152.0,
-        "down": 193.0
-      },
-      {
-        "code": "BK1451",
-        "name": "厨房电器",
-        "change_pct": 0.11,
-        "turnover": 434663359.0,
-        "main_net": -11724350.0,
-        "main_pct": -2.7,
-        "up": 1.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1590",
-        "name": "其他通信设备",
-        "change_pct": 0.11,
-        "turnover": 1284295159.0,
-        "main_net": 21143885.0,
-        "main_pct": 1.65,
-        "up": 6.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1325",
-        "name": "半导体材料",
-        "change_pct": 0.1,
-        "turnover": 25944577721.0,
-        "main_net": -383338560.0,
-        "main_pct": -1.48,
-        "up": 14.0,
+        "code": "BK1215",
+        "name": "通信",
+        "change_pct": 2.74,
+        "turnover": 88303600409.0,
+        "main_net": 424101632.0,
+        "main_pct": 0.48,
+        "up": 119.0,
         "down": 16.0
       },
       {
-        "code": "BK1545",
-        "name": "特种纸",
-        "change_pct": 0.09,
-        "turnover": 2213913136.0,
-        "main_net": 531949073.0,
-        "main_pct": 24.03,
-        "up": 3.0,
-        "down": 11.0
-      },
-      {
-        "code": "BK1529",
-        "name": "汽车电子电气系统",
-        "change_pct": 0.05,
-        "turnover": 7322630210.0,
-        "main_net": 94793392.0,
-        "main_pct": 1.29,
-        "up": 17.0,
-        "down": 25.0
-      },
-      {
-        "code": "BK1397",
-        "name": "磨具磨料",
-        "change_pct": 0.05,
-        "turnover": 3361547485.0,
-        "main_net": -60575410.0,
-        "main_pct": -1.8,
-        "up": 6.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1261",
-        "name": "种植业",
-        "change_pct": 0.03,
-        "turnover": 3245212679.0,
-        "main_net": 222363907.0,
-        "main_pct": 6.85,
-        "up": 11.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1445",
-        "name": "安防设备",
-        "change_pct": 0.02,
-        "turnover": 3600167731.0,
-        "main_net": -4497312.0,
-        "main_pct": -0.12,
-        "up": 10.0,
-        "down": 14.0
-      },
-      {
-        "code": "BK0458",
-        "name": "仪器仪表",
-        "change_pct": 0.01,
-        "turnover": 14751871803.0,
-        "main_net": 494230080.0,
-        "main_pct": 3.35,
-        "up": 26.0,
-        "down": 39.0
-      },
-      {
-        "code": "BK1424",
-        "name": "氟化工",
-        "change_pct": -0.04,
-        "turnover": 2888069564.0,
-        "main_net": -103151277.0,
-        "main_pct": -3.57,
-        "up": 6.0,
+        "code": "BK1218",
+        "name": "出版",
+        "change_pct": 2.73,
+        "turnover": 4582350930.0,
+        "main_net": 236227570.0,
+        "main_pct": 5.16,
+        "up": 24.0,
         "down": 4.0
-      },
-      {
-        "code": "BK1411",
-        "name": "非金属材料Ⅲ",
-        "change_pct": -0.04,
-        "turnover": 2252697473.0,
-        "main_net": 53996112.0,
-        "main_pct": 2.4,
-        "up": 8.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1020",
-        "name": "非金属材料Ⅱ",
-        "change_pct": -0.04,
-        "turnover": 2252697473.0,
-        "main_net": 53996112.0,
-        "main_pct": 2.4,
-        "up": 8.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1288",
-        "name": "金属新材料",
-        "change_pct": -0.05,
-        "turnover": 5854098014.0,
-        "main_net": -8427151.0,
-        "main_pct": -0.14,
-        "up": 14.0,
-        "down": 21.0
-      },
-      {
-        "code": "BK1256",
-        "name": "农产品加工",
-        "change_pct": -0.07,
-        "turnover": 7170346323.0,
-        "main_net": -257648304.0,
-        "main_pct": -3.59,
-        "up": 4.0,
-        "down": 24.0
-      },
-      {
-        "code": "BK1395",
-        "name": "机床工具",
-        "change_pct": -0.07,
-        "turnover": 4417122937.0,
-        "main_net": -141157537.0,
-        "main_pct": -3.2,
-        "up": 9.0,
-        "down": 12.0
-      },
-      {
-        "code": "BK1431",
-        "name": "有机硅",
-        "change_pct": -0.07,
-        "turnover": 1175269181.0,
-        "main_net": 13552530.0,
-        "main_pct": 1.15,
-        "up": 4.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1440",
-        "name": "其他塑料制品",
-        "change_pct": -0.08,
-        "turnover": 2364991861.0,
-        "main_net": 62384331.0,
-        "main_pct": 2.64,
-        "up": 6.0,
-        "down": 16.0
-      },
-      {
-        "code": "BK1526",
-        "name": "底盘与发动机系统",
-        "change_pct": -0.08,
-        "turnover": 32554458300.0,
-        "main_net": 164898640.0,
-        "main_pct": 0.51,
-        "up": 37.0,
-        "down": 76.0
-      },
-      {
-        "code": "BK1385",
-        "name": "航天装备Ⅲ",
-        "change_pct": -0.09,
-        "turnover": 1812147228.0,
-        "main_net": 40524651.0,
-        "main_pct": 2.24,
-        "up": 3.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1232",
-        "name": "航天装备Ⅱ",
-        "change_pct": -0.09,
-        "turnover": 1812147228.0,
-        "main_net": 40524651.0,
-        "main_pct": 2.24,
-        "up": 3.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1456",
-        "name": "其他家电Ⅲ",
-        "change_pct": -0.11,
-        "turnover": 149590619.0,
-        "main_net": 7145514.0,
-        "main_pct": 4.78,
-        "up": 1.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1243",
-        "name": "其他家电Ⅱ",
-        "change_pct": -0.11,
-        "turnover": 149590619.0,
-        "main_net": 7145514.0,
-        "main_pct": 4.78,
-        "up": 1.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK0478",
-        "name": "有色金属",
-        "change_pct": -0.11,
-        "turnover": 46977935885.0,
-        "main_net": -50301888.0,
-        "main_pct": -0.11,
-        "up": 58.0,
-        "down": 84.0
-      },
-      {
-        "code": "BK0481",
-        "name": "汽车零部件",
-        "change_pct": -0.12,
-        "turnover": 58570880058.0,
-        "main_net": 97728512.0,
-        "main_pct": 0.17,
-        "up": 87.0,
-        "down": 183.0
-      },
-      {
-        "code": "BK1406",
-        "name": "印刷包装机械",
-        "change_pct": -0.14,
-        "turnover": 1705673804.0,
-        "main_net": 70188968.0,
-        "main_pct": 4.12,
-        "up": 3.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1294",
-        "name": "门户网站",
-        "change_pct": -0.14,
-        "turnover": 1526934639.0,
-        "main_net": -349927.0,
-        "main_pct": -0.02,
-        "up": 3.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1205",
-        "name": "机械设备",
-        "change_pct": -0.15,
-        "turnover": 131276774763.0,
-        "main_net": 1596816640.0,
-        "main_pct": 1.22,
-        "up": 224.0,
-        "down": 394.0
-      },
-      {
-        "code": "BK1589",
-        "name": "通信应用增值服务",
-        "change_pct": -0.15,
-        "turnover": 7869122648.0,
-        "main_net": -191720960.0,
-        "main_pct": -2.44,
-        "up": 8.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1358",
-        "name": "保险Ⅲ",
-        "change_pct": -0.17,
-        "turnover": 4167481912.0,
-        "main_net": -51185904.0,
-        "main_pct": -1.23,
-        "up": 3.0,
-        "down": 1.0
-      }
-    ],
-    "by_change_down": [
-      {
-        "code": "BK1295",
-        "name": "其他数字媒体",
-        "change_pct": -7.07,
-        "turnover": 3711840196.0,
-        "main_net": -221768064.0,
-        "main_pct": -5.97,
-        "up": 0.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1321",
-        "name": "火电设备",
-        "change_pct": -4.96,
-        "turnover": 270846936.0,
-        "main_net": -335359.0,
-        "main_pct": -0.12,
-        "up": 0.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1514",
-        "name": "水产养殖",
-        "change_pct": -4.85,
-        "turnover": 1099942185.0,
-        "main_net": -169895043.0,
-        "main_pct": -15.45,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1559",
-        "name": "餐饮",
-        "change_pct": -4.71,
-        "turnover": 579391814.0,
-        "main_net": -28091409.0,
-        "main_pct": -4.85,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1563",
-        "name": "自然景区",
-        "change_pct": -4.43,
-        "turnover": 3407482819.0,
-        "main_net": -220044016.0,
-        "main_pct": -6.46,
-        "up": 1.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1551",
-        "name": "百货",
-        "change_pct": -4.37,
-        "turnover": 4902458419.0,
-        "main_net": 78066304.0,
-        "main_pct": 1.59,
-        "up": 2.0,
-        "down": 18.0
-      },
-      {
-        "code": "BK1562",
-        "name": "人工景区",
-        "change_pct": -4.27,
-        "turnover": 958431838.0,
-        "main_net": -78771938.0,
-        "main_pct": -8.22,
-        "up": 1.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1552",
-        "name": "超市",
-        "change_pct": -4.13,
-        "turnover": 2263340999.0,
-        "main_net": -217988188.0,
-        "main_pct": -9.63,
-        "up": 0.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1271",
-        "name": "酒店餐饮",
-        "change_pct": -4.05,
-        "turnover": 1625961813.0,
-        "main_net": -136114882.0,
-        "main_pct": -8.37,
-        "up": 0.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1272",
-        "name": "旅游及景区",
-        "change_pct": -3.97,
-        "turnover": 5082692967.0,
-        "main_net": -326284544.0,
-        "main_pct": -6.42,
-        "up": 3.0,
-        "down": 25.0
-      },
-      {
-        "code": "BK1260",
-        "name": "渔业",
-        "change_pct": -3.87,
-        "turnover": 1299532379.0,
-        "main_net": -185998380.0,
-        "main_pct": -14.31,
-        "up": 0.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1300",
-        "name": "院线",
-        "change_pct": -3.69,
-        "turnover": 1197460309.0,
-        "main_net": -72548575.0,
-        "main_pct": -6.06,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1560",
-        "name": "酒店",
-        "change_pct": -3.62,
-        "turnover": 1046569999.0,
-        "main_net": -108023481.0,
-        "main_pct": -10.32,
-        "up": 0.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1498",
-        "name": "品牌化妆品",
-        "change_pct": -3.43,
-        "turnover": 1852832938.0,
-        "main_net": -179454246.0,
-        "main_pct": -9.69,
-        "up": 0.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1222",
-        "name": "影视院线",
-        "change_pct": -3.35,
-        "turnover": 6200502883.0,
-        "main_net": -511882656.0,
-        "main_pct": -8.26,
-        "up": 0.0,
-        "down": 18.0
-      },
-      {
-        "code": "BK1499",
-        "name": "医美服务",
-        "change_pct": -3.35,
-        "turnover": 245380046.0,
-        "main_net": -33349746.0,
-        "main_pct": -13.59,
-        "up": 0.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1299",
-        "name": "影视动漫制作",
-        "change_pct": -3.26,
-        "turnover": 5003042573.0,
-        "main_net": -439334080.0,
-        "main_pct": -8.78,
-        "up": 0.0,
-        "down": 14.0
-      },
-      {
-        "code": "BK1269",
-        "name": "旅游零售Ⅱ",
-        "change_pct": -3.22,
-        "turnover": 1526684065.0,
-        "main_net": -125816260.0,
-        "main_pct": -8.24,
-        "up": 0.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1549",
-        "name": "旅游零售Ⅲ",
-        "change_pct": -3.22,
-        "turnover": 1526684065.0,
-        "main_net": -125816260.0,
-        "main_pct": -8.24,
-        "up": 0.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK0482",
-        "name": "一般零售",
-        "change_pct": -3.19,
-        "turnover": 10316365634.0,
-        "main_net": -336038672.0,
-        "main_pct": -3.26,
-        "up": 4.0,
-        "down": 59.0
-      },
-      {
-        "code": "BK1507",
-        "name": "宠物食品",
-        "change_pct": -3.14,
-        "turnover": 404018947.0,
-        "main_net": -42868132.0,
-        "main_pct": -10.61,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1561",
-        "name": "旅游综合",
-        "change_pct": -3.1,
-        "turnover": 716778308.0,
-        "main_net": -27468587.0,
-        "main_pct": -3.83,
-        "up": 1.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1510",
-        "name": "其他养殖",
-        "change_pct": -3.08,
-        "turnover": 280586946.0,
-        "main_net": -34888760.0,
-        "main_pct": -12.43,
-        "up": 0.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1581",
-        "name": "预加工食品",
-        "change_pct": -3.0,
-        "turnover": 1294650541.0,
-        "main_net": -54077772.0,
-        "main_pct": -4.18,
-        "up": 0.0,
-        "down": 11.0
-      },
-      {
-        "code": "BK1583",
-        "name": "零食",
-        "change_pct": -2.94,
-        "turnover": 1510903592.0,
-        "main_net": -94445994.0,
-        "main_pct": -6.25,
-        "up": 0.0,
-        "down": 10.0
-      },
-      {
-        "code": "BK1450",
-        "name": "空调",
-        "change_pct": -2.93,
-        "turnover": 5066431897.0,
-        "main_net": -450255296.0,
-        "main_pct": -8.89,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1239",
-        "name": "白色家电",
-        "change_pct": -2.92,
-        "turnover": 7103531918.0,
-        "main_net": -608418896.0,
-        "main_pct": -8.57,
-        "up": 0.0,
-        "down": 11.0
-      },
-      {
-        "code": "BK1449",
-        "name": "冰洗",
-        "change_pct": -2.92,
-        "turnover": 2037100020.0,
-        "main_net": -158163611.0,
-        "main_pct": -7.76,
-        "up": 0.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1495",
-        "name": "生活用纸",
-        "change_pct": -2.92,
-        "turnover": 1597433723.0,
-        "main_net": 259635788.0,
-        "main_pct": 16.25,
-        "up": 1.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1582",
-        "name": "烘焙食品",
-        "change_pct": -2.9,
-        "turnover": 869476669.0,
-        "main_net": -58926583.0,
-        "main_pct": -6.78,
-        "up": 0.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1251",
-        "name": "个护用品",
-        "change_pct": -2.88,
-        "turnover": 1856387794.0,
-        "main_net": 258838933.0,
-        "main_pct": 13.94,
-        "up": 1.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1553",
-        "name": "多业态零售",
-        "change_pct": -2.85,
-        "turnover": 1715116047.0,
-        "main_net": -57008753.0,
-        "main_pct": -3.32,
-        "up": 0.0,
-        "down": 15.0
-      },
-      {
-        "code": "BK1281",
-        "name": "休闲食品",
-        "change_pct": -2.84,
-        "turnover": 2523671490.0,
-        "main_net": -156692046.0,
-        "main_pct": -6.21,
-        "up": 0.0,
-        "down": 22.0
-      },
-      {
-        "code": "BK1491",
-        "name": "端到端供应链服务",
-        "change_pct": -2.82,
-        "turnover": 820994112.0,
-        "main_net": -56807638.0,
-        "main_pct": -6.92,
-        "up": 0.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1496",
-        "name": "洗护用品",
-        "change_pct": -2.79,
-        "turnover": 258954071.0,
-        "main_net": -796853.0,
-        "main_pct": -0.31,
-        "up": 0.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1508",
-        "name": "畜禽饲料",
-        "change_pct": -2.74,
-        "turnover": 834665497.0,
-        "main_net": -57436240.0,
-        "main_pct": -6.88,
-        "up": 0.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1258",
-        "name": "饲料",
-        "change_pct": -2.7,
-        "turnover": 2041522970.0,
-        "main_net": -101881632.0,
-        "main_pct": -4.99,
-        "up": 0.0,
-        "down": 17.0
-      },
-      {
-        "code": "BK1035",
-        "name": "美容护理",
-        "change_pct": -2.6,
-        "turnover": 4665774745.0,
-        "main_net": -23153060.0,
-        "main_pct": -0.5,
-        "up": 2.0,
-        "down": 33.0
-      },
-      {
-        "code": "BK1585",
-        "name": "乳品",
-        "change_pct": -2.57,
-        "turnover": 4495234926.0,
-        "main_net": -240992320.0,
-        "main_pct": -5.36,
-        "up": 0.0,
-        "down": 21.0
-      },
-      {
-        "code": "BK1513",
-        "name": "海洋捕捞",
-        "change_pct": -2.56,
-        "turnover": 199590193.0,
-        "main_net": -16103332.0,
-        "main_pct": -8.07,
-        "up": 0.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1519",
-        "name": "电动乘用车",
-        "change_pct": -2.49,
-        "turnover": 4531408506.0,
-        "main_net": -280318224.0,
-        "main_pct": -6.19,
-        "up": 0.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1458",
-        "name": "个护小家电",
-        "change_pct": -2.49,
-        "turnover": 444500751.0,
-        "main_net": -12163819.0,
-        "main_pct": -2.74,
-        "up": 1.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1523",
-        "name": "汽车经销商",
-        "change_pct": -2.48,
-        "turnover": 92043238.0,
-        "main_net": -3890368.0,
-        "main_pct": -4.23,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1028",
-        "name": "燃气Ⅱ",
-        "change_pct": -2.46,
-        "turnover": 4658456828.0,
-        "main_net": -246222395.0,
-        "main_pct": -5.29,
-        "up": 2.0,
-        "down": 27.0
-      },
-      {
-        "code": "BK1381",
-        "name": "燃气Ⅲ",
-        "change_pct": -2.46,
-        "turnover": 4658456828.0,
-        "main_net": -246222395.0,
-        "main_pct": -5.29,
-        "up": 2.0,
-        "down": 27.0
-      },
-      {
-        "code": "BK1252",
-        "name": "化妆品",
-        "change_pct": -2.44,
-        "turnover": 2050193683.0,
-        "main_net": -188196782.0,
-        "main_pct": -9.18,
-        "up": 0.0,
-        "down": 16.0
-      },
-      {
-        "code": "BK1282",
-        "name": "饮料乳品",
-        "change_pct": -2.39,
-        "turnover": 6449395777.0,
-        "main_net": -319309600.0,
-        "main_pct": -4.95,
-        "up": 1.0,
-        "down": 29.0
-      },
-      {
-        "code": "BK1213",
-        "name": "商贸零售",
-        "change_pct": -2.39,
-        "turnover": 15864609086.0,
-        "main_net": -487740592.0,
-        "main_pct": -3.07,
-        "up": 7.0,
-        "down": 99.0
-      },
-      {
-        "code": "BK1469",
-        "name": "涂料",
-        "change_pct": -2.37,
-        "turnover": 245511362.0,
-        "main_net": -7720536.0,
-        "main_pct": -3.14,
-        "up": 0.0,
-        "down": 2.0
-      },
-      {
-        "code": "BK1253",
-        "name": "医疗美容",
-        "change_pct": -2.36,
-        "turnover": 759193267.0,
-        "main_net": -93795218.0,
-        "main_pct": -12.35,
-        "up": 1.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1584",
-        "name": "熟食",
-        "change_pct": -2.36,
-        "turnover": 143291229.0,
-        "main_net": -3319474.0,
-        "main_pct": -2.32,
-        "up": 0.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1541",
-        "name": "卫浴制品",
-        "change_pct": -2.3,
-        "turnover": 674340153.0,
-        "main_net": -28051605.0,
-        "main_pct": -4.16,
-        "up": 0.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1353",
-        "name": "家纺",
-        "change_pct": -2.28,
-        "turnover": 468849993.0,
-        "main_net": 12871413.0,
-        "main_pct": 2.75,
-        "up": 1.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1558",
-        "name": "学历教育",
-        "change_pct": -2.26,
-        "turnover": 231864002.0,
-        "main_net": -12118847.0,
-        "main_pct": -5.23,
-        "up": 0.0,
-        "down": 3.0
-      },
-      {
-        "code": "BK1473",
-        "name": "园林工程",
-        "change_pct": -2.25,
-        "turnover": 1183598938.0,
-        "main_net": -11940897.0,
-        "main_pct": -1.01,
-        "up": 2.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1511",
-        "name": "肉鸡养殖",
-        "change_pct": -2.23,
-        "turnover": 591002376.0,
-        "main_net": -32313326.0,
-        "main_pct": -5.47,
-        "up": 0.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK1379",
-        "name": "热力服务",
-        "change_pct": -2.22,
-        "turnover": 3178439682.0,
-        "main_net": -255523755.0,
-        "main_pct": -8.04,
-        "up": 3.0,
-        "down": 15.0
-      },
-      {
-        "code": "BK1214",
-        "name": "社会服务",
-        "change_pct": -2.21,
-        "turnover": 11770459370.0,
-        "main_net": -560672752.0,
-        "main_pct": -4.76,
-        "up": 12.0,
-        "down": 80.0
-      },
-      {
-        "code": "BK0725",
-        "name": "装修装饰Ⅱ",
-        "change_pct": -2.19,
-        "turnover": 2062479539.0,
-        "main_net": -72277950.0,
-        "main_pct": -3.5,
-        "up": 4.0,
-        "down": 16.0
-      },
-      {
-        "code": "BK1478",
-        "name": "装修装饰Ⅲ",
-        "change_pct": -2.19,
-        "turnover": 2062479539.0,
-        "main_net": -72277950.0,
-        "main_pct": -3.5,
-        "up": 4.0,
-        "down": 16.0
-      },
-      {
-        "code": "BK1280",
-        "name": "食品加工",
-        "change_pct": -2.18,
-        "turnover": 2738600849.0,
-        "main_net": -110321343.0,
-        "main_pct": -4.03,
-        "up": 0.0,
-        "down": 28.0
-      },
-      {
-        "code": "BK1262",
-        "name": "乘用车",
-        "change_pct": -2.18,
-        "turnover": 6663367740.0,
-        "main_net": -364819232.0,
-        "main_pct": -5.47,
-        "up": 0.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1509",
-        "name": "水产饲料",
-        "change_pct": -2.17,
-        "turnover": 802838526.0,
-        "main_net": -1577267.0,
-        "main_pct": -0.2,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1539",
-        "name": "定制家居",
-        "change_pct": -2.16,
-        "turnover": 583839567.0,
-        "main_net": -30877326.0,
-        "main_pct": -5.29,
-        "up": 1.0,
-        "down": 12.0
-      },
-      {
-        "code": "BK1531",
-        "name": "商用载客车",
-        "change_pct": -2.16,
-        "turnover": 585908545.0,
-        "main_net": 3161956.0,
-        "main_pct": 0.54,
-        "up": 0.0,
-        "down": 5.0
-      },
-      {
-        "code": "BK1305",
-        "name": "燃料电池",
-        "change_pct": -2.12,
-        "turnover": 35483907.0,
-        "main_net": -1752171.0,
-        "main_pct": -4.94,
-        "up": 0.0,
-        "down": 1.0
-      },
-      {
-        "code": "BK1577",
-        "name": "啤酒",
-        "change_pct": -2.08,
-        "turnover": 1297381436.0,
-        "main_net": -61983041.0,
-        "main_pct": -4.78,
-        "up": 0.0,
-        "down": 7.0
-      },
-      {
-        "code": "BK0438",
-        "name": "食品饮料",
-        "change_pct": -2.07,
-        "turnover": 31392146010.0,
-        "main_net": -1972642992.0,
-        "main_pct": -6.28,
-        "up": 7.0,
-        "down": 125.0
-      },
-      {
-        "code": "BK1520",
-        "name": "综合乘用车",
-        "change_pct": -2.02,
-        "turnover": 2131959234.0,
-        "main_net": -84501026.0,
-        "main_pct": -3.96,
-        "up": 0.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1259",
-        "name": "养殖业",
-        "change_pct": -2.0,
-        "turnover": 4448047504.0,
-        "main_net": -270439827.0,
-        "main_pct": -6.08,
-        "up": 1.0,
-        "down": 20.0
-      },
-      {
-        "code": "BK1234",
-        "name": "环保设备Ⅱ",
-        "change_pct": -2.0,
-        "turnover": 2074044578.0,
-        "main_net": -162972392.0,
-        "main_pct": -7.86,
-        "up": 1.0,
-        "down": 25.0
-      },
-      {
-        "code": "BK1387",
-        "name": "环保设备Ⅲ",
-        "change_pct": -2.0,
-        "turnover": 2074044578.0,
-        "main_net": -162972392.0,
-        "main_pct": -7.86,
-        "up": 1.0,
-        "down": 25.0
-      },
-      {
-        "code": "BK1479",
-        "name": "航空运输",
-        "change_pct": -1.99,
-        "turnover": 2187778593.0,
-        "main_net": -62298944.0,
-        "main_pct": -2.85,
-        "up": 0.0,
-        "down": 9.0
-      },
-      {
-        "code": "BK1586",
-        "name": "软饮料",
-        "change_pct": -1.98,
-        "turnover": 1954160850.0,
-        "main_net": -78317300.0,
-        "main_pct": -4.01,
-        "up": 1.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1373",
-        "name": "电能综合服务",
-        "change_pct": -1.97,
-        "turnover": 1530528179.0,
-        "main_net": -50349169.0,
-        "main_pct": -3.29,
-        "up": 0.0,
-        "down": 14.0
-      },
-      {
-        "code": "BK1457",
-        "name": "厨房小家电",
-        "change_pct": -1.95,
-        "turnover": 5407893847.0,
-        "main_net": 215447888.0,
-        "main_pct": 3.98,
-        "up": 3.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK1452",
-        "name": "卫浴电器",
-        "change_pct": -1.93,
-        "turnover": 472117161.0,
-        "main_net": -61168499.0,
-        "main_pct": -12.96,
-        "up": 0.0,
-        "down": 3.0
       },
       {
         "code": "BK1522",
         "name": "其他运输设备",
-        "change_pct": -1.92,
-        "turnover": 1261603063.0,
-        "main_net": -88114836.0,
-        "main_pct": -6.98,
-        "up": 2.0,
-        "down": 10.0
+        "change_pct": 2.72,
+        "turnover": 905158317.0,
+        "main_net": -22626040.0,
+        "main_pct": -2.5,
+        "up": 12.0,
+        "down": 0.0
       },
       {
-        "code": "BK1601",
-        "name": "医院",
-        "change_pct": -1.89,
-        "turnover": 2445940279.0,
-        "main_net": -220387972.0,
-        "main_pct": -9.01,
-        "up": 2.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1348",
-        "name": "辅料",
-        "change_pct": -1.88,
-        "turnover": 577208192.0,
-        "main_net": 8693487.0,
-        "main_pct": 1.51,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1554",
-        "name": "商业物业经营",
-        "change_pct": -1.88,
-        "turnover": 1435450167.0,
-        "main_net": -139108055.0,
-        "main_pct": -9.69,
-        "up": 2.0,
+        "code": "BK1211",
+        "name": "汽车",
+        "change_pct": 2.66,
+        "turnover": 66500820628.0,
+        "main_net": 2095562240.0,
+        "main_pct": 3.15,
+        "up": 314.0,
         "down": 18.0
+      }
+    ],
+    "by_change_down": [
+      {
+        "code": "BK1548",
+        "name": "综合电商",
+        "change_pct": -4.84,
+        "turnover": 247310160.0,
+        "main_net": -39137873.0,
+        "main_pct": -15.83,
+        "up": 1.0,
+        "down": 1.0
       },
       {
-        "code": "BK1344",
-        "name": "产业地产",
-        "change_pct": -1.87,
-        "turnover": 1805642347.0,
-        "main_net": -215566075.0,
-        "main_pct": -11.94,
+        "code": "BK1321",
+        "name": "火电设备",
+        "change_pct": -2.97,
+        "turnover": 497450375.0,
+        "main_net": -12399628.0,
+        "main_pct": -2.49,
         "up": 1.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1469",
+        "name": "涂料",
+        "change_pct": -2.51,
+        "turnover": 169369694.0,
+        "main_net": -2301524.0,
+        "main_pct": -1.36,
+        "up": 0.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1617",
+        "name": "黄金",
+        "change_pct": -2.23,
+        "turnover": 12983924510.0,
+        "main_net": -1340821648.0,
+        "main_pct": -10.33,
+        "up": 0.0,
+        "down": 11.0
+      },
+      {
+        "code": "BK0732",
+        "name": "贵金属",
+        "change_pct": -2.0,
+        "turnover": 14808663674.0,
+        "main_net": -1396194576.0,
+        "main_pct": -9.43,
+        "up": 0.0,
         "down": 14.0
       },
       {
         "code": "BK1376",
         "name": "核力发电",
-        "change_pct": -1.82,
-        "turnover": 1595221068.0,
-        "main_net": -73280363.0,
-        "main_pct": -4.59,
+        "change_pct": -1.91,
+        "turnover": 2908377874.0,
+        "main_net": -106013696.0,
+        "main_pct": -3.65,
         "up": 0.0,
         "down": 3.0
       },
       {
-        "code": "BK1454",
-        "name": "其他黑色家电",
-        "change_pct": -1.81,
-        "turnover": 908140881.0,
-        "main_net": -37087807.0,
-        "main_pct": -4.08,
-        "up": 1.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1377",
-        "name": "火力发电",
-        "change_pct": -1.81,
-        "turnover": 9521314961.0,
-        "main_net": -536858864.0,
-        "main_pct": -5.64,
-        "up": 3.0,
-        "down": 31.0
-      },
-      {
-        "code": "BK0420",
-        "name": "航空机场",
-        "change_pct": -1.78,
-        "turnover": 2802135865.0,
-        "main_net": -79225504.0,
-        "main_pct": -2.83,
+        "code": "BK1499",
+        "name": "医美服务",
+        "change_pct": -1.57,
+        "turnover": 164781939.0,
+        "main_net": -12802019.0,
+        "main_pct": -7.77,
         "up": 0.0,
-        "down": 14.0
-      },
-      {
-        "code": "BK1607",
-        "name": "医药流通",
-        "change_pct": -1.78,
-        "turnover": 1584733319.0,
-        "main_net": -126739306.0,
-        "main_pct": -8.0,
-        "up": 0.0,
-        "down": 24.0
-      },
-      {
-        "code": "BK1040",
-        "name": "中药Ⅱ",
-        "change_pct": -1.77,
-        "turnover": 7876499869.0,
-        "main_net": -358233456.0,
-        "main_pct": -4.55,
-        "up": 2.0,
-        "down": 63.0
-      },
-      {
-        "code": "BK1608",
-        "name": "中药Ⅲ",
-        "change_pct": -1.77,
-        "turnover": 7876499869.0,
-        "main_net": -358233456.0,
-        "main_pct": -4.55,
-        "up": 2.0,
-        "down": 63.0
-      },
-      {
-        "code": "BK1352",
-        "name": "非运动服装",
-        "change_pct": -1.77,
-        "turnover": 2592706508.0,
-        "main_net": -58798892.0,
-        "main_pct": -2.27,
-        "up": 4.0,
-        "down": 29.0
-      },
-      {
-        "code": "BK1311",
-        "name": "输变电设备",
-        "change_pct": -1.76,
-        "turnover": 8921699975.0,
-        "main_net": -339587568.0,
-        "main_pct": -3.81,
-        "up": 6.0,
-        "down": 24.0
-      },
-      {
-        "code": "BK1357",
-        "name": "钟表珠宝",
-        "change_pct": -1.73,
-        "turnover": 2028096527.0,
-        "main_net": -56739083.0,
-        "main_pct": -2.8,
-        "up": 2.0,
-        "down": 13.0
-      },
-      {
-        "code": "BK1580",
-        "name": "肉制品",
-        "change_pct": -1.72,
-        "turnover": 741205196.0,
-        "main_net": -31114736.0,
-        "main_pct": -4.2,
-        "up": 0.0,
-        "down": 8.0
-      },
-      {
-        "code": "BK0427",
-        "name": "公用事业",
-        "change_pct": -1.72,
-        "turnover": 30275131098.0,
-        "main_net": -1341468128.0,
-        "main_pct": -4.43,
-        "up": 14.0,
-        "down": 126.0
-      },
-      {
-        "code": "BK1247",
-        "name": "基础建设",
-        "change_pct": -1.72,
-        "turnover": 4588944001.0,
-        "main_net": -235964096.0,
-        "main_pct": -5.14,
-        "up": 4.0,
-        "down": 33.0
-      },
-      {
-        "code": "BK1500",
-        "name": "医美耗材",
-        "change_pct": -1.7,
-        "turnover": 513813221.0,
-        "main_net": -60445472.0,
-        "main_pct": -11.76,
-        "up": 1.0,
         "down": 2.0
-      },
-      {
-        "code": "BK1355",
-        "name": "运动服装",
-        "change_pct": -1.7,
-        "turnover": 330670924.0,
-        "main_net": -4174275.0,
-        "main_pct": -1.26,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1517",
-        "name": "食用菌",
-        "change_pct": -1.7,
-        "turnover": 128567185.0,
-        "main_net": -471156.0,
-        "main_pct": -0.37,
-        "up": 0.0,
-        "down": 4.0
-      },
-      {
-        "code": "BK1572",
-        "name": "油气及炼化工程",
-        "change_pct": -1.68,
-        "turnover": 697786060.0,
-        "main_net": -41291146.0,
-        "main_pct": -5.92,
-        "up": 0.0,
-        "down": 6.0
-      },
-      {
-        "code": "BK1388",
-        "name": "大气治理",
-        "change_pct": -1.68,
-        "turnover": 123066384.0,
-        "main_net": -5307029.0,
-        "main_pct": -4.31,
-        "up": 1.0,
-        "down": 5.0
-      }
-    ],
-    "by_money": [
-      {
-        "code": "BK0448",
-        "name": "通信设备",
-        "change_pct": 1.15,
-        "turnover": 106423879683.0,
-        "main_net": 6019744512.0,
-        "main_pct": 5.66
-      },
-      {
-        "code": "BK1215",
-        "name": "通信",
-        "change_pct": 0.68,
-        "turnover": 118103059639.0,
-        "main_net": 5668144384.0,
-        "main_pct": 4.8
-      },
-      {
-        "code": "BK1591",
-        "name": "通信网络设备及器件",
-        "change_pct": 1.31,
-        "turnover": 76857613871.0,
-        "main_net": 4874834176.0,
-        "main_pct": 6.34
-      },
-      {
-        "code": "BK1201",
-        "name": "电子",
-        "change_pct": 0.55,
-        "turnover": 351245740944.0,
-        "main_net": 3659876864.0,
-        "main_pct": 1.04
-      },
-      {
-        "code": "BK1037",
-        "name": "消费电子",
-        "change_pct": 0.98,
-        "turnover": 39029676625.0,
-        "main_net": 2400361872.0,
-        "main_pct": 6.15
-      },
-      {
-        "code": "BK1340",
-        "name": "印制电路板",
-        "change_pct": 1.56,
-        "turnover": 56590848525.0,
-        "main_net": 2269430528.0,
-        "main_pct": 4.01
-      },
-      {
-        "code": "BK0459",
-        "name": "元件",
-        "change_pct": 1.21,
-        "turnover": 63514083944.0,
-        "main_net": 2252511232.0,
-        "main_pct": 3.55
-      },
-      {
-        "code": "BK1338",
-        "name": "消费电子零部件及组装",
-        "change_pct": 1.01,
-        "turnover": 35883817481.0,
-        "main_net": 2240763200.0,
-        "main_pct": 6.24
-      },
-      {
-        "code": "BK1205",
-        "name": "机械设备",
-        "change_pct": -0.15,
-        "turnover": 131276774763.0,
-        "main_net": 1596816640.0,
-        "main_pct": 1.22
-      },
-      {
-        "code": "BK1237",
-        "name": "自动化设备",
-        "change_pct": 1.31,
-        "turnover": 40152576561.0,
-        "main_net": 1339445088.0,
-        "main_pct": 3.34
-      },
-      {
-        "code": "BK1408",
-        "name": "机器人",
-        "change_pct": 2.01,
-        "turnover": 15488222575.0,
-        "main_net": 1079915632.0,
-        "main_pct": 6.97
-      },
-      {
-        "code": "BK1326",
-        "name": "半导体设备",
-        "change_pct": 0.36,
-        "turnover": 42779265478.0,
-        "main_net": 971741952.0,
-        "main_pct": 2.27
-      },
-      {
-        "code": "BK1327",
-        "name": "分立器件",
-        "change_pct": 0.14,
-        "turnover": 17604148015.0,
-        "main_net": 941883696.0,
-        "main_pct": 5.35
-      },
-      {
-        "code": "BK1200",
-        "name": "电力设备",
-        "change_pct": -0.4,
-        "turnover": 97261297686.0,
-        "main_net": 881110016.0,
-        "main_pct": 0.91
-      },
-      {
-        "code": "BK1033",
-        "name": "电池",
-        "change_pct": 0.59,
-        "turnover": 37647365001.0,
-        "main_net": 829856224.0,
-        "main_pct": 2.2
-      },
-      {
-        "code": "BK1455",
-        "name": "家电零部件Ⅲ",
-        "change_pct": -0.76,
-        "turnover": 8610475054.0,
-        "main_net": 770863600.0,
-        "main_pct": 8.95
-      },
-      {
-        "code": "BK1242",
-        "name": "家电零部件Ⅱ",
-        "change_pct": -0.76,
-        "turnover": 8610475054.0,
-        "main_net": 770863600.0,
-        "main_pct": 8.95
-      },
-      {
-        "code": "BK1592",
-        "name": "通信线缆及配套",
-        "change_pct": 2.41,
-        "turnover": 13534234483.0,
-        "main_net": 755299440.0,
-        "main_pct": 5.58
-      },
-      {
-        "code": "BK1448",
-        "name": "横向通用软件",
-        "change_pct": 1.63,
-        "turnover": 14897379782.0,
-        "main_net": 666599584.0,
-        "main_pct": 4.47
-      },
-      {
-        "code": "BK1015",
-        "name": "能源金属",
-        "change_pct": 1.88,
-        "turnover": 8527287889.0,
-        "main_net": 619452160.0,
-        "main_pct": 7.26
-      },
-      {
-        "code": "BK1621",
-        "name": "锂",
-        "change_pct": 2.38,
-        "turnover": 6577472633.0,
-        "main_net": 618745856.0,
-        "main_pct": 9.41
-      },
-      {
-        "code": "BK0545",
-        "name": "通用设备",
-        "change_pct": -0.18,
-        "turnover": 54881846137.0,
-        "main_net": 616452352.0,
-        "main_pct": 1.12
-      },
-      {
-        "code": "BK1545",
-        "name": "特种纸",
-        "change_pct": 0.09,
-        "turnover": 2213913136.0,
-        "main_net": 531949073.0,
-        "main_pct": 24.03
-      },
-      {
-        "code": "BK1267",
-        "name": "造纸",
-        "change_pct": -0.34,
-        "turnover": 3023754042.0,
-        "main_net": 501049128.0,
-        "main_pct": 16.57
-      },
-      {
-        "code": "BK0458",
-        "name": "仪器仪表",
-        "change_pct": 0.01,
-        "turnover": 14751871803.0,
-        "main_net": 494230080.0,
-        "main_pct": 3.35
-      },
-      {
-        "code": "BK1307",
-        "name": "电机Ⅲ",
-        "change_pct": 0.85,
-        "turnover": 9362988076.0,
-        "main_net": 467622112.0,
-        "main_pct": 4.99
-      },
-      {
-        "code": "BK1030",
-        "name": "电机Ⅱ",
-        "change_pct": 0.85,
-        "turnover": 9362988076.0,
-        "main_net": 467622112.0,
-        "main_pct": 4.99
-      },
-      {
-        "code": "BK1031",
-        "name": "光伏设备",
-        "change_pct": -0.4,
-        "turnover": 16884651627.0,
-        "main_net": 404575008.0,
-        "main_pct": 2.4
-      },
-      {
-        "code": "BK1600",
-        "name": "医疗研发外包",
-        "change_pct": 0.73,
-        "turnover": 11153922775.0,
-        "main_net": 400222048.0,
-        "main_pct": 3.59
-      },
-      {
-        "code": "BK1293",
-        "name": "营销代理",
-        "change_pct": -0.26,
-        "turnover": 9806384792.0,
-        "main_net": 371283152.0,
-        "main_pct": 3.79
-      },
-      {
-        "code": "BK0737",
-        "name": "软件开发",
-        "change_pct": 0.35,
-        "turnover": 36269655338.0,
-        "main_net": 370511104.0,
-        "main_pct": 1.02
-      },
-      {
-        "code": "BK1593",
-        "name": "通信终端及配件",
-        "change_pct": 0.8,
-        "turnover": 14747736168.0,
-        "main_net": 368466944.0,
-        "main_pct": 2.5
-      },
-      {
-        "code": "BK1303",
-        "name": "锂电池",
-        "change_pct": 0.74,
-        "turnover": 17428345760.0,
-        "main_net": 337112400.0,
-        "main_pct": 1.93
-      },
-      {
-        "code": "BK1220",
-        "name": "广告营销",
-        "change_pct": -0.36,
-        "turnover": 10562006509.0,
-        "main_net": 290922656.0,
-        "main_pct": 2.75
-      },
-      {
-        "code": "BK1319",
-        "name": "硅料硅片",
-        "change_pct": 1.28,
-        "turnover": 2862288611.0,
-        "main_net": 275401653.0,
-        "main_pct": 9.62
-      },
-      {
-        "code": "BK1212",
-        "name": "轻工制造",
-        "change_pct": -1.12,
-        "turnover": 13444414893.0,
-        "main_net": 269426672.0,
-        "main_pct": 2.0
-      },
-      {
-        "code": "BK1495",
-        "name": "生活用纸",
-        "change_pct": -2.92,
-        "turnover": 1597433723.0,
-        "main_net": 259635788.0,
-        "main_pct": 16.25
-      },
-      {
-        "code": "BK1251",
-        "name": "个护用品",
-        "change_pct": -2.88,
-        "turnover": 1856387794.0,
-        "main_net": 258838933.0,
-        "main_pct": 13.94
-      },
-      {
-        "code": "BK1304",
-        "name": "锂电专用设备",
-        "change_pct": 0.35,
-        "turnover": 5485028692.0,
-        "main_net": 244726480.0,
-        "main_pct": 4.46
-      },
-      {
-        "code": "BK1396",
-        "name": "金属制品",
-        "change_pct": -0.2,
-        "turnover": 20140522520.0,
-        "main_net": 243924384.0,
-        "main_pct": 1.21
-      },
-      {
-        "code": "BK1625",
-        "name": "钨",
-        "change_pct": 1.26,
-        "turnover": 3179239820.0,
-        "main_net": 241025808.0,
-        "main_pct": 7.58
-      },
-      {
-        "code": "BK1302",
-        "name": "电池化学品",
-        "change_pct": 0.84,
-        "turnover": 12988204220.0,
-        "main_net": 228861360.0,
-        "main_pct": 1.76
-      },
-      {
-        "code": "BK1409",
-        "name": "激光设备",
-        "change_pct": 1.17,
-        "turnover": 7217273242.0,
-        "main_net": 224729376.0,
-        "main_pct": 3.11
-      },
-      {
-        "code": "BK1261",
-        "name": "种植业",
-        "change_pct": 0.03,
-        "turnover": 3245212679.0,
-        "main_net": 222363907.0,
-        "main_pct": 6.85
-      },
-      {
-        "code": "BK1457",
-        "name": "厨房小家电",
-        "change_pct": -1.95,
-        "turnover": 5407893847.0,
-        "main_net": 215447888.0,
-        "main_pct": 3.98
-      },
-      {
-        "code": "BK1518",
-        "name": "种子",
-        "change_pct": 1.3,
-        "turnover": 2161684478.0,
-        "main_net": 210283234.0,
-        "main_pct": 9.73
-      },
-      {
-        "code": "BK1392",
-        "name": "工程机械器件",
-        "change_pct": 0.79,
-        "turnover": 2438682337.0,
-        "main_net": 207437767.0,
-        "main_pct": 8.51
-      },
-      {
-        "code": "BK1318",
-        "name": "光伏主材",
-        "change_pct": 1.6,
-        "turnover": 1076245580.0,
-        "main_net": 196833442.0,
-        "main_pct": 18.29
       },
       {
         "code": "BK1611",
         "name": "国有大型银行Ⅲ",
-        "change_pct": 0.51,
-        "turnover": 9181038727.0,
-        "main_net": 184114992.0,
-        "main_pct": 2.01
-      },
-      {
-        "code": "BK1521",
-        "name": "摩托车",
-        "change_pct": 1.43,
-        "turnover": 2455108752.0,
-        "main_net": 171285638.0,
-        "main_pct": 6.98
-      },
-      {
-        "code": "BK0727",
-        "name": "医疗服务",
-        "change_pct": -0.28,
-        "turnover": 14776786686.0,
-        "main_net": 167443568.0,
-        "main_pct": 1.13
-      },
-      {
-        "code": "BK1526",
-        "name": "底盘与发动机系统",
-        "change_pct": -0.08,
-        "turnover": 32554458300.0,
-        "main_net": 164898640.0,
-        "main_pct": 0.51
-      },
-      {
-        "code": "BK1027",
-        "name": "小金属",
-        "change_pct": 0.24,
-        "turnover": 11472718455.0,
-        "main_net": 160405008.0,
-        "main_pct": 1.4
-      },
-      {
-        "code": "BK1337",
-        "name": "品牌消费电子",
-        "change_pct": 0.75,
-        "turnover": 3145859143.0,
-        "main_net": 159598974.0,
-        "main_pct": 5.07
-      },
-      {
-        "code": "BK1244",
-        "name": "小家电",
-        "change_pct": -1.6,
-        "turnover": 8802103222.0,
-        "main_net": 148351888.0,
-        "main_pct": 1.69
-      },
-      {
-        "code": "BK1418",
-        "name": "氯碱",
-        "change_pct": 0.15,
-        "turnover": 1607199372.0,
-        "main_net": 147235048.0,
-        "main_pct": 9.16
-      },
-      {
-        "code": "BK1493",
-        "name": "动力煤",
-        "change_pct": 1.5,
-        "turnover": 8666449811.0,
-        "main_net": 145448576.0,
-        "main_pct": 1.68
-      },
-      {
-        "code": "BK1375",
-        "name": "光伏发电",
-        "change_pct": 0.24,
-        "turnover": 2772394186.0,
-        "main_net": 138917070.0,
-        "main_pct": 5.01
-      },
-      {
-        "code": "BK1250",
-        "name": "煤炭开采",
-        "change_pct": 1.37,
-        "turnover": 11793538048.0,
-        "main_net": 127855376.0,
-        "main_pct": 1.08
-      },
-      {
-        "code": "BK1407",
-        "name": "工控设备",
-        "change_pct": 1.55,
-        "turnover": 10873128468.0,
-        "main_net": 114726560.0,
-        "main_pct": 1.06
-      },
-      {
-        "code": "BK0437",
-        "name": "煤炭",
-        "change_pct": 0.83,
-        "turnover": 12853038247.0,
-        "main_net": 112488640.0,
-        "main_pct": 0.88
-      },
-      {
-        "code": "BK1398",
-        "name": "其他通用设备",
-        "change_pct": -0.17,
-        "turnover": 8204115504.0,
-        "main_net": 107650400.0,
-        "main_pct": 1.31
-      },
-      {
-        "code": "BK1624",
-        "name": "其他小金属",
-        "change_pct": 0.18,
-        "turnover": 4823798232.0,
-        "main_net": 104041296.0,
-        "main_pct": 2.16
-      },
-      {
-        "code": "BK1524",
-        "name": "汽车综合服务",
-        "change_pct": 0.55,
-        "turnover": 997120953.0,
-        "main_net": 101153794.0,
-        "main_pct": 10.14
-      },
-      {
-        "code": "BK0481",
-        "name": "汽车零部件",
-        "change_pct": -0.12,
-        "turnover": 58570880058.0,
-        "main_net": 97728512.0,
-        "main_pct": 0.17
-      },
-      {
-        "code": "BK1016",
-        "name": "汽车服务",
-        "change_pct": -1.13,
-        "turnover": 1089164191.0,
-        "main_net": 97263437.0,
-        "main_pct": 8.93
-      },
-      {
-        "code": "BK1460",
-        "name": "照明设备Ⅲ",
-        "change_pct": -1.12,
-        "turnover": 2194663723.0,
-        "main_net": 96257503.0,
-        "main_pct": 4.39
-      },
-      {
-        "code": "BK1245",
-        "name": "照明设备Ⅱ",
-        "change_pct": -1.12,
-        "turnover": 2194663723.0,
-        "main_net": 96257503.0,
-        "main_pct": 4.39
-      },
-      {
-        "code": "BK1529",
-        "name": "汽车电子电气系统",
-        "change_pct": 0.05,
-        "turnover": 7322630210.0,
-        "main_net": 94793392.0,
-        "main_pct": 1.29
-      },
-      {
-        "code": "BK1547",
-        "name": "跨境电商",
-        "change_pct": -1.31,
-        "turnover": 1682474441.0,
-        "main_net": 88912438.0,
-        "main_pct": 5.28
-      },
-      {
-        "code": "BK0456",
-        "name": "家用电器",
-        "change_pct": -1.26,
-        "turnover": 31682112794.0,
-        "main_net": 87936672.0,
-        "main_pct": 0.28
-      },
-      {
-        "code": "BK1263",
-        "name": "摩托车及其他",
-        "change_pct": -0.48,
-        "turnover": 3716711816.0,
-        "main_net": 83170784.0,
-        "main_pct": 2.24
-      },
-      {
-        "code": "BK1551",
-        "name": "百货",
-        "change_pct": -4.37,
-        "turnover": 4902458419.0,
-        "main_net": 78066304.0,
-        "main_pct": 1.59
-      },
-      {
-        "code": "BK1401",
-        "name": "纺织服装设备",
-        "change_pct": -0.48,
-        "turnover": 1529056585.0,
-        "main_net": 74132447.0,
-        "main_pct": 4.85
-      },
-      {
-        "code": "BK1406",
-        "name": "印刷包装机械",
-        "change_pct": -0.14,
-        "turnover": 1705673804.0,
-        "main_net": 70188968.0,
-        "main_pct": 4.12
-      },
-      {
-        "code": "BK1618",
-        "name": "磁性材料",
-        "change_pct": 0.54,
-        "turnover": 2817028677.0,
-        "main_net": 68303128.0,
-        "main_pct": 2.42
-      },
-      {
-        "code": "BK1440",
-        "name": "其他塑料制品",
-        "change_pct": -0.08,
-        "turnover": 2364991861.0,
-        "main_net": 62384331.0,
-        "main_pct": 2.64
-      },
-      {
-        "code": "BK1623",
-        "name": "钼",
-        "change_pct": 0.8,
-        "turnover": 882781280.0,
-        "main_net": 59223343.0,
-        "main_pct": 6.71
-      },
-      {
-        "code": "BK1596",
-        "name": "其他生物制品",
-        "change_pct": -0.56,
-        "turnover": 4363713733.0,
-        "main_net": 56842017.0,
-        "main_pct": 1.3
-      },
-      {
-        "code": "BK1411",
-        "name": "非金属材料Ⅲ",
-        "change_pct": -0.04,
-        "turnover": 2252697473.0,
-        "main_net": 53996112.0,
-        "main_pct": 2.4
-      },
-      {
-        "code": "BK1020",
-        "name": "非金属材料Ⅱ",
-        "change_pct": -0.04,
-        "turnover": 2252697473.0,
-        "main_net": 53996112.0,
-        "main_pct": 2.4
-      },
-      {
-        "code": "BK1528",
-        "name": "其他汽车零部件",
-        "change_pct": -0.34,
-        "turnover": 7989504760.0,
-        "main_net": 49851248.0,
-        "main_pct": 0.62
-      },
-      {
-        "code": "BK1268",
-        "name": "互联网电商",
-        "change_pct": -0.85,
-        "turnover": 2738881018.0,
-        "main_net": 49674866.0,
-        "main_pct": 1.81
-      },
-      {
-        "code": "BK1385",
-        "name": "航天装备Ⅲ",
-        "change_pct": -0.09,
-        "turnover": 1812147228.0,
-        "main_net": 40524651.0,
-        "main_pct": 2.24
-      },
-      {
-        "code": "BK1232",
-        "name": "航天装备Ⅱ",
-        "change_pct": -0.09,
-        "turnover": 1812147228.0,
-        "main_net": 40524651.0,
-        "main_pct": 2.24
-      },
-      {
-        "code": "BK1394",
-        "name": "轨交设备Ⅲ",
-        "change_pct": -0.55,
-        "turnover": 2465023846.0,
-        "main_net": 32983619.0,
-        "main_pct": 1.34
-      },
-      {
-        "code": "BK1236",
-        "name": "轨交设备Ⅱ",
-        "change_pct": -0.55,
-        "turnover": 2465023846.0,
-        "main_net": 32983619.0,
-        "main_pct": 1.34
-      },
-      {
-        "code": "BK1425",
-        "name": "胶黏剂及胶带",
-        "change_pct": 0.53,
-        "turnover": 1447779980.0,
-        "main_net": 31988225.0,
-        "main_pct": 2.21
-      },
-      {
-        "code": "BK1474",
-        "name": "钢结构",
-        "change_pct": -0.29,
-        "turnover": 496461680.0,
-        "main_net": 31798697.0,
-        "main_pct": 6.41
-      },
-      {
-        "code": "BK1316",
-        "name": "光伏辅材",
-        "change_pct": -0.45,
-        "turnover": 2183050568.0,
-        "main_net": 28557760.0,
-        "main_pct": 1.31
-      },
-      {
-        "code": "BK1336",
-        "name": "其他电子Ⅲ",
-        "change_pct": 1.0,
-        "turnover": 9573532525.0,
-        "main_net": 26658160.0,
-        "main_pct": 0.28
-      },
-      {
-        "code": "BK1223",
-        "name": "其他电子Ⅱ",
-        "change_pct": 1.0,
-        "turnover": 9573532525.0,
-        "main_net": 26658160.0,
-        "main_pct": 0.28
-      },
-      {
-        "code": "BK1578",
-        "name": "其他酒类",
-        "change_pct": -1.05,
-        "turnover": 2290853375.0,
-        "main_net": 26303742.0,
-        "main_pct": 1.15
-      },
-      {
-        "code": "BK0740",
-        "name": "教育",
-        "change_pct": -0.87,
-        "turnover": 2093463443.0,
-        "main_net": 24449366.0,
-        "main_pct": 1.17
-      },
-      {
-        "code": "BK1466",
-        "name": "管材",
-        "change_pct": 1.89,
-        "turnover": 409477722.0,
-        "main_net": 23864552.0,
-        "main_pct": 5.83
-      },
-      {
-        "code": "BK1438",
-        "name": "合成树脂",
-        "change_pct": -0.72,
-        "turnover": 3153658484.0,
-        "main_net": 23203920.0,
-        "main_pct": 0.74
-      },
-      {
-        "code": "BK1557",
-        "name": "培训教育",
-        "change_pct": -1.03,
-        "turnover": 1651898154.0,
-        "main_net": 21818064.0,
-        "main_pct": 1.32
-      },
-      {
-        "code": "BK1590",
-        "name": "其他通信设备",
-        "change_pct": 0.11,
-        "turnover": 1284295159.0,
-        "main_net": 21143885.0,
-        "main_pct": 1.65
-      },
-      {
-        "code": "BK1306",
-        "name": "蓄电池及其他电池",
-        "change_pct": -0.41,
-        "turnover": 1710302421.0,
-        "main_net": 20908119.0,
-        "main_pct": 1.22
-      },
-      {
-        "code": "BK1516",
-        "name": "其他种植业",
-        "change_pct": -0.67,
-        "turnover": 751542420.0,
-        "main_net": 17881320.0,
-        "main_pct": 2.38
-      }
-    ],
-    "by_money_out": [
-      {
-        "code": "BK1238",
-        "name": "IT服务Ⅱ",
-        "change_pct": -0.41,
-        "main_net": -2325490176.0
-      },
-      {
-        "code": "BK1444",
-        "name": "IT服务Ⅲ",
-        "change_pct": -0.41,
-        "main_net": -2325490176.0
-      },
-      {
-        "code": "BK1207",
-        "name": "计算机",
-        "change_pct": 0.12,
-        "main_net": -2078910208.0
-      },
-      {
-        "code": "BK0438",
-        "name": "食品饮料",
-        "change_pct": -2.07,
-        "main_net": -1972642992.0
-      },
-      {
-        "code": "BK0475",
-        "name": "银行Ⅱ",
-        "change_pct": -0.48,
-        "main_net": -1423232000.0
-      },
-      {
-        "code": "BK1283",
-        "name": "银行",
-        "change_pct": -0.48,
-        "main_net": -1423232000.0
-      },
-      {
-        "code": "BK0427",
-        "name": "公用事业",
-        "change_pct": -1.72,
-        "main_net": -1341468128.0
-      },
-      {
-        "code": "BK1203",
-        "name": "非银金融",
-        "change_pct": -0.5,
-        "main_net": -1241522048.0
-      },
-      {
-        "code": "BK0486",
-        "name": "传媒",
-        "change_pct": -1.18,
-        "main_net": -1191979184.0
-      },
-      {
-        "code": "BK1277",
-        "name": "白酒Ⅱ",
-        "change_pct": -1.63,
-        "main_net": -1180929008.0
-      },
-      {
-        "code": "BK1575",
-        "name": "白酒Ⅲ",
-        "change_pct": -1.63,
-        "main_net": -1180929008.0
-      },
-      {
-        "code": "BK1204",
-        "name": "国防军工",
-        "change_pct": -0.38,
-        "main_net": -1129091888.0
-      },
-      {
-        "code": "BK0428",
-        "name": "电力",
-        "change_pct": -1.52,
-        "main_net": -1095245568.0
-      },
-      {
-        "code": "BK0473",
-        "name": "证券Ⅱ",
-        "change_pct": -0.28,
-        "main_net": -1075778688.0
-      },
-      {
-        "code": "BK1366",
-        "name": "证券Ⅲ",
-        "change_pct": -0.28,
-        "main_net": -1075778688.0
-      },
-      {
-        "code": "BK1610",
-        "name": "股份制银行Ⅲ",
-        "change_pct": -0.46,
-        "main_net": -938577936.0
-      },
-      {
-        "code": "BK1206",
-        "name": "基础化工",
-        "change_pct": -0.84,
-        "main_net": -934173952.0
-      },
-      {
-        "code": "BK1216",
-        "name": "医药生物",
-        "change_pct": -1.02,
-        "main_net": -884398064.0
-      },
-      {
-        "code": "BK1210",
-        "name": "交通运输",
-        "change_pct": -1.5,
-        "main_net": -816104720.0
-      },
-      {
-        "code": "BK1331",
-        "name": "数字芯片设计",
-        "change_pct": 1.26,
-        "main_net": -691961600.0
-      },
-      {
-        "code": "BK0433",
-        "name": "农林牧渔",
-        "change_pct": -1.25,
-        "main_net": -627642240.0
+        "change_pct": -1.19,
+        "turnover": 9499955948.0,
+        "main_net": -834304592.0,
+        "main_pct": -8.78,
+        "up": 0.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1616",
+        "name": "白银",
+        "change_pct": -1.15,
+        "turnover": 1824739163.0,
+        "main_net": -55372931.0,
+        "main_pct": -3.03,
+        "up": 0.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1380",
+        "name": "水力发电",
+        "change_pct": -1.09,
+        "turnover": 6376461483.0,
+        "main_net": -391878112.0,
+        "main_pct": -6.15,
+        "up": 2.0,
+        "down": 8.0
+      },
+      {
+        "code": "BK1489",
+        "name": "快递",
+        "change_pct": -1.08,
+        "turnover": 1099186282.0,
+        "main_net": -8834371.0,
+        "main_pct": -0.8,
+        "up": 0.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1480",
+        "name": "机场",
+        "change_pct": -0.95,
+        "turnover": 754781892.0,
+        "main_net": -20492206.0,
+        "main_pct": -2.71,
+        "up": 0.0,
+        "down": 4.0
       },
       {
         "code": "BK1329",
         "name": "集成电路制造",
-        "change_pct": -0.45,
-        "main_net": -626975440.0
-      },
-      {
-        "code": "BK1239",
-        "name": "白色家电",
-        "change_pct": -2.92,
-        "main_net": -608418896.0
-      },
-      {
-        "code": "BK1214",
-        "name": "社会服务",
-        "change_pct": -2.21,
-        "main_net": -560672752.0
-      },
-      {
-        "code": "BK1036",
-        "name": "半导体",
-        "change_pct": 0.49,
-        "main_net": -559485696.0
-      },
-      {
-        "code": "BK0457",
-        "name": "电网设备",
-        "change_pct": -1.08,
-        "main_net": -551397136.0
-      },
-      {
-        "code": "BK1377",
-        "name": "火力发电",
-        "change_pct": -1.81,
-        "main_net": -536858864.0
-      },
-      {
-        "code": "BK1222",
-        "name": "影视院线",
-        "change_pct": -3.35,
-        "main_net": -511882656.0
-      },
-      {
-        "code": "BK1328",
-        "name": "集成电路封测",
-        "change_pct": -0.45,
-        "main_net": -495321792.0
-      },
-      {
-        "code": "BK1213",
-        "name": "商贸零售",
-        "change_pct": -2.39,
-        "main_net": -487740592.0
+        "change_pct": -0.93,
+        "turnover": 11091416445.0,
+        "main_net": -820409536.0,
+        "main_pct": -7.4,
+        "up": 4.0,
+        "down": 3.0
       },
       {
         "code": "BK1609",
         "name": "城商行Ⅲ",
-        "change_pct": -0.59,
-        "main_net": -482865344.0
+        "change_pct": -0.88,
+        "turnover": 7731030795.0,
+        "main_net": 166483728.0,
+        "main_pct": 2.15,
+        "up": 1.0,
+        "down": 14.0
       },
       {
-        "code": "BK1038",
-        "name": "光学光电子",
-        "change_pct": -0.29,
-        "main_net": -466472608.0
+        "code": "BK1356",
+        "name": "其他饰品",
+        "change_pct": -0.84,
+        "turnover": 39548685.0,
+        "main_net": -2863696.0,
+        "main_pct": -7.24,
+        "up": 1.0,
+        "down": 1.0
       },
       {
-        "code": "BK0538",
-        "name": "化学制品",
-        "change_pct": -0.93,
-        "main_net": -464604304.0
+        "code": "BK1412",
+        "name": "氨纶",
+        "change_pct": -0.74,
+        "turnover": 324502009.0,
+        "main_net": -23181909.0,
+        "main_pct": -7.14,
+        "up": 0.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK0475",
+        "name": "银行Ⅱ",
+        "change_pct": -0.69,
+        "turnover": 27365127637.0,
+        "main_net": -1028271104.0,
+        "main_pct": -3.76,
+        "up": 7.0,
+        "down": 32.0
+      },
+      {
+        "code": "BK1283",
+        "name": "银行",
+        "change_pct": -0.69,
+        "turnover": 27365127637.0,
+        "main_net": -1028271104.0,
+        "main_pct": -3.76,
+        "up": 7.0,
+        "down": 32.0
       },
       {
         "code": "BK1450",
         "name": "空调",
-        "change_pct": -2.93,
-        "main_net": -450255296.0
+        "change_pct": -0.58,
+        "turnover": 3361069050.0,
+        "main_net": -334970101.0,
+        "main_pct": -9.97,
+        "up": 1.0,
+        "down": 3.0
       },
       {
-        "code": "BK1299",
-        "name": "影视动漫制作",
-        "change_pct": -3.26,
-        "main_net": -439334080.0
+        "code": "BK1483",
+        "name": "高速公路",
+        "change_pct": -0.56,
+        "turnover": 1768995617.0,
+        "main_net": -51178765.0,
+        "main_pct": -2.89,
+        "up": 6.0,
+        "down": 13.0
       },
       {
-        "code": "BK1209",
-        "name": "建筑装饰",
-        "change_pct": -1.21,
-        "main_net": -426921248.0
-      },
-      {
-        "code": "BK0732",
-        "name": "贵金属",
-        "change_pct": -0.67,
-        "main_net": -423705056.0
-      },
-      {
-        "code": "BK1221",
-        "name": "数字媒体",
-        "change_pct": -1.13,
-        "main_net": -419389536.0
-      },
-      {
-        "code": "BK1233",
-        "name": "军工电子Ⅱ",
-        "change_pct": -0.39,
-        "main_net": -402878640.0
-      },
-      {
-        "code": "BK1386",
-        "name": "军工电子Ⅲ",
-        "change_pct": -0.39,
-        "main_net": -402878640.0
-      },
-      {
-        "code": "BK1287",
-        "name": "工业金属",
-        "change_pct": -0.63,
-        "main_net": -398026944.0
-      },
-      {
-        "code": "BK1325",
-        "name": "半导体材料",
-        "change_pct": 0.1,
-        "main_net": -383338560.0
-      },
-      {
-        "code": "BK1262",
-        "name": "乘用车",
-        "change_pct": -2.18,
-        "main_net": -364819232.0
-      },
-      {
-        "code": "BK1040",
-        "name": "中药Ⅱ",
-        "change_pct": -1.77,
-        "main_net": -358233456.0
-      },
-      {
-        "code": "BK1608",
-        "name": "中药Ⅲ",
-        "change_pct": -1.77,
-        "main_net": -358233456.0
-      },
-      {
-        "code": "BK1202",
-        "name": "房地产",
-        "change_pct": -1.29,
-        "main_net": -355777280.0
-      },
-      {
-        "code": "BK0451",
-        "name": "房地产开发",
-        "change_pct": -1.32,
-        "main_net": -353558416.0
-      },
-      {
-        "code": "BK0736",
-        "name": "通信服务",
-        "change_pct": -0.36,
-        "main_net": -351600112.0
-      },
-      {
-        "code": "BK1230",
-        "name": "航海装备Ⅱ",
-        "change_pct": -0.82,
-        "main_net": -347007041.0
-      },
-      {
-        "code": "BK1383",
-        "name": "航海装备Ⅲ",
-        "change_pct": -0.82,
-        "main_net": -347007041.0
-      },
-      {
-        "code": "BK0450",
-        "name": "航运港口",
-        "change_pct": -1.24,
-        "main_net": -339926720.0
-      },
-      {
-        "code": "BK1311",
-        "name": "输变电设备",
-        "change_pct": -1.76,
-        "main_net": -339587568.0
-      },
-      {
-        "code": "BK0482",
-        "name": "一般零售",
-        "change_pct": -3.19,
-        "main_net": -336038672.0
-      },
-      {
-        "code": "BK0728",
-        "name": "环保",
-        "change_pct": -1.04,
-        "main_net": -332763392.0
-      },
-      {
-        "code": "BK1272",
-        "name": "旅游及景区",
-        "change_pct": -3.97,
-        "main_net": -326284544.0
-      },
-      {
-        "code": "BK1231",
-        "name": "航空装备Ⅱ",
-        "change_pct": -0.35,
-        "main_net": -324592688.0
-      },
-      {
-        "code": "BK1384",
-        "name": "航空装备Ⅲ",
-        "change_pct": -0.35,
-        "main_net": -324592688.0
-      },
-      {
-        "code": "BK1617",
-        "name": "黄金",
-        "change_pct": -0.66,
-        "main_net": -319572848.0
-      },
-      {
-        "code": "BK1282",
-        "name": "饮料乳品",
-        "change_pct": -2.39,
-        "main_net": -319309600.0
-      },
-      {
-        "code": "BK1041",
-        "name": "医疗器械",
-        "change_pct": -1.19,
-        "main_net": -318218528.0
-      },
-      {
-        "code": "BK1393",
-        "name": "工程机械整机",
-        "change_pct": -0.91,
-        "main_net": -300928656.0
-      },
-      {
-        "code": "BK0910",
-        "name": "专用设备",
-        "change_pct": -0.72,
-        "main_net": -298573920.0
-      },
-      {
-        "code": "BK1447",
-        "name": "垂直应用软件",
-        "change_pct": -0.18,
-        "main_net": -296088592.0
-      },
-      {
-        "code": "BK1335",
-        "name": "面板",
-        "change_pct": -0.47,
-        "main_net": -290998944.0
-      },
-      {
-        "code": "BK1405",
-        "name": "其他专用设备",
-        "change_pct": -0.52,
-        "main_net": -289470880.0
-      },
-      {
-        "code": "BK1519",
-        "name": "电动乘用车",
-        "change_pct": -2.49,
-        "main_net": -280318224.0
-      },
-      {
-        "code": "BK1330",
-        "name": "模拟芯片设计",
-        "change_pct": 0.45,
-        "main_net": -275513312.0
-      },
-      {
-        "code": "BK0731",
-        "name": "农化制品",
-        "change_pct": -1.2,
-        "main_net": -275452928.0
-      },
-      {
-        "code": "BK1259",
-        "name": "养殖业",
-        "change_pct": -2.0,
-        "main_net": -270439827.0
-      },
-      {
-        "code": "BK0422",
-        "name": "物流",
-        "change_pct": -1.63,
-        "main_net": -264660654.0
-      },
-      {
-        "code": "BK1256",
-        "name": "农产品加工",
-        "change_pct": -0.07,
-        "main_net": -257648304.0
-      },
-      {
-        "code": "BK1379",
-        "name": "热力服务",
-        "change_pct": -2.22,
-        "main_net": -255523755.0
-      },
-      {
-        "code": "BK1241",
-        "name": "黑色家电",
-        "change_pct": -1.65,
-        "main_net": -253370112.0
-      },
-      {
-        "code": "BK1615",
-        "name": "铜",
-        "change_pct": -0.42,
-        "main_net": -248074880.0
-      },
-      {
-        "code": "BK1028",
-        "name": "燃气Ⅱ",
-        "change_pct": -2.46,
-        "main_net": -246222395.0
-      },
-      {
-        "code": "BK1381",
-        "name": "燃气Ⅲ",
-        "change_pct": -2.46,
-        "main_net": -246222395.0
-      },
-      {
-        "code": "BK1626",
-        "name": "稀土",
-        "change_pct": -0.97,
-        "main_net": -243885436.0
-      },
-      {
-        "code": "BK0464",
-        "name": "石油石化",
-        "change_pct": -1.29,
-        "main_net": -242857152.0
-      },
-      {
-        "code": "BK1585",
-        "name": "乳品",
-        "change_pct": -2.57,
-        "main_net": -240992320.0
-      },
-      {
-        "code": "BK1439",
-        "name": "膜材料",
-        "change_pct": -1.04,
-        "main_net": -236870720.0
-      },
-      {
-        "code": "BK1482",
-        "name": "航运",
-        "change_pct": -1.07,
-        "main_net": -236655168.0
-      },
-      {
-        "code": "BK1247",
-        "name": "基础建设",
-        "change_pct": -1.72,
-        "main_net": -235964096.0
-      },
-      {
-        "code": "BK1046",
-        "name": "游戏Ⅱ",
-        "change_pct": -0.45,
-        "main_net": -233330480.0
-      },
-      {
-        "code": "BK1301",
-        "name": "游戏Ⅲ",
-        "change_pct": -0.45,
-        "main_net": -233330480.0
-      },
-      {
-        "code": "BK1472",
-        "name": "基建市政工程",
-        "change_pct": -1.5,
-        "main_net": -224023200.0
-      },
-      {
-        "code": "BK1295",
-        "name": "其他数字媒体",
-        "change_pct": -7.07,
-        "main_net": -221768064.0
-      },
-      {
-        "code": "BK1601",
-        "name": "医院",
-        "change_pct": -1.89,
-        "main_net": -220387972.0
-      },
-      {
-        "code": "BK1563",
-        "name": "自然景区",
-        "change_pct": -4.43,
-        "main_net": -220044016.0
-      },
-      {
-        "code": "BK1552",
-        "name": "超市",
-        "change_pct": -4.13,
-        "main_net": -217988188.0
-      },
-      {
-        "code": "BK1453",
-        "name": "彩电",
-        "change_pct": -1.37,
-        "main_net": -216282304.0
-      },
-      {
-        "code": "BK1344",
-        "name": "产业地产",
-        "change_pct": -1.87,
-        "main_net": -215566075.0
-      },
-      {
-        "code": "BK1605",
-        "name": "医疗设备",
-        "change_pct": -0.95,
-        "main_net": -213434592.0
+        "code": "BK1377",
+        "name": "火力发电",
+        "change_pct": -0.54,
+        "turnover": 9593088438.0,
+        "main_net": -183337824.0,
+        "main_pct": -1.91,
+        "up": 12.0,
+        "down": 22.0
       },
       {
         "code": "BK1512",
         "name": "生猪养殖",
-        "change_pct": -1.56,
-        "main_net": -203237754.0
+        "change_pct": -0.49,
+        "turnover": 4261849136.0,
+        "main_net": -203372304.0,
+        "main_pct": -4.77,
+        "up": 6.0,
+        "down": 4.0
       },
       {
-        "code": "BK1527",
-        "name": "轮胎轮毂",
-        "change_pct": -1.13,
-        "main_net": -197210648.0
+        "code": "BK1434",
+        "name": "钾肥",
+        "change_pct": -0.43,
+        "turnover": 1320246730.0,
+        "main_net": -61491756.0,
+        "main_pct": -4.66,
+        "up": 1.0,
+        "down": 3.0
       },
       {
-        "code": "BK1589",
-        "name": "通信应用增值服务",
+        "code": "BK1612",
+        "name": "农商行Ⅲ",
+        "change_pct": -0.42,
+        "turnover": 1929183419.0,
+        "main_net": 32696512.0,
+        "main_pct": 1.69,
+        "up": 3.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1391",
+        "name": "综合环境治理",
+        "change_pct": -0.37,
+        "turnover": 1706732136.0,
+        "main_net": -8115360.0,
+        "main_pct": -0.48,
+        "up": 14.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1494",
+        "name": "焦煤",
+        "change_pct": -0.31,
+        "turnover": 1918926534.0,
+        "main_net": -44699017.0,
+        "main_pct": -2.33,
+        "up": 2.0,
+        "down": 9.0
+      },
+      {
+        "code": "BK1250",
+        "name": "煤炭开采",
+        "change_pct": -0.3,
+        "turnover": 8563828324.0,
+        "main_net": -127332272.0,
+        "main_pct": -1.49,
+        "up": 6.0,
+        "down": 19.0
+      },
+      {
+        "code": "BK1493",
+        "name": "动力煤",
+        "change_pct": -0.3,
+        "turnover": 6644901789.0,
+        "main_net": -82633264.0,
+        "main_pct": -1.24,
+        "up": 4.0,
+        "down": 10.0
+      },
+      {
+        "code": "BK0437",
+        "name": "煤炭",
+        "change_pct": -0.29,
+        "turnover": 9097235561.0,
+        "main_net": -152029536.0,
+        "main_pct": -1.67,
+        "up": 8.0,
+        "down": 23.0
+      },
+      {
+        "code": "BK1610",
+        "name": "股份制银行Ⅲ",
+        "change_pct": -0.29,
+        "turnover": 8204957473.0,
+        "main_net": -393146880.0,
+        "main_pct": -4.79,
+        "up": 3.0,
+        "down": 5.0
+      },
+      {
+        "code": "BK1577",
+        "name": "啤酒",
+        "change_pct": -0.25,
+        "turnover": 936355760.0,
+        "main_net": -66047050.0,
+        "main_pct": -7.05,
+        "up": 2.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1249",
+        "name": "焦炭Ⅱ",
+        "change_pct": -0.24,
+        "turnover": 533407237.0,
+        "main_net": -24697258.0,
+        "main_pct": -4.63,
+        "up": 2.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1492",
+        "name": "焦炭Ⅲ",
+        "change_pct": -0.24,
+        "turnover": 533407237.0,
+        "main_net": -24697258.0,
+        "main_pct": -4.63,
+        "up": 2.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1481",
+        "name": "港口",
+        "change_pct": -0.22,
+        "turnover": 2123598074.0,
+        "main_net": 36021598.0,
+        "main_pct": 1.7,
+        "up": 5.0,
+        "down": 11.0
+      },
+      {
+        "code": "BK1326",
+        "name": "半导体设备",
+        "change_pct": -0.21,
+        "turnover": 29737671018.0,
+        "main_net": 323248848.0,
+        "main_pct": 1.09,
+        "up": 13.0,
+        "down": 15.0
+      },
+      {
+        "code": "BK0420",
+        "name": "航空机场",
+        "change_pct": -0.17,
+        "turnover": 2727941385.0,
+        "main_net": -73268065.0,
+        "main_pct": -2.69,
+        "up": 6.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1598",
+        "name": "疫苗",
+        "change_pct": -0.17,
+        "turnover": 1627740827.0,
+        "main_net": 5891669.0,
+        "main_pct": 0.36,
+        "up": 10.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1278",
+        "name": "调味发酵品Ⅱ",
         "change_pct": -0.15,
-        "main_net": -191720960.0
+        "turnover": 2932526066.0,
+        "main_net": -72911214.0,
+        "main_pct": -2.49,
+        "up": 7.0,
+        "down": 8.0
+      },
+      {
+        "code": "BK1576",
+        "name": "调味发酵品Ⅲ",
+        "change_pct": -0.15,
+        "turnover": 2932526066.0,
+        "main_net": -72911214.0,
+        "main_pct": -2.49,
+        "up": 7.0,
+        "down": 8.0
+      },
+      {
+        "code": "BK1365",
+        "name": "租赁",
+        "change_pct": -0.15,
+        "turnover": 967428337.0,
+        "main_net": -85440658.0,
+        "main_pct": -8.83,
+        "up": 2.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1544",
+        "name": "大宗用纸",
+        "change_pct": -0.15,
+        "turnover": 966906727.0,
+        "main_net": -47120633.0,
+        "main_pct": -4.87,
+        "up": 6.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1509",
+        "name": "水产饲料",
+        "change_pct": -0.11,
+        "turnover": 1423117872.0,
+        "main_net": -30364978.0,
+        "main_pct": -2.13,
+        "up": 2.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1277",
+        "name": "白酒Ⅱ",
+        "change_pct": -0.02,
+        "turnover": 10952150434.0,
+        "main_net": -469666528.0,
+        "main_pct": -4.29,
+        "up": 9.0,
+        "down": 11.0
+      },
+      {
+        "code": "BK1575",
+        "name": "白酒Ⅲ",
+        "change_pct": -0.02,
+        "turnover": 10952150434.0,
+        "main_net": -469666528.0,
+        "main_pct": -4.29,
+        "up": 9.0,
+        "down": 11.0
+      },
+      {
+        "code": "BK1485",
+        "name": "铁路运输",
+        "change_pct": 0.01,
+        "turnover": 1296864774.0,
+        "main_net": 18354133.0,
+        "main_pct": 1.42,
+        "up": 2.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1259",
+        "name": "养殖业",
+        "change_pct": 0.03,
+        "turnover": 5062426394.0,
+        "main_net": -201257168.0,
+        "main_pct": -3.98,
+        "up": 14.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1239",
+        "name": "白色家电",
+        "change_pct": 0.04,
+        "turnover": 5137150171.0,
+        "main_net": -331498144.0,
+        "main_pct": -6.45,
+        "up": 4.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1267",
+        "name": "造纸",
+        "change_pct": 0.06,
+        "turnover": 3309710789.0,
+        "main_net": -229330990.0,
+        "main_pct": -6.93,
+        "up": 15.0,
+        "down": 11.0
+      },
+      {
+        "code": "BK0474",
+        "name": "保险Ⅱ",
+        "change_pct": 0.06,
+        "turnover": 3509824020.0,
+        "main_net": -40474416.0,
+        "main_pct": -1.15,
+        "up": 2.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1358",
+        "name": "保险Ⅲ",
+        "change_pct": 0.06,
+        "turnover": 3509824020.0,
+        "main_net": -40474416.0,
+        "main_pct": -1.15,
+        "up": 2.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1464",
+        "name": "水泥制造",
+        "change_pct": 0.06,
+        "turnover": 1127607194.0,
+        "main_net": -14461580.0,
+        "main_pct": -1.28,
+        "up": 8.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1503",
+        "name": "果蔬加工",
+        "change_pct": 0.1,
+        "turnover": 98828287.0,
+        "main_net": -4248045.0,
+        "main_pct": -4.3,
+        "up": 3.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1327",
+        "name": "分立器件",
+        "change_pct": 0.11,
+        "turnover": 10488596231.0,
+        "main_net": -335070160.0,
+        "main_pct": -3.19,
+        "up": 12.0,
+        "down": 5.0
+      },
+      {
+        "code": "BK0428",
+        "name": "电力",
+        "change_pct": 0.16,
+        "turnover": 29231916919.0,
+        "main_net": -610156528.0,
+        "main_pct": -2.09,
+        "up": 62.0,
+        "down": 44.0
+      },
+      {
+        "code": "BK1614",
+        "name": "铅锌",
+        "change_pct": 0.17,
+        "turnover": 1273418465.0,
+        "main_net": -32782902.0,
+        "main_pct": -2.57,
+        "up": 7.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1253",
+        "name": "医疗美容",
+        "change_pct": 0.18,
+        "turnover": 514816417.0,
+        "main_net": -12791982.0,
+        "main_pct": -2.48,
+        "up": 3.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK0450",
+        "name": "航运港口",
+        "change_pct": 0.22,
+        "turnover": 7097072805.0,
+        "main_net": 87888816.0,
+        "main_pct": 1.24,
+        "up": 19.0,
+        "down": 17.0
+      },
+      {
+        "code": "BK1435",
+        "name": "磷肥及磷化工",
+        "change_pct": 0.22,
+        "turnover": 1437955528.0,
+        "main_net": -68947765.0,
+        "main_pct": -4.79,
+        "up": 8.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1545",
+        "name": "特种纸",
+        "change_pct": 0.23,
+        "turnover": 2342804061.0,
+        "main_net": -182210362.0,
+        "main_pct": -7.78,
+        "up": 9.0,
+        "down": 5.0
+      },
+      {
+        "code": "BK1433",
+        "name": "复合肥",
+        "change_pct": 0.23,
+        "turnover": 678376389.0,
+        "main_net": -46261762.0,
+        "main_pct": -6.82,
+        "up": 6.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1347",
+        "name": "纺织鞋类制造",
+        "change_pct": 0.25,
+        "turnover": 145565104.0,
+        "main_net": -6679294.0,
+        "main_pct": -4.59,
+        "up": 1.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1458",
+        "name": "个护小家电",
+        "change_pct": 0.25,
+        "turnover": 191397407.0,
+        "main_net": -4664217.0,
+        "main_pct": -2.44,
+        "up": 2.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1479",
+        "name": "航空运输",
+        "change_pct": 0.26,
+        "turnover": 1973159493.0,
+        "main_net": -52775865.0,
+        "main_pct": -2.67,
+        "up": 6.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1515",
+        "name": "粮食种植",
+        "change_pct": 0.26,
+        "turnover": 209096903.0,
+        "main_net": -5461711.0,
+        "main_pct": -2.61,
+        "up": 1.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1276",
+        "name": "油气开采Ⅱ",
+        "change_pct": 0.29,
+        "turnover": 1564145691.0,
+        "main_net": -82130620.0,
+        "main_pct": -5.25,
+        "up": 4.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1574",
+        "name": "油气开采Ⅲ",
+        "change_pct": 0.29,
+        "turnover": 1564145691.0,
+        "main_net": -82130620.0,
+        "main_pct": -5.25,
+        "up": 4.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1511",
+        "name": "肉鸡养殖",
+        "change_pct": 0.32,
+        "turnover": 590790360.0,
+        "main_net": -663859.0,
+        "main_pct": -0.11,
+        "up": 5.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK0427",
+        "name": "公用事业",
+        "change_pct": 0.33,
+        "turnover": 32669471839.0,
+        "main_net": -534385552.0,
+        "main_pct": -1.64,
+        "up": 75.0,
+        "down": 58.0
+      },
+      {
+        "code": "BK0424",
+        "name": "水泥",
+        "change_pct": 0.36,
+        "turnover": 1433807386.0,
+        "main_net": -27604799.0,
+        "main_pct": -1.93,
+        "up": 13.0,
+        "down": 5.0
+      },
+      {
+        "code": "BK1328",
+        "name": "集成电路封测",
+        "change_pct": 0.37,
+        "turnover": 10171646732.0,
+        "main_net": -268684384.0,
+        "main_pct": -2.64,
+        "up": 10.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1325",
+        "name": "半导体材料",
+        "change_pct": 0.38,
+        "turnover": 17999902351.0,
+        "main_net": -476537904.0,
+        "main_pct": -2.65,
+        "up": 20.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1373",
+        "name": "电能综合服务",
+        "change_pct": 0.39,
+        "turnover": 1399608018.0,
+        "main_net": -23977213.0,
+        "main_pct": -1.71,
+        "up": 8.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1449",
+        "name": "冰洗",
+        "change_pct": 0.39,
+        "turnover": 1776081120.0,
+        "main_net": 3471951.0,
+        "main_pct": 0.2,
+        "up": 3.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1521",
+        "name": "摩托车",
+        "change_pct": 0.44,
+        "turnover": 1655107439.0,
+        "main_net": 241272.0,
+        "main_pct": 0.01,
+        "up": 5.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1587",
+        "name": "电信运营商",
+        "change_pct": 0.45,
+        "turnover": 2049164795.0,
+        "main_net": 15752368.0,
+        "main_pct": 0.77,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1372",
+        "name": "冶钢辅料",
+        "change_pct": 0.47,
+        "turnover": 317465013.0,
+        "main_net": -8848967.0,
+        "main_pct": -2.79,
+        "up": 3.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1369",
+        "name": "长材",
+        "change_pct": 0.5,
+        "turnover": 72448433.0,
+        "main_net": -10167107.0,
+        "main_pct": -14.03,
+        "up": 2.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1345",
+        "name": "商业地产",
+        "change_pct": 0.55,
+        "turnover": 795774262.0,
+        "main_net": 9719024.0,
+        "main_pct": 1.22,
+        "up": 7.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1465",
+        "name": "防水材料",
+        "change_pct": 0.58,
+        "turnover": 304974413.0,
+        "main_net": -21771429.0,
+        "main_pct": -7.14,
+        "up": 2.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1279",
+        "name": "非白酒",
+        "change_pct": 0.58,
+        "turnover": 2730931100.0,
+        "main_net": -84225629.0,
+        "main_pct": -3.08,
+        "up": 11.0,
+        "down": 5.0
+      },
+      {
+        "code": "BK1346",
+        "name": "住宅开发",
+        "change_pct": 0.6,
+        "turnover": 6528305212.0,
+        "main_net": -151315088.0,
+        "main_pct": -2.32,
+        "up": 39.0,
+        "down": 17.0
+      },
+      {
+        "code": "BK0734",
+        "name": "饰品",
+        "change_pct": 0.61,
+        "turnover": 1672873459.0,
+        "main_net": 64019584.0,
+        "main_pct": 3.83,
+        "up": 10.0,
+        "down": 7.0
+      },
+      {
+        "code": "BK1498",
+        "name": "品牌化妆品",
+        "change_pct": 0.62,
+        "turnover": 1186936298.0,
+        "main_net": -26757672.0,
+        "main_pct": -2.25,
+        "up": 6.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1482",
+        "name": "航运",
+        "change_pct": 0.62,
+        "turnover": 4973474730.0,
+        "main_net": 51867216.0,
+        "main_pct": 1.04,
+        "up": 14.0,
+        "down": 6.0
+      },
+      {
+        "code": "BK1514",
+        "name": "水产养殖",
+        "change_pct": 0.64,
+        "turnover": 968789962.0,
+        "main_net": -26920383.0,
+        "main_pct": -2.78,
+        "up": 3.0,
+        "down": 0.0
+      },
+      {
+        "code": "BK1367",
+        "name": "板材",
+        "change_pct": 0.64,
+        "turnover": 2495955410.0,
+        "main_net": 97799184.0,
+        "main_pct": 3.92,
+        "up": 9.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1615",
+        "name": "铜",
+        "change_pct": 0.64,
+        "turnover": 4779392866.0,
+        "main_net": 127024736.0,
+        "main_pct": 2.66,
+        "up": 12.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1269",
+        "name": "旅游零售Ⅱ",
+        "change_pct": 0.65,
+        "turnover": 948672079.0,
+        "main_net": -13894200.0,
+        "main_pct": -1.46,
+        "up": 1.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1549",
+        "name": "旅游零售Ⅲ",
+        "change_pct": 0.65,
+        "turnover": 948672079.0,
+        "main_net": -13894200.0,
+        "main_pct": -1.46,
+        "up": 1.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1258",
+        "name": "饲料",
+        "change_pct": 0.65,
+        "turnover": 2432900154.0,
+        "main_net": -5733092.0,
+        "main_pct": -0.24,
+        "up": 14.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1505",
+        "name": "其他农产品加工",
+        "change_pct": 0.66,
+        "turnover": 4626810078.0,
+        "main_net": -21442656.0,
+        "main_pct": -0.46,
+        "up": 11.0,
+        "down": 2.0
+      },
+      {
+        "code": "BK1226",
+        "name": "普钢",
+        "change_pct": 0.67,
+        "turnover": 2691489946.0,
+        "main_net": 95745728.0,
+        "main_pct": 3.56,
+        "up": 14.0,
+        "down": 4.0
+      },
+      {
+        "code": "BK1418",
+        "name": "氯碱",
+        "change_pct": 0.68,
+        "turnover": 2668150290.0,
+        "main_net": -59853968.0,
+        "main_pct": -2.24,
+        "up": 11.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK0438",
+        "name": "食品饮料",
+        "change_pct": 0.69,
+        "turnover": 26542783540.0,
+        "main_net": -770719120.0,
+        "main_pct": -2.9,
+        "up": 89.0,
+        "down": 40.0
+      },
+      {
+        "code": "BK1364",
+        "name": "资产管理",
+        "change_pct": 0.69,
+        "turnover": 226461713.0,
+        "main_net": 10863009.0,
+        "main_pct": 4.8,
+        "up": 3.0,
+        "down": 1.0
+      },
+      {
+        "code": "BK1256",
+        "name": "农产品加工",
+        "change_pct": 0.71,
+        "turnover": 5737234086.0,
+        "main_net": 12957216.0,
+        "main_pct": 0.23,
+        "up": 23.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1557",
+        "name": "培训教育",
+        "change_pct": 0.71,
+        "turnover": 1945012634.0,
+        "main_net": -27882130.0,
+        "main_pct": -1.43,
+        "up": 9.0,
+        "down": 3.0
+      },
+      {
+        "code": "BK1040",
+        "name": "中药Ⅱ",
+        "change_pct": 0.72,
+        "turnover": 7516252384.0,
+        "main_net": 23218592.0,
+        "main_pct": 0.31,
+        "up": 43.0,
+        "down": 18.0
+      },
+      {
+        "code": "BK1608",
+        "name": "中药Ⅲ",
+        "change_pct": 0.72,
+        "turnover": 7516252384.0,
+        "main_net": 23218592.0,
+        "main_pct": 0.31,
+        "up": 43.0,
+        "down": 18.0
+      },
+      {
+        "code": "BK1586",
+        "name": "软饮料",
+        "change_pct": 0.72,
+        "turnover": 1590830417.0,
+        "main_net": -37794875.0,
+        "main_pct": -2.38,
+        "up": 6.0,
+        "down": 3.0
+      }
+    ],
+    "by_money": [
+      {
+        "code": "BK1207",
+        "name": "计算机",
+        "change_pct": 5.35,
+        "turnover": 148923028753.0,
+        "main_net": 10556336640.0,
+        "main_pct": 7.09
+      },
+      {
+        "code": "BK0737",
+        "name": "软件开发",
+        "change_pct": 6.87,
+        "turnover": 58474744363.0,
+        "main_net": 5159718144.0,
+        "main_pct": 8.82
+      },
+      {
+        "code": "BK0486",
+        "name": "传媒",
+        "change_pct": 4.26,
+        "turnover": 47619726711.0,
+        "main_net": 4342511040.0,
+        "main_pct": 9.12
+      },
+      {
+        "code": "BK1448",
+        "name": "横向通用软件",
+        "change_pct": 10.06,
+        "turnover": 28142612240.0,
+        "main_net": 3318677984.0,
+        "main_pct": 11.79
+      },
+      {
+        "code": "BK1444",
+        "name": "IT服务Ⅲ",
+        "change_pct": 4.51,
+        "turnover": 57589556473.0,
+        "main_net": 2998413056.0,
+        "main_pct": 5.21
+      },
+      {
+        "code": "BK1238",
+        "name": "IT服务Ⅱ",
+        "change_pct": 4.51,
+        "turnover": 57589556473.0,
+        "main_net": 2998413056.0,
+        "main_pct": 5.21
+      },
+      {
+        "code": "BK1220",
+        "name": "广告营销",
+        "change_pct": 5.0,
+        "turnover": 15227406664.0,
+        "main_net": 2502854608.0,
+        "main_pct": 16.44
+      },
+      {
+        "code": "BK1037",
+        "name": "消费电子",
+        "change_pct": 2.48,
+        "turnover": 41198916045.0,
+        "main_net": 2485485104.0,
+        "main_pct": 6.03
+      },
+      {
+        "code": "BK1293",
+        "name": "营销代理",
+        "change_pct": 5.26,
+        "turnover": 14666799894.0,
+        "main_net": 2481857408.0,
+        "main_pct": 16.92
+      },
+      {
+        "code": "BK0735",
+        "name": "计算机设备",
+        "change_pct": 4.17,
+        "turnover": 32858727916.0,
+        "main_net": 2398205664.0,
+        "main_pct": 7.3
+      },
+      {
+        "code": "BK1338",
+        "name": "消费电子零部件及组装",
+        "change_pct": 2.53,
+        "turnover": 35586689560.0,
+        "main_net": 2324268560.0,
+        "main_pct": 6.53
+      },
+      {
+        "code": "BK1446",
+        "name": "其他计算机设备",
+        "change_pct": 3.8,
+        "turnover": 29141006609.0,
+        "main_net": 2150905200.0,
+        "main_pct": 7.38
+      },
+      {
+        "code": "BK1211",
+        "name": "汽车",
+        "change_pct": 2.66,
+        "turnover": 66500820628.0,
+        "main_net": 2095562240.0,
+        "main_pct": 3.15
+      },
+      {
+        "code": "BK1447",
+        "name": "垂直应用软件",
+        "change_pct": 5.56,
+        "turnover": 30332132123.0,
+        "main_net": 1841039680.0,
+        "main_pct": 6.07
+      },
+      {
+        "code": "BK1216",
+        "name": "医药生物",
+        "change_pct": 2.27,
+        "turnover": 84141533989.0,
+        "main_net": 1811372288.0,
+        "main_pct": 2.15
+      },
+      {
+        "code": "BK0481",
+        "name": "汽车零部件",
+        "change_pct": 2.82,
+        "turnover": 52749128608.0,
+        "main_net": 1615088384.0,
+        "main_pct": 3.06
+      },
+      {
+        "code": "BK1200",
+        "name": "电力设备",
+        "change_pct": 1.97,
+        "turnover": 85458383467.0,
+        "main_net": 1468709632.0,
+        "main_pct": 1.72
+      },
+      {
+        "code": "BK1204",
+        "name": "国防军工",
+        "change_pct": 3.98,
+        "turnover": 38194704117.0,
+        "main_net": 1384289856.0,
+        "main_pct": 3.62
+      },
+      {
+        "code": "BK0727",
+        "name": "医疗服务",
+        "change_pct": 4.83,
+        "turnover": 24613711325.0,
+        "main_net": 1035424736.0,
+        "main_pct": 4.21
+      },
+      {
+        "code": "BK1031",
+        "name": "光伏设备",
+        "change_pct": 3.14,
+        "turnover": 16246145308.0,
+        "main_net": 1029711136.0,
+        "main_pct": 6.34
+      },
+      {
+        "code": "BK1027",
+        "name": "小金属",
+        "change_pct": 1.53,
+        "turnover": 12684381800.0,
+        "main_net": 965022640.0,
+        "main_pct": 7.61
+      },
+      {
+        "code": "BK1221",
+        "name": "数字媒体",
+        "change_pct": 5.31,
+        "turnover": 11767107829.0,
+        "main_net": 908131408.0,
+        "main_pct": 7.72
+      },
+      {
+        "code": "BK1600",
+        "name": "医疗研发外包",
+        "change_pct": 6.11,
+        "turnover": 17401027860.0,
+        "main_net": 833917408.0,
+        "main_pct": 4.79
+      },
+      {
+        "code": "BK1206",
+        "name": "基础化工",
+        "change_pct": 1.81,
+        "turnover": 52659219163.0,
+        "main_net": 810022176.0,
+        "main_pct": 1.54
+      },
+      {
+        "code": "BK1384",
+        "name": "航空装备Ⅲ",
+        "change_pct": 4.55,
+        "turnover": 15243586648.0,
+        "main_net": 749600240.0,
+        "main_pct": 4.92
+      },
+      {
+        "code": "BK1231",
+        "name": "航空装备Ⅱ",
+        "change_pct": 4.55,
+        "turnover": 15243586648.0,
+        "main_net": 749600240.0,
+        "main_pct": 4.92
+      },
+      {
+        "code": "BK1205",
+        "name": "机械设备",
+        "change_pct": 2.31,
+        "turnover": 120652064098.0,
+        "main_net": 748313088.0,
+        "main_pct": 0.62
+      },
+      {
+        "code": "BK1592",
+        "name": "通信线缆及配套",
+        "change_pct": 2.53,
+        "turnover": 10578672498.0,
+        "main_net": 734480256.0,
+        "main_pct": 6.94
+      },
+      {
+        "code": "BK1605",
+        "name": "医疗设备",
+        "change_pct": 2.84,
+        "turnover": 10797150126.0,
+        "main_net": 628504192.0,
+        "main_pct": 5.82
+      },
+      {
+        "code": "BK0456",
+        "name": "家用电器",
+        "change_pct": 2.09,
+        "turnover": 28175100764.0,
+        "main_net": 619671920.0,
+        "main_pct": 2.2
+      },
+      {
+        "code": "BK1237",
+        "name": "自动化设备",
+        "change_pct": 2.54,
+        "turnover": 31279603095.0,
+        "main_net": 573765872.0,
+        "main_pct": 1.83
+      },
+      {
+        "code": "BK1041",
+        "name": "医疗器械",
+        "change_pct": 2.53,
+        "turnover": 17556601940.0,
+        "main_net": 569980624.0,
+        "main_pct": 3.25
+      },
+      {
+        "code": "BK1526",
+        "name": "底盘与发动机系统",
+        "change_pct": 2.59,
+        "turnover": 27088329833.0,
+        "main_net": 568128864.0,
+        "main_pct": 2.1
+      },
+      {
+        "code": "BK1038",
+        "name": "光学光电子",
+        "change_pct": 2.24,
+        "turnover": 22173107190.0,
+        "main_net": 559880432.0,
+        "main_pct": 2.53
+      },
+      {
+        "code": "BK1294",
+        "name": "门户网站",
+        "change_pct": 5.8,
+        "turnover": 4809670716.0,
+        "main_net": 529306864.0,
+        "main_pct": 11.01
+      },
+      {
+        "code": "BK0545",
+        "name": "通用设备",
+        "change_pct": 2.64,
+        "turnover": 52271318621.0,
+        "main_net": 476458624.0,
+        "main_pct": 0.91
+      },
+      {
+        "code": "BK1044",
+        "name": "生物制品",
+        "change_pct": 2.86,
+        "turnover": 9494973370.0,
+        "main_net": 447965504.0,
+        "main_pct": 4.72
+      },
+      {
+        "code": "BK1596",
+        "name": "其他生物制品",
+        "change_pct": 3.99,
+        "turnover": 7415634606.0,
+        "main_net": 444780736.0,
+        "main_pct": 6.0
+      },
+      {
+        "code": "BK1307",
+        "name": "电机Ⅲ",
+        "change_pct": 2.44,
+        "turnover": 8295239538.0,
+        "main_net": 439696512.0,
+        "main_pct": 5.3
+      },
+      {
+        "code": "BK1030",
+        "name": "电机Ⅱ",
+        "change_pct": 2.44,
+        "turnover": 8295239538.0,
+        "main_net": 439696512.0,
+        "main_pct": 5.3
+      },
+      {
+        "code": "BK1525",
+        "name": "车身附件及饰件",
+        "change_pct": 2.31,
+        "turnover": 9218627169.0,
+        "main_net": 432661728.0,
+        "main_pct": 4.69
+      },
+      {
+        "code": "BK1315",
+        "name": "光伏电池组件",
+        "change_pct": 3.32,
+        "turnover": 5420603137.0,
+        "main_net": 430014048.0,
+        "main_pct": 7.93
+      },
+      {
+        "code": "BK1222",
+        "name": "影视院线",
+        "change_pct": 5.43,
+        "turnover": 7057381953.0,
+        "main_net": 426888752.0,
+        "main_pct": 6.05
+      },
+      {
+        "code": "BK1215",
+        "name": "通信",
+        "change_pct": 2.74,
+        "turnover": 88303600409.0,
+        "main_net": 424101632.0,
+        "main_pct": 0.48
+      },
+      {
+        "code": "BK1439",
+        "name": "膜材料",
+        "change_pct": 3.05,
+        "turnover": 5134062956.0,
+        "main_net": 421575648.0,
+        "main_pct": 8.21
+      },
+      {
+        "code": "BK1528",
+        "name": "其他汽车零部件",
+        "change_pct": 3.68,
+        "turnover": 7048890106.0,
+        "main_net": 398218032.0,
+        "main_pct": 5.65
+      },
+      {
+        "code": "BK1299",
+        "name": "影视动漫制作",
+        "change_pct": 6.21,
+        "turnover": 5284456282.0,
+        "main_net": 390125584.0,
+        "main_pct": 7.38
+      },
+      {
+        "code": "BK0538",
+        "name": "化学制品",
+        "change_pct": 2.13,
+        "turnover": 19206698672.0,
+        "main_net": 387929744.0,
+        "main_pct": 2.02
+      },
+      {
+        "code": "BK1209",
+        "name": "建筑装饰",
+        "change_pct": 2.14,
+        "turnover": 16500371145.0,
+        "main_net": 387544080.0,
+        "main_pct": 2.35
+      },
+      {
+        "code": "BK0454",
+        "name": "塑料",
+        "change_pct": 2.16,
+        "turnover": 12294255082.0,
+        "main_net": 381966704.0,
+        "main_pct": 3.11
+      },
+      {
+        "code": "BK0458",
+        "name": "仪器仪表",
+        "change_pct": 2.87,
+        "turnover": 11996141020.0,
+        "main_net": 378024640.0,
+        "main_pct": 3.15
+      },
+      {
+        "code": "BK1624",
+        "name": "其他小金属",
+        "change_pct": 1.24,
+        "turnover": 5778936574.0,
+        "main_net": 364479712.0,
+        "main_pct": 6.31
+      },
+      {
+        "code": "BK1625",
+        "name": "钨",
+        "change_pct": 2.77,
+        "turnover": 3414641701.0,
+        "main_net": 359028339.0,
+        "main_pct": 10.51
+      },
+      {
+        "code": "BK1334",
+        "name": "光学元件",
+        "change_pct": 2.77,
+        "turnover": 10988200660.0,
+        "main_net": 345268176.0,
+        "main_pct": 3.14
+      },
+      {
+        "code": "BK1326",
+        "name": "半导体设备",
+        "change_pct": -0.21,
+        "turnover": 29737671018.0,
+        "main_net": 323248848.0,
+        "main_pct": 1.09
+      },
+      {
+        "code": "BK1320",
+        "name": "逆变器",
+        "change_pct": 3.47,
+        "turnover": 4822768155.0,
+        "main_net": 317169104.0,
+        "main_pct": 6.58
+      },
+      {
+        "code": "BK1244",
+        "name": "小家电",
+        "change_pct": 0.97,
+        "turnover": 8317899655.0,
+        "main_net": 310848160.0,
+        "main_pct": 3.74
+      },
+      {
+        "code": "BK1262",
+        "name": "乘用车",
+        "change_pct": 1.74,
+        "turnover": 6325268253.0,
+        "main_net": 303998416.0,
+        "main_pct": 4.81
+      },
+      {
+        "code": "BK0448",
+        "name": "通信设备",
+        "change_pct": 2.51,
+        "turnover": 72683910324.0,
+        "main_net": 296427008.0,
+        "main_pct": 0.41
+      },
+      {
+        "code": "BK1386",
+        "name": "军工电子Ⅲ",
+        "change_pct": 4.07,
+        "turnover": 14005917377.0,
+        "main_net": 295832832.0,
+        "main_pct": 2.11
+      },
+      {
+        "code": "BK1233",
+        "name": "军工电子Ⅱ",
+        "change_pct": 4.07,
+        "turnover": 14005917377.0,
+        "main_net": 295832832.0,
+        "main_pct": 2.11
+      },
+      {
+        "code": "BK1407",
+        "name": "工控设备",
+        "change_pct": 2.6,
+        "turnover": 8582728480.0,
+        "main_net": 294292480.0,
+        "main_pct": 3.43
+      },
+      {
+        "code": "BK1401",
+        "name": "纺织服装设备",
+        "change_pct": 4.08,
+        "turnover": 1744888024.0,
+        "main_net": 292249932.0,
+        "main_pct": 16.75
+      },
+      {
+        "code": "BK1033",
+        "name": "电池",
+        "change_pct": 1.96,
+        "turnover": 30145877832.0,
+        "main_net": 290333312.0,
+        "main_pct": 0.96
+      },
+      {
+        "code": "BK1303",
+        "name": "锂电池",
+        "change_pct": 2.15,
+        "turnover": 17826637796.0,
+        "main_net": 281387584.0,
+        "main_pct": 1.58
+      },
+      {
+        "code": "BK1408",
+        "name": "机器人",
+        "change_pct": 2.89,
+        "turnover": 10971527765.0,
+        "main_net": 276061888.0,
+        "main_pct": 2.52
+      },
+      {
+        "code": "BK1251",
+        "name": "个护用品",
+        "change_pct": 1.55,
+        "turnover": 1334332884.0,
+        "main_net": 273968062.0,
+        "main_pct": 20.53
+      },
+      {
+        "code": "BK1495",
+        "name": "生活用纸",
+        "change_pct": 1.79,
+        "turnover": 1100720260.0,
+        "main_net": 268213095.0,
+        "main_pct": 24.37
+      },
+      {
+        "code": "BK1436",
+        "name": "农药",
+        "change_pct": 1.72,
+        "turnover": 3481079864.0,
+        "main_net": 263207103.0,
+        "main_pct": 7.56
+      },
+      {
+        "code": "BK1366",
+        "name": "证券Ⅲ",
+        "change_pct": 1.38,
+        "turnover": 12840795935.0,
+        "main_net": 253637664.0,
+        "main_pct": 1.98
+      },
+      {
+        "code": "BK0473",
+        "name": "证券Ⅱ",
+        "change_pct": 1.38,
+        "turnover": 12840795935.0,
+        "main_net": 253637664.0,
+        "main_pct": 1.98
+      },
+      {
+        "code": "BK1455",
+        "name": "家电零部件Ⅲ",
+        "change_pct": 2.47,
+        "turnover": 6994050767.0,
+        "main_net": 251339008.0,
+        "main_pct": 3.59
+      },
+      {
+        "code": "BK1242",
+        "name": "家电零部件Ⅱ",
+        "change_pct": 2.47,
+        "turnover": 6994050767.0,
+        "main_net": 251339008.0,
+        "main_pct": 3.59
+      },
+      {
+        "code": "BK1445",
+        "name": "安防设备",
+        "change_pct": 5.07,
+        "turnover": 3717721307.0,
+        "main_net": 247300416.0,
+        "main_pct": 6.65
+      },
+      {
+        "code": "BK1218",
+        "name": "出版",
+        "change_pct": 2.73,
+        "turnover": 4582350930.0,
+        "main_net": 236227570.0,
+        "main_pct": 5.16
+      },
+      {
+        "code": "BK1035",
+        "name": "美容护理",
+        "change_pct": 1.06,
+        "turnover": 3229627125.0,
+        "main_net": 233557396.0,
+        "main_pct": 7.23
+      },
+      {
+        "code": "BK1210",
+        "name": "交通运输",
+        "change_pct": 0.8,
+        "turnover": 19142810812.0,
+        "main_net": 227377920.0,
+        "main_pct": 1.19
+      },
+      {
+        "code": "BK1385",
+        "name": "航天装备Ⅲ",
+        "change_pct": 3.66,
+        "turnover": 3146606478.0,
+        "main_net": 223345707.0,
+        "main_pct": 7.1
+      },
+      {
+        "code": "BK1232",
+        "name": "航天装备Ⅱ",
+        "change_pct": 3.66,
+        "turnover": 3146606478.0,
+        "main_net": 223345707.0,
+        "main_pct": 7.1
+      },
+      {
+        "code": "BK1203",
+        "name": "非银金融",
+        "change_pct": 1.45,
+        "turnover": 20191279434.0,
+        "main_net": 222992688.0,
+        "main_pct": 1.1
+      },
+      {
+        "code": "BK1213",
+        "name": "商贸零售",
+        "change_pct": 1.76,
+        "turnover": 14480444783.0,
+        "main_net": 221448192.0,
+        "main_pct": 1.53
+      },
+      {
+        "code": "BK1460",
+        "name": "照明设备Ⅲ",
+        "change_pct": 4.19,
+        "turnover": 2835888898.0,
+        "main_net": 214370400.0,
+        "main_pct": 7.56
+      },
+      {
+        "code": "BK1245",
+        "name": "照明设备Ⅱ",
+        "change_pct": 4.19,
+        "turnover": 2835888898.0,
+        "main_net": 214370400.0,
+        "main_pct": 7.56
+      },
+      {
+        "code": "BK1457",
+        "name": "厨房小家电",
+        "change_pct": 1.29,
+        "turnover": 5946290326.0,
+        "main_net": 212281152.0,
+        "main_pct": 3.57
+      },
+      {
+        "code": "BK1298",
+        "name": "文字媒体",
+        "change_pct": 5.37,
+        "turnover": 2305140087.0,
+        "main_net": 205844069.0,
+        "main_pct": 8.93
+      },
+      {
+        "code": "BK0739",
+        "name": "工程机械",
+        "change_pct": 1.21,
+        "turnover": 7315261005.0,
+        "main_net": 203575312.0,
+        "main_pct": 2.78
+      },
+      {
+        "code": "BK1484",
+        "name": "公交",
+        "change_pct": 5.2,
+        "turnover": 1004824455.0,
+        "main_net": 200625578.0,
+        "main_pct": 19.97
+      },
+      {
+        "code": "BK1301",
+        "name": "游戏Ⅲ",
+        "change_pct": 3.22,
+        "turnover": 6593877866.0,
+        "main_net": 199465344.0,
+        "main_pct": 3.03
+      },
+      {
+        "code": "BK1046",
+        "name": "游戏Ⅱ",
+        "change_pct": 3.22,
+        "turnover": 6593877866.0,
+        "main_net": 199465344.0,
+        "main_pct": 3.03
+      },
+      {
+        "code": "BK1335",
+        "name": "面板",
+        "change_pct": 1.62,
+        "turnover": 7707346551.0,
+        "main_net": 198856624.0,
+        "main_pct": 2.58
+      },
+      {
+        "code": "BK1392",
+        "name": "工程机械器件",
+        "change_pct": 0.9,
+        "turnover": 2142708503.0,
+        "main_net": 197043812.0,
+        "main_pct": 9.2
+      },
+      {
+        "code": "BK1319",
+        "name": "硅料硅片",
+        "change_pct": 2.01,
+        "turnover": 1770190448.0,
+        "main_net": 193871247.0,
+        "main_pct": 10.95
+      },
+      {
+        "code": "BK1626",
+        "name": "稀土",
+        "change_pct": 1.96,
+        "turnover": 2700936746.0,
+        "main_net": 192183328.0,
+        "main_pct": 7.12
+      },
+      {
+        "code": "BK1453",
+        "name": "彩电",
+        "change_pct": 1.28,
+        "turnover": 2734614992.0,
+        "main_net": 183093670.0,
+        "main_pct": 6.7
+      },
+      {
+        "code": "BK1290",
+        "name": "教育出版",
+        "change_pct": 1.57,
+        "turnover": 1429230207.0,
+        "main_net": 177236705.0,
+        "main_pct": 12.4
+      },
+      {
+        "code": "BK1519",
+        "name": "电动乘用车",
+        "change_pct": 1.1,
+        "turnover": 2822120429.0,
+        "main_net": 177088112.0,
+        "main_pct": 6.28
+      },
+      {
+        "code": "BK1424",
+        "name": "氟化工",
+        "change_pct": 2.08,
+        "turnover": 2963466761.0,
+        "main_net": 176560647.0,
+        "main_pct": 5.96
+      },
+      {
+        "code": "BK1247",
+        "name": "基础建设",
+        "change_pct": 1.78,
+        "turnover": 3914766398.0,
+        "main_net": 172167264.0,
+        "main_pct": 4.4
+      },
+      {
+        "code": "BK1593",
+        "name": "通信终端及配件",
+        "change_pct": 3.27,
+        "turnover": 15018359396.0,
+        "main_net": 170144240.0,
+        "main_pct": 1.13
+      },
+      {
+        "code": "BK0421",
+        "name": "铁路公路",
+        "change_pct": 0.85,
+        "turnover": 4070684846.0,
+        "main_net": 167800960.0,
+        "main_pct": 4.12
+      }
+    ],
+    "by_money_out": [
+      {
+        "code": "BK1036",
+        "name": "半导体",
+        "change_pct": 0.81,
+        "main_net": -2021028864.0
+      },
+      {
+        "code": "BK0732",
+        "name": "贵金属",
+        "change_pct": -2.0,
+        "main_net": -1396194576.0
+      },
+      {
+        "code": "BK1617",
+        "name": "黄金",
+        "change_pct": -2.23,
+        "main_net": -1340821648.0
+      },
+      {
+        "code": "BK0459",
+        "name": "元件",
+        "change_pct": 0.99,
+        "main_net": -1040010672.0
+      },
+      {
+        "code": "BK0475",
+        "name": "银行Ⅱ",
+        "change_pct": -0.69,
+        "main_net": -1028271104.0
+      },
+      {
+        "code": "BK1283",
+        "name": "银行",
+        "change_pct": -0.69,
+        "main_net": -1028271104.0
+      },
+      {
+        "code": "BK1340",
+        "name": "印制电路板",
+        "change_pct": 0.84,
+        "main_net": -988306704.0
+      },
+      {
+        "code": "BK1611",
+        "name": "国有大型银行Ⅲ",
+        "change_pct": -1.19,
+        "main_net": -834304592.0
+      },
+      {
+        "code": "BK1329",
+        "name": "集成电路制造",
+        "change_pct": -0.93,
+        "main_net": -820409536.0
+      },
+      {
+        "code": "BK0438",
+        "name": "食品饮料",
+        "change_pct": 0.69,
+        "main_net": -770719120.0
+      },
+      {
+        "code": "BK1591",
+        "name": "通信网络设备及器件",
+        "change_pct": 1.74,
+        "main_net": -669851392.0
+      },
+      {
+        "code": "BK1405",
+        "name": "其他专用设备",
+        "change_pct": 2.22,
+        "main_net": -649006224.0
+      },
+      {
+        "code": "BK0428",
+        "name": "电力",
+        "change_pct": 0.16,
+        "main_net": -610156528.0
+      },
+      {
+        "code": "BK0427",
+        "name": "公用事业",
+        "change_pct": 0.33,
+        "main_net": -534385552.0
+      },
+      {
+        "code": "BK1325",
+        "name": "半导体材料",
+        "change_pct": 0.38,
+        "main_net": -476537904.0
+      },
+      {
+        "code": "BK1277",
+        "name": "白酒Ⅱ",
+        "change_pct": -0.02,
+        "main_net": -469666528.0
+      },
+      {
+        "code": "BK1575",
+        "name": "白酒Ⅲ",
+        "change_pct": -0.02,
+        "main_net": -469666528.0
+      },
+      {
+        "code": "BK1331",
+        "name": "数字芯片设计",
+        "change_pct": 1.97,
+        "main_net": -406960128.0
+      },
+      {
+        "code": "BK0910",
+        "name": "专用设备",
+        "change_pct": 2.14,
+        "main_net": -402706272.0
+      },
+      {
+        "code": "BK0478",
+        "name": "有色金属",
+        "change_pct": 1.14,
+        "main_net": -395348480.0
+      },
+      {
+        "code": "BK1610",
+        "name": "股份制银行Ⅲ",
+        "change_pct": -0.29,
+        "main_net": -393146880.0
+      },
+      {
+        "code": "BK1380",
+        "name": "水力发电",
+        "change_pct": -1.09,
+        "main_net": -391878112.0
       },
       {
         "code": "BK0465",
         "name": "化学制药",
-        "change_pct": -0.78,
-        "main_net": -190687424.0
-      },
-      {
-        "code": "BK1208",
-        "name": "建筑材料",
-        "change_pct": -0.7,
-        "main_net": -188675600.0
+        "change_pct": 1.76,
+        "main_net": -379567696.0
       },
       {
         "code": "BK1594",
         "name": "化学制剂",
-        "change_pct": -0.83,
-        "main_net": -188642208.0
+        "change_pct": 1.64,
+        "main_net": -350946912.0
       },
       {
-        "code": "BK1252",
-        "name": "化妆品",
-        "change_pct": -2.44,
-        "main_net": -188196782.0
+        "code": "BK1327",
+        "name": "分立器件",
+        "change_pct": 0.11,
+        "main_net": -335070160.0
       },
       {
-        "code": "BK1260",
-        "name": "渔业",
-        "change_pct": -3.87,
-        "main_net": -185998380.0
+        "code": "BK1450",
+        "name": "空调",
+        "change_pct": -0.58,
+        "main_net": -334970101.0
+      },
+      {
+        "code": "BK1239",
+        "name": "白色家电",
+        "change_pct": 0.04,
+        "main_net": -331498144.0
+      },
+      {
+        "code": "BK0457",
+        "name": "电网设备",
+        "change_pct": 1.4,
+        "main_net": -302100912.0
+      },
+      {
+        "code": "BK1559",
+        "name": "餐饮",
+        "change_pct": 1.76,
+        "main_net": -275723847.0
+      },
+      {
+        "code": "BK1328",
+        "name": "集成电路封测",
+        "change_pct": 0.37,
+        "main_net": -268684384.0
+      },
+      {
+        "code": "BK1271",
+        "name": "酒店餐饮",
+        "change_pct": 1.32,
+        "main_net": -262925409.0
+      },
+      {
+        "code": "BK0433",
+        "name": "农林牧渔",
+        "change_pct": 0.73,
+        "main_net": -241744176.0
+      },
+      {
+        "code": "BK1214",
+        "name": "社会服务",
+        "change_pct": 1.85,
+        "main_net": -232079632.0
+      },
+      {
+        "code": "BK1267",
+        "name": "造纸",
+        "change_pct": 0.06,
+        "main_net": -229330990.0
+      },
+      {
+        "code": "BK1512",
+        "name": "生猪养殖",
+        "change_pct": -0.49,
+        "main_net": -203372304.0
+      },
+      {
+        "code": "BK1259",
+        "name": "养殖业",
+        "change_pct": 0.03,
+        "main_net": -201257168.0
+      },
+      {
+        "code": "BK1377",
+        "name": "火力发电",
+        "change_pct": -0.54,
+        "main_net": -183337824.0
+      },
+      {
+        "code": "BK1545",
+        "name": "特种纸",
+        "change_pct": 0.23,
+        "main_net": -182210362.0
+      },
+      {
+        "code": "BK1282",
+        "name": "饮料乳品",
+        "change_pct": 0.75,
+        "main_net": -179313696.0
+      },
+      {
+        "code": "BK1309",
+        "name": "电网自动化设备",
+        "change_pct": 1.53,
+        "main_net": -164357440.0
+      },
+      {
+        "code": "BK1613",
+        "name": "铝",
+        "change_pct": 1.38,
+        "main_net": -164004416.0
+      },
+      {
+        "code": "BK0437",
+        "name": "煤炭",
+        "change_pct": -0.29,
+        "main_net": -152029536.0
+      },
+      {
+        "code": "BK1346",
+        "name": "住宅开发",
+        "change_pct": 0.6,
+        "main_net": -151315088.0
+      },
+      {
+        "code": "BK1312",
+        "name": "线缆部件及其他",
+        "change_pct": 0.92,
+        "main_net": -147963523.0
+      },
+      {
+        "code": "BK1585",
+        "name": "乳品",
+        "change_pct": 0.77,
+        "main_net": -141518817.0
+      },
+      {
+        "code": "BK1437",
+        "name": "改性塑料",
+        "change_pct": 1.85,
+        "main_net": -138004302.0
+      },
+      {
+        "code": "BK0464",
+        "name": "石油石化",
+        "change_pct": 1.35,
+        "main_net": -129425520.0
+      },
+      {
+        "code": "BK1250",
+        "name": "煤炭开采",
+        "change_pct": -0.3,
+        "main_net": -127332272.0
+      },
+      {
+        "code": "BK1376",
+        "name": "核力发电",
+        "change_pct": -1.91,
+        "main_net": -106013696.0
+      },
+      {
+        "code": "BK1236",
+        "name": "轨交设备Ⅱ",
+        "change_pct": 1.22,
+        "main_net": -102780601.0
+      },
+      {
+        "code": "BK1394",
+        "name": "轨交设备Ⅲ",
+        "change_pct": 1.22,
+        "main_net": -102780601.0
+      },
+      {
+        "code": "BK1212",
+        "name": "轻工制造",
+        "change_pct": 1.75,
+        "main_net": -100987856.0
+      },
+      {
+        "code": "BK1426",
+        "name": "聚氨酯",
+        "change_pct": 0.84,
+        "main_net": -94906774.0
+      },
+      {
+        "code": "BK0451",
+        "name": "房地产开发",
+        "change_pct": 0.82,
+        "main_net": -91969152.0
+      },
+      {
+        "code": "BK1365",
+        "name": "租赁",
+        "change_pct": -0.15,
+        "main_net": -85440658.0
+      },
+      {
+        "code": "BK1279",
+        "name": "非白酒",
+        "change_pct": 0.58,
+        "main_net": -84225629.0
+      },
+      {
+        "code": "BK1493",
+        "name": "动力煤",
+        "change_pct": -0.3,
+        "main_net": -82633264.0
+      },
+      {
+        "code": "BK1276",
+        "name": "油气开采Ⅱ",
+        "change_pct": 0.29,
+        "main_net": -82130620.0
+      },
+      {
+        "code": "BK1574",
+        "name": "油气开采Ⅲ",
+        "change_pct": 0.29,
+        "main_net": -82130620.0
+      },
+      {
+        "code": "BK1201",
+        "name": "电子",
+        "change_pct": 1.49,
+        "main_net": -78964480.0
+      },
+      {
+        "code": "BK0420",
+        "name": "航空机场",
+        "change_pct": -0.17,
+        "main_net": -73268065.0
+      },
+      {
+        "code": "BK1278",
+        "name": "调味发酵品Ⅱ",
+        "change_pct": -0.15,
+        "main_net": -72911214.0
+      },
+      {
+        "code": "BK1576",
+        "name": "调味发酵品Ⅲ",
+        "change_pct": -0.15,
+        "main_net": -72911214.0
+      },
+      {
+        "code": "BK1261",
+        "name": "种植业",
+        "change_pct": 0.99,
+        "main_net": -69827964.0
+      },
+      {
+        "code": "BK1621",
+        "name": "锂",
+        "change_pct": 0.9,
+        "main_net": -69806971.0
+      },
+      {
+        "code": "BK1287",
+        "name": "工业金属",
+        "change_pct": 0.92,
+        "main_net": -69762592.0
+      },
+      {
+        "code": "BK1435",
+        "name": "磷肥及磷化工",
+        "change_pct": 0.22,
+        "main_net": -68947765.0
+      },
+      {
+        "code": "BK1019",
+        "name": "化学原料",
+        "change_pct": 1.18,
+        "main_net": -68915344.0
+      },
+      {
+        "code": "BK1202",
+        "name": "房地产",
+        "change_pct": 0.98,
+        "main_net": -68537296.0
+      },
+      {
+        "code": "BK1577",
+        "name": "啤酒",
+        "change_pct": -0.25,
+        "main_net": -66047050.0
+      },
+      {
+        "code": "BK1322",
+        "name": "其他电源设备Ⅲ",
+        "change_pct": 1.96,
+        "main_net": -64993216.0
+      },
+      {
+        "code": "BK1397",
+        "name": "磨具磨料",
+        "change_pct": 1.97,
+        "main_net": -62894248.0
+      },
+      {
+        "code": "BK1440",
+        "name": "其他塑料制品",
+        "change_pct": 1.86,
+        "main_net": -62641596.0
+      },
+      {
+        "code": "BK1434",
+        "name": "钾肥",
+        "change_pct": -0.43,
+        "main_net": -61491756.0
+      },
+      {
+        "code": "BK1418",
+        "name": "氯碱",
+        "change_pct": 0.68,
+        "main_net": -59853968.0
+      },
+      {
+        "code": "BK1410",
+        "name": "其他自动化设备",
+        "change_pct": 2.62,
+        "main_net": -58608784.0
+      },
+      {
+        "code": "BK1518",
+        "name": "种子",
+        "change_pct": 0.81,
+        "main_net": -58354955.0
+      },
+      {
+        "code": "BK1616",
+        "name": "白银",
+        "change_pct": -1.15,
+        "main_net": -55372931.0
+      },
+      {
+        "code": "BK1274",
+        "name": "炼化及贸易",
+        "change_pct": 1.83,
+        "main_net": -54822752.0
+      },
+      {
+        "code": "BK1479",
+        "name": "航空运输",
+        "change_pct": 0.26,
+        "main_net": -52775865.0
+      },
+      {
+        "code": "BK1339",
+        "name": "被动元件",
+        "change_pct": 1.38,
+        "main_net": -51703712.0
+      },
+      {
+        "code": "BK1483",
+        "name": "高速公路",
+        "change_pct": -0.56,
+        "main_net": -51178765.0
+      },
+      {
+        "code": "BK1544",
+        "name": "大宗用纸",
+        "change_pct": -0.15,
+        "main_net": -47120633.0
+      },
+      {
+        "code": "BK1433",
+        "name": "复合肥",
+        "change_pct": 0.23,
+        "main_net": -46261762.0
+      },
+      {
+        "code": "BK1494",
+        "name": "焦煤",
+        "change_pct": -0.31,
+        "main_net": -44699017.0
+      },
+      {
+        "code": "BK1569",
+        "name": "炼油化工",
+        "change_pct": 1.47,
+        "main_net": -43523584.0
+      },
+      {
+        "code": "BK1224",
+        "name": "纺织制造",
+        "change_pct": 1.77,
+        "main_net": -43517190.0
+      },
+      {
+        "code": "BK1360",
+        "name": "金融信息服务",
+        "change_pct": 3.67,
+        "main_net": -43242587.0
+      },
+      {
+        "code": "BK1313",
+        "name": "风电零部件",
+        "change_pct": 1.78,
+        "main_net": -42761735.0
+      },
+      {
+        "code": "BK0471",
+        "name": "化学纤维",
+        "change_pct": 1.8,
+        "main_net": -41406381.0
+      },
+      {
+        "code": "BK1234",
+        "name": "环保设备Ⅱ",
+        "change_pct": 2.11,
+        "main_net": -40913196.0
+      },
+      {
+        "code": "BK1387",
+        "name": "环保设备Ⅲ",
+        "change_pct": 2.11,
+        "main_net": -40913196.0
+      },
+      {
+        "code": "BK0474",
+        "name": "保险Ⅱ",
+        "change_pct": 0.06,
+        "main_net": -40474416.0
+      },
+      {
+        "code": "BK1358",
+        "name": "保险Ⅲ",
+        "change_pct": 0.06,
+        "main_net": -40474416.0
+      },
+      {
+        "code": "BK1537",
+        "name": "成品家居",
+        "change_pct": 1.09,
+        "main_net": -39233976.0
+      },
+      {
+        "code": "BK1548",
+        "name": "综合电商",
+        "change_pct": -4.84,
+        "main_net": -39137873.0
+      },
+      {
+        "code": "BK1540",
+        "name": "其他家居用品",
+        "change_pct": 2.14,
+        "main_net": -38647475.0
+      },
+      {
+        "code": "BK1379",
+        "name": "热力服务",
+        "change_pct": 0.76,
+        "main_net": -37983181.0
+      },
+      {
+        "code": "BK1586",
+        "name": "软饮料",
+        "change_pct": 0.72,
+        "main_net": -37794875.0
+      },
+      {
+        "code": "BK1413",
+        "name": "涤纶",
+        "change_pct": 1.53,
+        "main_net": -37410965.0
       }
     ]
   },
   "stocks": {
     "gainers": [
       {
-        "code": "300152",
-        "name": "*ST动力",
-        "price": 0.94,
-        "change_pct": 20.51,
-        "turnover": 71273820.66,
-        "main_net": 13468864.0,
-        "main_pct": 18.9
+        "code": "300465",
+        "name": "高伟达",
+        "price": 11.8,
+        "change_pct": 20.04,
+        "turnover": 573699026.66,
+        "main_net": 134046927.0,
+        "main_pct": 23.37
       },
       {
-        "code": "300508",
-        "name": "维宏股份",
-        "price": 54.96,
+        "code": "300921",
+        "name": "南凌科技",
+        "price": 16.06,
+        "change_pct": 20.03,
+        "turnover": 602901002.48,
+        "main_net": 115314560.0,
+        "main_pct": 19.13
+      },
+      {
+        "code": "688225",
+        "name": "亚信集团",
+        "price": 17.86,
+        "change_pct": 20.03,
+        "turnover": 376986505.0,
+        "main_net": 87957992.0,
+        "main_pct": 23.33
+      },
+      {
+        "code": "688023",
+        "name": "安恒信息",
+        "price": 55.66,
+        "change_pct": 20.01,
+        "turnover": 401182191.0,
+        "main_net": 60096150.0,
+        "main_pct": 14.98
+      },
+      {
+        "code": "688489",
+        "name": "三未信安",
+        "price": 55.8,
         "change_pct": 20.0,
-        "turnover": 1069820785.3,
-        "main_net": 213270853.0,
-        "main_pct": 19.94
+        "turnover": 469922832.0,
+        "main_net": 58315592.0,
+        "main_pct": 12.41
       },
       {
-        "code": "301391",
-        "name": "卡莱特",
-        "price": 72.86,
+        "code": "688137",
+        "name": "近岸蛋白",
+        "price": 126.24,
+        "change_pct": 20.0,
+        "turnover": 1155332490.0,
+        "main_net": 166828468.0,
+        "main_pct": 14.44
+      },
+      {
+        "code": "688131",
+        "name": "皓元医药",
+        "price": 108.6,
+        "change_pct": 20.0,
+        "turnover": 1533966378.0,
+        "main_net": 57415344.0,
+        "main_pct": 3.74
+      },
+      {
+        "code": "300229",
+        "name": "拓尔思",
+        "price": 14.64,
+        "change_pct": 20.0,
+        "turnover": 1190872446.67,
+        "main_net": 302647869.0,
+        "main_pct": 25.41
+      },
+      {
+        "code": "301047",
+        "name": "义翘神州",
+        "price": 103.57,
+        "change_pct": 20.0,
+        "turnover": 784400051.91,
+        "main_net": 195350880.0,
+        "main_pct": 24.9
+      },
+      {
+        "code": "300473",
+        "name": "德尔股份",
+        "price": 59.89,
+        "change_pct": 20.0,
+        "turnover": 1230584609.58,
+        "main_net": 98527232.0,
+        "main_pct": 8.01
+      },
+      {
+        "code": "301080",
+        "name": "百普赛斯",
+        "price": 88.34,
         "change_pct": 19.99,
-        "turnover": 1175714485.19,
-        "main_net": 114046487.0,
-        "main_pct": 9.7
+        "turnover": 1559706222.86,
+        "main_net": 186889883.0,
+        "main_pct": 11.98
       },
       {
-        "code": "300608",
-        "name": "思特奇",
-        "price": 10.75,
+        "code": "300674",
+        "name": "宇信科技",
+        "price": 19.52,
         "change_pct": 19.98,
-        "turnover": 474574146.29,
-        "main_net": 88174316.0,
-        "main_pct": 18.58
+        "turnover": 1288260912.9,
+        "main_net": 513470896.0,
+        "main_pct": 39.86
       },
       {
-        "code": "301133",
-        "name": "金钟股份",
-        "price": 24.97,
-        "change_pct": 14.54,
-        "turnover": 173619195.07,
-        "main_net": 12194983.0,
-        "main_pct": 7.02
-      },
-      {
-        "code": "688360",
-        "name": "德马科技",
-        "price": 19.49,
-        "change_pct": 12.14,
-        "turnover": 464263299.0,
-        "main_net": 47385501.0,
-        "main_pct": 10.21
-      },
-      {
-        "code": "688498",
-        "name": "源杰科技",
-        "price": 816.0,
-        "change_pct": 11.96,
-        "turnover": 8306167675.0,
-        "main_net": 1011642224.0,
-        "main_pct": 12.18
-      },
-      {
-        "code": "301629",
-        "name": "矽电股份",
-        "price": 205.53,
-        "change_pct": 11.59,
-        "turnover": 839486807.12,
-        "main_net": 141299749.0,
-        "main_pct": 16.83
-      },
-      {
-        "code": "301661",
-        "name": "猎奇智能",
-        "price": 556.0,
-        "change_pct": 11.42,
-        "turnover": 2214037031.2,
-        "main_net": 16802960.0,
-        "main_pct": 0.76
-      },
-      {
-        "code": "300977",
-        "name": "深圳瑞捷",
-        "price": 22.7,
-        "change_pct": 11.27,
-        "turnover": 339523035.53,
-        "main_net": 26929503.0,
-        "main_pct": 7.93
-      },
-      {
-        "code": "688103",
-        "name": "国力电子",
-        "price": 78.17,
-        "change_pct": 10.9,
-        "turnover": 345430707.0,
-        "main_net": 44811107.0,
-        "main_pct": 12.97
-      },
-      {
-        "code": "300913",
-        "name": "兆龙互连",
-        "price": 35.85,
-        "change_pct": 10.41,
-        "turnover": 1044782071.82,
-        "main_net": 87885578.0,
-        "main_pct": 8.41
-      },
-      {
-        "code": "000068",
-        "name": "华控赛格",
-        "price": 2.92,
-        "change_pct": 10.19,
-        "turnover": 72648935.0,
-        "main_net": 28876604.0,
-        "main_pct": 39.75
-      },
-      {
-        "code": "688685",
-        "name": "迈信林",
-        "price": 26.8,
-        "change_pct": 10.11,
-        "turnover": 197928424.0,
-        "main_net": 1055017.0,
-        "main_pct": 0.53
-      },
-      {
-        "code": "000546",
-        "name": "金圆股份",
-        "price": 3.93,
-        "change_pct": 10.08,
-        "turnover": 68713012.49,
-        "main_net": 27599812.0,
-        "main_pct": 40.17
-      },
-      {
-        "code": "002467",
-        "name": "二六三",
-        "price": 6.77,
-        "change_pct": 10.08,
-        "turnover": 3034208405.65,
-        "main_net": -95468608.0,
-        "main_pct": -3.15
-      },
-      {
-        "code": "600376",
-        "name": "首开股份",
-        "price": 3.17,
-        "change_pct": 10.07,
-        "turnover": 154825168.0,
-        "main_net": -21929122.0,
-        "main_pct": -14.16
-      },
-      {
-        "code": "601777",
-        "name": "千里科技",
-        "price": 6.78,
-        "change_pct": 10.06,
-        "turnover": 121049401.0,
-        "main_net": 49868893.0,
-        "main_pct": 41.2
-      },
-      {
-        "code": "600103",
-        "name": "青山纸业",
-        "price": 3.5,
-        "change_pct": 10.06,
-        "turnover": 1232699341.0,
-        "main_net": 551772577.0,
-        "main_pct": 44.76
-      },
-      {
-        "code": "000676",
-        "name": "智度股份",
-        "price": 6.79,
-        "change_pct": 10.05,
-        "turnover": 616227767.95,
-        "main_net": 281173652.0,
-        "main_pct": 45.63
-      }
-    ],
-    "losers": [
-      {
-        "code": "688130",
-        "name": "*ST晶华",
-        "price": 9.14,
-        "change_pct": -20.03,
-        "turnover": 393760.0,
-        "main_net": -391018.0,
-        "main_pct": -99.3
+        "code": "300307",
+        "name": "慈星股份",
+        "price": 9.92,
+        "change_pct": 19.95,
+        "turnover": 738145618.36,
+        "main_net": 231805189.0,
+        "main_pct": 31.4
       },
       {
         "code": "300027",
         "name": "ST华谊",
-        "price": 0.85,
-        "change_pct": -16.67,
-        "turnover": 236869607.75,
-        "main_net": -54215715.0,
-        "main_pct": -22.89
+        "price": 1.09,
+        "change_pct": 19.78,
+        "turnover": 205791988.43,
+        "main_net": 8631157.0,
+        "main_pct": 4.19
       },
       {
-        "code": "300949",
-        "name": "奥雅股份",
-        "price": 48.9,
-        "change_pct": -16.52,
-        "turnover": 602785231.47,
-        "main_net": -10570682.0,
-        "main_pct": -1.75
+        "code": "688577",
+        "name": "浙海德曼",
+        "price": 51.43,
+        "change_pct": 16.89,
+        "turnover": 355706368.0,
+        "main_net": 4732872.0,
+        "main_pct": 1.33
       },
       {
-        "code": "688793",
-        "name": "倍轻松",
-        "price": 11.48,
-        "change_pct": -10.59,
-        "turnover": 48769336.0,
-        "main_net": -1834571.0,
-        "main_pct": -3.76
+        "code": "301218",
+        "name": "华是科技",
+        "price": 66.55,
+        "change_pct": 16.45,
+        "turnover": 1126495407.96,
+        "main_net": 114787881.0,
+        "main_pct": 10.19
       },
       {
-        "code": "300559",
-        "name": "佳发教育",
-        "price": 10.35,
-        "change_pct": -10.31,
-        "turnover": 221913688.73,
-        "main_net": -1084666.0,
-        "main_pct": -0.49
+        "code": "688435",
+        "name": "英方软件",
+        "price": 31.17,
+        "change_pct": 16.31,
+        "turnover": 298996042.0,
+        "main_net": 30361812.0,
+        "main_pct": 10.15
       },
       {
-        "code": "002547",
-        "name": "*ST春兴",
-        "price": 1.15,
-        "change_pct": -10.16,
-        "turnover": 16852790.0,
-        "main_net": -5435935.0,
-        "main_pct": -32.26
+        "code": "688030",
+        "name": "山石网科",
+        "price": 23.08,
+        "change_pct": 15.98,
+        "turnover": 528340991.0,
+        "main_net": 49759579.0,
+        "main_pct": 9.42
       },
       {
-        "code": "002514",
-        "name": "*ST宝馨",
-        "price": 1.51,
-        "change_pct": -10.12,
-        "turnover": 9062265.0,
-        "main_net": -3569187.0,
-        "main_pct": -39.39
+        "code": "301229",
+        "name": "纽泰格",
+        "price": 11.32,
+        "change_pct": 15.75,
+        "turnover": 183771730.99,
+        "main_net": 13263428.0,
+        "main_pct": 7.22
       },
       {
-        "code": "002501",
-        "name": "*ST利源",
-        "price": 0.8,
-        "change_pct": -10.11,
-        "turnover": 70157077.5,
-        "main_net": -13914097.0,
-        "main_pct": -19.83
+        "code": "688556",
+        "name": "高测股份",
+        "price": 7.65,
+        "change_pct": 14.86,
+        "turnover": 481289913.0,
+        "main_net": 71616471.0,
+        "main_pct": 14.88
+      }
+    ],
+    "losers": [
+      {
+        "code": "300044",
+        "name": "*ST赛为",
+        "price": 0.64,
+        "change_pct": -20.0,
+        "turnover": 127048982.63,
+        "main_net": -4931016.0,
+        "main_pct": -3.88
       },
       {
-        "code": "603843",
-        "name": "*ST正平",
-        "price": 2.86,
-        "change_pct": -10.06,
-        "turnover": 36445465.0,
-        "main_net": -6386302.0,
-        "main_pct": -17.52
+        "code": "688130",
+        "name": "*ST晶华",
+        "price": 4.68,
+        "change_pct": -20.0,
+        "turnover": 1244782.0,
+        "main_net": -341850.0,
+        "main_pct": -27.46
       },
       {
-        "code": "000890",
-        "name": "法尔胜",
-        "price": 5.82,
-        "change_pct": -10.05,
-        "turnover": 562989969.68,
-        "main_net": -85026205.0,
-        "main_pct": -15.1
+        "code": "301259",
+        "name": "艾布鲁",
+        "price": 9.97,
+        "change_pct": -19.98,
+        "turnover": 15207241.0,
+        "main_net": -10032063.0,
+        "main_pct": -65.97
       },
       {
-        "code": "002685",
-        "name": "华东重机",
-        "price": 8.33,
-        "change_pct": -10.04,
-        "turnover": 153389453.0,
-        "main_net": -78894013.0,
-        "main_pct": -51.43
+        "code": "688186",
+        "name": "广大特材",
+        "price": 9.34,
+        "change_pct": -15.09,
+        "turnover": 183237091.0,
+        "main_net": -4656160.0,
+        "main_pct": -2.54
       },
       {
-        "code": "600396",
-        "name": "华电辽能",
-        "price": 9.05,
-        "change_pct": -10.04,
-        "turnover": 1957497748.0,
-        "main_net": -38386673.0,
-        "main_pct": -1.96
+        "code": "300192",
+        "name": "科德教育",
+        "price": 15.85,
+        "change_pct": -11.35,
+        "turnover": 712404928.22,
+        "main_net": -5597236.0,
+        "main_pct": -0.79
       },
       {
-        "code": "000978",
-        "name": "桂林旅游",
-        "price": 5.92,
-        "change_pct": -10.03,
-        "turnover": 606873233.25,
-        "main_net": 11559340.0,
-        "main_pct": 1.9
+        "code": "688066",
+        "name": "*ST航图",
+        "price": 1.05,
+        "change_pct": -11.02,
+        "turnover": 29204032.0,
+        "main_net": 1037814.0,
+        "main_pct": 3.55
       },
       {
-        "code": "000721",
-        "name": "西安饮食",
-        "price": 8.97,
-        "change_pct": -10.03,
-        "turnover": 442004074.02,
-        "main_net": -23156593.0,
-        "main_pct": -5.24
+        "code": "000926",
+        "name": "福星股份",
+        "price": 0.77,
+        "change_pct": -10.47,
+        "turnover": 43645034.6,
+        "main_net": -6487895.0,
+        "main_pct": -14.87
       },
       {
-        "code": "603137",
-        "name": "恒尚节能",
-        "price": 13.73,
-        "change_pct": -10.03,
-        "turnover": 134659532.0,
-        "main_net": -21202482.0,
-        "main_pct": -15.75
+        "code": "002146",
+        "name": "荣盛发展",
+        "price": 0.61,
+        "change_pct": -10.29,
+        "turnover": 55264902.0,
+        "main_net": -3705606.0,
+        "main_pct": -6.71
       },
       {
-        "code": "000530",
-        "name": "冰山冷热",
-        "price": 11.13,
+        "code": "000826",
+        "name": "*ST启环",
+        "price": 0.35,
+        "change_pct": -10.26,
+        "turnover": 607145.0,
+        "main_net": -250250.0,
+        "main_pct": -41.22
+      },
+      {
+        "code": "600606",
+        "name": "绿地控股",
+        "price": 0.88,
+        "change_pct": -10.2,
+        "turnover": 87580680.0,
+        "main_net": -24209649.0,
+        "main_pct": -27.64
+      },
+      {
+        "code": "002289",
+        "name": "宇顺电子",
+        "price": 23.18,
         "change_pct": -10.02,
-        "turnover": 767837440.21,
-        "main_net": -31274364.0,
-        "main_pct": -4.07
+        "turnover": 74938622.0,
+        "main_net": -28237876.0,
+        "main_pct": -37.68
       },
       {
-        "code": "002771",
-        "name": "真视通",
-        "price": 13.38,
-        "change_pct": -10.02,
-        "turnover": 532750835.63,
-        "main_net": -9932259.0,
-        "main_pct": -1.86
+        "code": "002630",
+        "name": "*ST华西",
+        "price": 0.72,
+        "change_pct": -10.0,
+        "turnover": 12290904.0,
+        "main_net": -3345552.0,
+        "main_pct": -27.22
       },
       {
-        "code": "000525",
-        "name": "红太阳",
-        "price": 4.85,
-        "change_pct": -10.02,
-        "turnover": 817360583.95,
-        "main_net": -90363488.0,
-        "main_pct": -11.06
+        "code": "603580",
+        "name": "艾艾精工",
+        "price": 50.58,
+        "change_pct": -10.0,
+        "turnover": 213345733.0,
+        "main_net": -68888306.0,
+        "main_pct": -32.29
       },
       {
-        "code": "000158",
-        "name": "常山北明",
-        "price": 20.39,
-        "change_pct": -10.02,
-        "turnover": 6491527615.95,
-        "main_net": -902717344.0,
-        "main_pct": -13.91
+        "code": "605255",
+        "name": "天普股份",
+        "price": 41.72,
+        "change_pct": -9.99,
+        "turnover": 21811216.0,
+        "main_net": -16820461.0,
+        "main_pct": -77.12
       },
       {
-        "code": "000521",
-        "name": "长虹美菱",
-        "price": 5.21,
-        "change_pct": -10.02,
-        "turnover": 912245998.6,
-        "main_net": -75223643.0,
-        "main_pct": -8.25
+        "code": "003010",
+        "name": "若羽臣",
+        "price": 28.94,
+        "change_pct": -9.98,
+        "turnover": 158959234.68,
+        "main_net": -52952592.0,
+        "main_pct": -33.31
+      },
+      {
+        "code": "000656",
+        "name": "金科股份",
+        "price": 0.46,
+        "change_pct": -9.8,
+        "turnover": 6262210.0,
+        "main_net": -4859900.0,
+        "main_pct": -77.61
+      },
+      {
+        "code": "002024",
+        "name": "ST易购",
+        "price": 0.92,
+        "change_pct": -9.8,
+        "turnover": 95271515.63,
+        "main_net": -27980740.0,
+        "main_pct": -29.37
+      },
+      {
+        "code": "002269",
+        "name": "美邦服饰",
+        "price": 0.84,
+        "change_pct": -9.68,
+        "turnover": 25766832.0,
+        "main_net": -2953733.0,
+        "main_pct": -11.46
+      },
+      {
+        "code": "000078",
+        "name": "ST海王",
+        "price": 0.76,
+        "change_pct": -9.52,
+        "turnover": 17619916.0,
+        "main_net": -5352935.0,
+        "main_pct": -30.38
+      },
+      {
+        "code": "000838",
+        "name": "*ST发展",
+        "price": 0.48,
+        "change_pct": -9.43,
+        "turnover": 1502400.0,
+        "main_net": -438528.0,
+        "main_pct": -29.19
       }
     ],
     "inflow": [
       {
-        "code": "300308",
-        "name": "中际旭创",
-        "price": 445.0,
-        "change_pct": 6.41,
-        "turnover": 20625820349.22,
-        "main_net": 1993587200.0,
-        "main_pct": 9.67
+        "code": "000066",
+        "name": "中国长城",
+        "price": 13.77,
+        "change_pct": 9.98,
+        "turnover": 4497119643.78,
+        "main_net": 1355828944.0,
+        "main_pct": 30.15
       },
       {
-        "code": "300502",
-        "name": "新易盛",
-        "price": 199.15,
-        "change_pct": 5.37,
-        "turnover": 18047043709.1,
-        "main_net": 1432907152.0,
-        "main_pct": 7.94
+        "code": "002131",
+        "name": "利欧股份",
+        "price": 4.35,
+        "change_pct": 10.13,
+        "turnover": 2116530917.59,
+        "main_net": 994635744.0,
+        "main_pct": 46.99
       },
       {
-        "code": "300394",
-        "name": "天孚通信",
-        "price": 152.85,
-        "change_pct": 6.29,
-        "turnover": 10710025396.78,
-        "main_net": 1382617296.0,
-        "main_pct": 12.91
+        "code": "002432",
+        "name": "九安医疗",
+        "price": 69.85,
+        "change_pct": 10.0,
+        "turnover": 4310662101.22,
+        "main_net": 728688256.0,
+        "main_pct": 16.9
       },
       {
-        "code": "002384",
-        "name": "东山精密",
-        "price": 77.12,
-        "change_pct": 4.06,
-        "turnover": 9047281176.07,
-        "main_net": 1047875536.0,
-        "main_pct": 11.58
+        "code": "300058",
+        "name": "蓝色光标",
+        "price": 12.6,
+        "change_pct": 7.33,
+        "turnover": 4106867907.29,
+        "main_net": 722807440.0,
+        "main_pct": 17.6
       },
       {
-        "code": "688498",
-        "name": "源杰科技",
-        "price": 816.0,
-        "change_pct": 11.96,
-        "turnover": 8306167675.0,
-        "main_net": 1011642224.0,
-        "main_pct": 12.18
+        "code": "300433",
+        "name": "蓝思科技",
+        "price": 25.96,
+        "change_pct": 11.37,
+        "turnover": 3615340393.45,
+        "main_net": 661083974.0,
+        "main_pct": 18.29
       },
       {
-        "code": "002050",
-        "name": "三花智控",
-        "price": 35.79,
-        "change_pct": 4.53,
-        "turnover": 4568491406.12,
-        "main_net": 833653472.0,
-        "main_pct": 18.25
-      },
-      {
-        "code": "002475",
-        "name": "立讯精密",
-        "price": 47.42,
-        "change_pct": 3.54,
-        "turnover": 4835617190.71,
-        "main_net": 801630352.0,
-        "main_pct": 16.58
-      },
-      {
-        "code": "600103",
-        "name": "青山纸业",
-        "price": 3.5,
-        "change_pct": 10.06,
-        "turnover": 1232699341.0,
-        "main_net": 551772577.0,
-        "main_pct": 44.76
-      },
-      {
-        "code": "000823",
-        "name": "超声电子",
-        "price": 20.8,
-        "change_pct": 6.01,
-        "turnover": 2914310026.26,
-        "main_net": 535042769.0,
-        "main_pct": 18.36
-      },
-      {
-        "code": "601138",
-        "name": "工业富联",
-        "price": 37.77,
-        "change_pct": 2.03,
-        "turnover": 4552792056.0,
-        "main_net": 506512784.0,
-        "main_pct": 11.13
-      },
-      {
-        "code": "601689",
-        "name": "拓普集团",
-        "price": 54.19,
-        "change_pct": 7.76,
-        "turnover": 3370291999.0,
-        "main_net": 489267040.0,
-        "main_pct": 14.52
-      },
-      {
-        "code": "603083",
-        "name": "剑桥科技",
-        "price": 106.3,
-        "change_pct": 7.54,
-        "turnover": 3683698842.0,
-        "main_net": 396777584.0,
-        "main_pct": 10.77
-      },
-      {
-        "code": "002472",
-        "name": "双环传动",
-        "price": 49.78,
+        "code": "600797",
+        "name": "浙大网新",
+        "price": 9.45,
         "change_pct": 10.01,
-        "turnover": 4045928053.0,
-        "main_net": 393824288.0,
-        "main_pct": 9.73
+        "turnover": 1859172965.0,
+        "main_net": 582495629.0,
+        "main_pct": 31.33
       },
       {
-        "code": "002579",
-        "name": "中京电子",
-        "price": 15.65,
-        "change_pct": 5.96,
-        "turnover": 2917172539.63,
-        "main_net": 373034153.0,
-        "main_pct": 12.79
+        "code": "688795",
+        "name": "摩尔线程-U",
+        "price": 352.01,
+        "change_pct": 5.26,
+        "turnover": 5245454382.0,
+        "main_net": 549480272.0,
+        "main_pct": 10.48
+      },
+      {
+        "code": "300674",
+        "name": "宇信科技",
+        "price": 19.52,
+        "change_pct": 19.98,
+        "turnover": 1288260912.9,
+        "main_net": 513470896.0,
+        "main_pct": 39.86
+      },
+      {
+        "code": "601360",
+        "name": "三六零",
+        "price": 8.76,
+        "change_pct": 10.05,
+        "turnover": 920471685.0,
+        "main_net": 512281574.0,
+        "main_pct": 55.65
+      },
+      {
+        "code": "605488",
+        "name": "福莱新材",
+        "price": 54.96,
+        "change_pct": 10.01,
+        "turnover": 2413609832.0,
+        "main_net": 475259328.0,
+        "main_pct": 19.69
+      },
+      {
+        "code": "002491",
+        "name": "通鼎互联",
+        "price": 14.05,
+        "change_pct": 10.02,
+        "turnover": 1005092503.42,
+        "main_net": 424253560.0,
+        "main_pct": 42.21
       },
       {
         "code": "603259",
         "name": "药明康德",
-        "price": 150.5,
-        "change_pct": 2.84,
-        "turnover": 3991554075.0,
-        "main_net": 370817088.0,
-        "main_pct": 9.29
+        "price": 156.68,
+        "change_pct": 2.07,
+        "turnover": 4104819594.0,
+        "main_net": 411927984.0,
+        "main_pct": 10.04
+      },
+      {
+        "code": "002230",
+        "name": "科大讯飞",
+        "price": 37.3,
+        "change_pct": 7.31,
+        "turnover": 2569228794.86,
+        "main_net": 366725335.0,
+        "main_pct": 14.27
+      },
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "price": 553.06,
+        "change_pct": -0.63,
+        "turnover": 3992642966.68,
+        "main_net": 338301760.0,
+        "main_pct": 8.47
+      },
+      {
+        "code": "002428",
+        "name": "云南锗业",
+        "price": 71.44,
+        "change_pct": 3.25,
+        "turnover": 2416560474.85,
+        "main_net": 332648328.0,
+        "main_pct": 13.77
       }
     ],
     "outflow": [
       {
+        "code": "688825",
+        "name": "长鑫科技",
+        "price": 40.5,
+        "change_pct": -2.13,
+        "turnover": 7859582586.0,
+        "main_net": -756147808.0,
+        "main_pct": -9.62
+      },
+      {
         "code": "688256",
         "name": "寒武纪",
-        "price": 949.5,
-        "change_pct": -3.7,
-        "turnover": 10918220478.0,
-        "main_net": -908912784.0,
-        "main_pct": -8.32
+        "price": 916.45,
+        "change_pct": -2.51,
+        "turnover": 6383770145.0,
+        "main_net": -722276240.0,
+        "main_pct": -11.31
       },
       {
-        "code": "000158",
-        "name": "常山北明",
-        "price": 20.39,
-        "change_pct": -10.02,
-        "turnover": 6491527615.95,
-        "main_net": -902717344.0,
-        "main_pct": -13.91
+        "code": "688041",
+        "name": "海光信息",
+        "price": 189.22,
+        "change_pct": -3.95,
+        "turnover": 4129020749.0,
+        "main_net": -534850544.0,
+        "main_pct": -12.95
       },
       {
-        "code": "688820",
-        "name": "盛合晶微",
-        "price": 145.91,
-        "change_pct": -5.07,
-        "turnover": 3519706384.0,
-        "main_net": -566031504.0,
-        "main_pct": -16.08
+        "code": "300308",
+        "name": "中际旭创",
+        "price": 445.58,
+        "change_pct": -1.42,
+        "turnover": 10078598941.14,
+        "main_net": -460858432.0,
+        "main_pct": -4.57
+      },
+      {
+        "code": "601899",
+        "name": "紫金矿业",
+        "price": 24.78,
+        "change_pct": -1.04,
+        "turnover": 3227508532.0,
+        "main_net": -435683552.0,
+        "main_pct": -13.5
       },
       {
         "code": "688981",
         "name": "中芯国际",
-        "price": 119.72,
-        "change_pct": -1.19,
-        "turnover": 4478152472.0,
-        "main_net": -445572048.0,
-        "main_pct": -9.95
+        "price": 117.25,
+        "change_pct": -2.41,
+        "turnover": 3794252311.0,
+        "main_net": -402601424.0,
+        "main_pct": -10.61
       },
       {
-        "code": "002916",
-        "name": "深南电路",
-        "price": 214.28,
-        "change_pct": -3.16,
-        "turnover": 4322868181.65,
-        "main_net": -429920608.0,
-        "main_pct": -9.95
+        "code": "601939",
+        "name": "建设银行",
+        "price": 11.41,
+        "change_pct": -1.21,
+        "turnover": 1750769500.0,
+        "main_net": -399182160.0,
+        "main_pct": -22.8
       },
       {
-        "code": "002031",
-        "name": "巨轮智能",
-        "price": 5.19,
-        "change_pct": 1.76,
-        "turnover": 2045603678.92,
-        "main_net": -386080792.0,
-        "main_pct": -18.87
+        "code": "688820",
+        "name": "盛合晶微",
+        "price": 137.98,
+        "change_pct": -5.42,
+        "turnover": 2560550753.0,
+        "main_net": -373126976.0,
+        "main_pct": -14.57
       },
       {
-        "code": "600410",
-        "name": "华胜天成",
-        "price": 22.12,
-        "change_pct": 0.55,
-        "turnover": 6633532139.0,
-        "main_net": -374550960.0,
-        "main_pct": -5.65
+        "code": "600988",
+        "name": "赤峰黄金",
+        "price": 35.8,
+        "change_pct": -8.46,
+        "turnover": 3285097728.0,
+        "main_net": -358200288.0,
+        "main_pct": -10.9
       },
       {
-        "code": "600171",
-        "name": "上海贝岭",
-        "price": 25.25,
-        "change_pct": -1.14,
-        "turnover": 2977856987.0,
-        "main_net": -366690939.0,
-        "main_pct": -12.31
+        "code": "300502",
+        "name": "新易盛",
+        "price": 195.5,
+        "change_pct": -1.01,
+        "turnover": 8949939601.51,
+        "main_net": -354274192.0,
+        "main_pct": -3.96
       },
       {
-        "code": "300666",
-        "name": "江丰电子",
-        "price": 228.6,
-        "change_pct": -6.35,
-        "turnover": 4215234469.22,
-        "main_net": -347907952.0,
-        "main_pct": -8.25
+        "code": "002017",
+        "name": "东信和平",
+        "price": 19.17,
+        "change_pct": 3.85,
+        "turnover": 2469772075.04,
+        "main_net": -337267496.0,
+        "main_pct": -13.66
       },
       {
-        "code": "600519",
-        "name": "贵州茅台",
-        "price": 1514.02,
-        "change_pct": -0.72,
-        "turnover": 4272482854.0,
-        "main_net": -342136736.0,
-        "main_pct": -8.01
-      },
-      {
-        "code": "600036",
-        "name": "招商银行",
-        "price": 42.11,
-        "change_pct": -0.45,
-        "turnover": 3199083197.0,
-        "main_net": -339707232.0,
-        "main_pct": -10.62
-      },
-      {
-        "code": "000034",
-        "name": "神州数码",
-        "price": 24.44,
-        "change_pct": -1.69,
-        "turnover": 3187145782.99,
-        "main_net": -299924736.0,
-        "main_pct": -9.41
-      },
-      {
-        "code": "000333",
-        "name": "美的集团",
-        "price": 92.62,
-        "change_pct": -2.18,
-        "turnover": 3502207359.81,
-        "main_net": -293344864.0,
-        "main_pct": -8.38
-      },
-      {
-        "code": "300059",
-        "name": "东方财富",
-        "price": 18.06,
-        "change_pct": -0.66,
-        "turnover": 1779250541.35,
-        "main_net": -283880849.0,
-        "main_pct": -15.96
+        "code": "688347",
+        "name": "华虹宏力",
+        "price": 180.92,
+        "change_pct": -4.93,
+        "turnover": 4142056676.0,
+        "main_net": -335600880.0,
+        "main_pct": -8.1
       },
       {
         "code": "002436",
         "name": "兴森科技",
-        "price": 30.47,
-        "change_pct": -1.46,
-        "turnover": 2536806519.84,
-        "main_net": -266087309.0,
-        "main_pct": -10.49
+        "price": 28.96,
+        "change_pct": -1.16,
+        "turnover": 2157057504.96,
+        "main_net": -332762154.0,
+        "main_pct": -15.43
+      },
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "price": 1500.93,
+        "change_pct": -1.02,
+        "turnover": 4398782221.0,
+        "main_net": -330948160.0,
+        "main_pct": -7.52
+      },
+      {
+        "code": "002463",
+        "name": "沪电股份",
+        "price": 80.66,
+        "change_pct": -1.21,
+        "turnover": 3294943957.57,
+        "main_net": -312127472.0,
+        "main_pct": -9.47
       }
     ]
   },
   "limits": {
     "limit_up": 20,
-    "limit_down": 20
+    "limit_down": 17
   },
-  "turnover": 1401739667433.8643,
-  "net_inflow_top20": 40609514400.0,
+  "turnover": 1359887319646.77,
+  "net_inflow_top20": 55998844416.0,
   "insights": [
     {
-      "tone": "bad",
-      "text": "全市场 1432 涨 / 3750 跌，上涨占比 27%——普跌格局。"
+      "tone": "good",
+      "text": "全市场 4431 涨 / 766 跌，上涨占比 84%——普涨格局。"
     },
     {
       "tone": "neutral",
-      "text": "板块分化：教育运营及其他 领涨 +5.25%，其他数字媒体 垫底 -7.07%，首尾差 12.32 个百分点。"
+      "text": "板块分化：横向通用软件 领涨 +10.06%，综合电商 垫底 -4.84%，首尾差 14.90 个百分点。"
     },
     {
       "tone": "good",
-      "text": "主力资金最偏好 通信设备（净流入 +60.20 亿），最回避 IT服务Ⅱ（净流出 -23.25 亿）。"
+      "text": "主力资金最偏好 计算机（净流入 +105.56 亿），最回避 半导体（净流出 -20.21 亿）。"
     },
     {
       "tone": "neutral",
-      "text": "涨停 20 家 / 跌停 20 家（口径：涨跌幅绝对值 ≥ 9.8%）。"
+      "text": "涨停 20 家 / 跌停 17 家（口径：涨跌幅绝对值 ≥ 9.8%）。"
     }
   ]
 }
