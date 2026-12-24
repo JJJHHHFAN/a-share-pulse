@@ -492,5 +492,18 @@
     "limit_down": 20,
     "net_inflow_top20": 9046526510.0,
     "sh_index": -0.68
+  },
+  {
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24 15:45:00",
+    "turnover": 1198270313765.3655,
+    "up": 2746.0,
+    "down": 2304.0,
+    "flat": 240.0,
+    "up_ratio": 51.91,
+    "limit_up": 20,
+    "limit_down": 20,
+    "net_inflow_top20": 36441395824.0,
+    "sh_index": 0.14
   }
 ]
