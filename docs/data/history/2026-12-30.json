@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 15:31:53",
+  "turnover": 1250205918147.146,
+  "up": 1334.0,
+  "down": 3876.0,
+  "flat": 84.0,
+  "up_ratio": 25.2,
+  "limit_up": 20,
+  "limit_down": 20,
+  "net_inflow_top20": 20185878784.0,
+  "sh_index": 0.59
+}
