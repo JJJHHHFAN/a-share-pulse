@@ -275,11 +275,26 @@ def _num(v) -> float:
         return 0.0
 
 
-def count_limit(stocks: dict) -> dict:
-    """涨停/跌停家数（口径：涨跌幅 ≥ 9.8% / ≤ -9.8%，含 20cm 板块的粗略统计）。"""
-    up = sum(1 for s in stocks["gainers"] if s["change_pct"] >= 9.8)
-    down = sum(1 for s in stocks["losers"] if s["change_pct"] <= -9.8)
-    return {"limit_up": up, "limit_down": down}
+def fetch_limits(day: str) -> dict:
+    """按交易日读取东方财富两类股票池的总数，榜单分页不影响结果。"""
+    date = day.replace("-", "")
+    counts = {"limit_up": None, "limit_down": None}
+    for key, pool in zip(counts, ("ZT", "DT")):
+        try:
+            response = _get(f"https://push2ex.eastmoney.com/getTopic{pool}Pool", {
+                "ut": "7eea3edcaed734bea9cbfc24409ed989", "date": date,
+                "pageindex": 0, "pagesize": 1000, "sort": "fbt:asc", "dpt": "wz.ztzt",
+            })
+            data = response.get("data") or {}
+            total = data.get("tc")
+            if (response.get("rc") == 0 and str(data.get("qdate")) == date
+                    and type(total) is int and total >= 0):
+                counts[key] = total
+            else:
+                print(f"{day} {pool} 无对应日期的有效总数", file=sys.stderr)
+        except (RuntimeError, AttributeError) as exc:
+            print(f"{day} {pool} 暂不可用: {exc}", file=sys.stderr)
+    return counts
 
 
 def build_insights(snapshot: dict) -> list:
@@ -342,11 +357,11 @@ def build_insights(snapshot: dict) -> list:
             break
 
     lim = snapshot["limits"]
-    if lim["limit_up"] or lim["limit_down"]:
+    if None not in lim.values():
         out.append({
             "tone": "neutral",
             "text": f"涨停 {lim['limit_up']} 家 / 跌停 {lim['limit_down']} 家"
-                    f"（口径：涨跌幅绝对值 ≥ 9.8%）。",
+                    f"（东方财富涨跌停池）。",
         })
     return out
 
@@ -387,7 +402,7 @@ def main() -> int:
         "klines": klines,
         "sectors": sectors,
         "stocks": stocks,
-        "limits": count_limit(stocks),
+        "limits": fetch_limits(now.strftime("%Y-%m-%d")),
         "turnover": turnover,
         "net_inflow_top20": net_inflow,
     }

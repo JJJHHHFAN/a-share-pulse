@@ -6,8 +6,8 @@
   "down": 182.0,
   "flat": 15.0,
   "up_ratio": 96.28,
-  "limit_up": 20,
-  "limit_down": 1,
+  "limit_up": null,
+  "limit_down": null,
   "net_inflow_top20": 221055030224.0,
   "sh_index": 3.73
 }
